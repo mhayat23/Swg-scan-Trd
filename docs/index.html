@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swing Setup</title>
+<style>
+:root{color-scheme:dark;--bg:#0f1419;--panel:#171d24;--line:#2a323c;--tx:#e6ebf0;--mut:#8a97a6;--acc:#f5c969}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--tx);font:14px/1.4 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;display:flex;flex-direction:column}
+header{padding:14px 24px 0;border-bottom:1px solid var(--line);background:var(--bg)}
+.top{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}h1{font-size:19px;margin:0}.sub{color:var(--mut);font-size:13px}
+.sub a{color:var(--mut)}
+nav{display:flex;gap:4px;margin-top:12px;flex-wrap:wrap}
+nav button{background:transparent;border:1px solid transparent;border-bottom:none;color:var(--mut);padding:9px 15px;border-radius:9px 9px 0 0;font:inherit;font-weight:600;cursor:pointer;text-align:center}
+nav button small{display:block;font-weight:400;font-size:11px;opacity:.85}
+nav button[aria-selected=true]{background:var(--panel);color:var(--tx);border-color:var(--line);box-shadow:inset 0 2px 0 var(--acc)}
+nav button:hover{color:var(--tx)}
+iframe{flex:1;width:100%;border:0;background:var(--bg)}
+</style></head><body>
+<header><div class="top"><h1>Swing Setup</h1>
+<span class="sub">Zone swing scanner &middot; markets update hourly, stocks once a day &middot; <a id="full" href="#" target="_blank" rel="noopener">open this tab full screen &#8599;</a></span></div>
+<nav role="tablist" id="tabs"></nav></header>
+<iframe id="f" title="Scan results"></iframe>
+<script>
+const T=[["deck.html","Deck time frames","17 markets, the deck's own"],
+["1h-4h.html","1h · 2h · 4h · Daily","17 markets, all time frames equal"],
+["3h-12h.html","3h · 6h · 8h · 12h · Daily","17 markets"],
+["all.html","All time frames","17 markets, side by side"],
+["stocks.html","Stocks","90 stocks, Daily · Weekly · Monthly"]];
+const nav=document.getElementById("tabs"),f=document.getElementById("f"),full=document.getElementById("full");
+function show(i){i=T[i]?i:0;[...nav.children].forEach((b,j)=>b.setAttribute("aria-selected",j==i));f.src=T[i][0];full.href=T[i][0];try{history.replaceState(null,"","#"+i)}catch(e){}}
+T.forEach((t,i)=>{const b=document.createElement("button");b.role="tab";b.innerHTML=t[1]+"<small>"+t[2]+"</small>";b.onclick=()=>show(i);nav.appendChild(b)});
+show(parseInt(location.hash.slice(1))||0);
+</script></body></html>

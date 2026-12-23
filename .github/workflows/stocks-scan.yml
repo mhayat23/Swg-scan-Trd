@@ -1,0 +1,46 @@
+name: stocks-scan
+
+on:
+  schedule:
+    # 02:30 UTC (06:30 Dubai), Tuesday to Saturday: after the US, UAE and PSX sessions of Monday to Friday have closed.
+    - cron: "30 2 * * 2-6"
+  workflow_dispatch:
+  push:
+    paths:
+      - stocks.csv
+      - config.json
+      - data/**
+
+permissions:
+  contents: write
+
+concurrency:
+  group: swing-setup
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -e ".[stocks]"
+      - name: Scan the 90 stocks (Daily / Weekly / Monthly)
+        run: python -m zoneswing.stocks.scan | tee scan.log
+      - name: Show stocks with no data in the run summary
+        if: always()
+        run: |
+          {
+            echo "### Stocks scan"
+            tail -n 80 scan.log | grep -E "Scanned|NO DATA" || echo "See the log above."
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit results
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add results docs
+          git diff --staged --quiet || (git commit -m "Stocks scan $(date -u +'%F %H:%M') UTC" && git pull --rebase && git push)

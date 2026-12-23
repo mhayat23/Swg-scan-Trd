@@ -1,0 +1,43 @@
+name: markets-scan
+
+on:
+  schedule:
+    - cron: "7 * * * *"      # every hour at :07, after the hourly candle has closed
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: swing-setup         # shared with stocks-scan: the two never push at the same time
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -e ".[yahoo]"
+      - name: Scan the 17 markets (Yahoo or OANDA, Bitstamp, Binance)
+        env:
+          OANDA_API_TOKEN: ${{ secrets.OANDA_API_TOKEN }}
+          OANDA_ENV: ${{ vars.OANDA_ENV || 'practice' }}
+          MARKET_DATA: ${{ vars.MARKET_DATA || 'auto' }}   # auto: OANDA if the token secret exists, else Yahoo
+        run: python -m zoneswing.suite --out results --site docs --only-if-changed | tee scan.log
+      - name: Show markets with no data in the run summary
+        if: always()
+        run: |
+          {
+            echo "### Markets scan"
+            grep -E "^Scanned|NO DATA|^Unchanged|^Data "  scan.log || echo "See the log above."
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit results
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add results docs
+          git diff --staged --quiet || (git commit -m "Markets scan $(date -u +'%F %H:%M') UTC" && git pull --rebase && git push)
