@@ -1,4 +1,4 @@
-# High-probability setups - 2026-12-23 16:36 UTC
+# High-probability setups - 2026-12-23 17:50 UTC
 
 Only setups that passed every hard rule from the course deck are listed. **Score** (0-100) adds up the deck's probability enhancers; A+ is 70 and above, A is 50-69. The score orders setups, it is **not** a win rate and has not been backtested. Entry: STOP = order beyond a level, LIMIT = resting order at a zone. Target is 2R; Room is the reward-to-risk to the nearest opposing zone or EMA 20 (D). TF marked (deck) is one of the course deck's own entry time frames for that market; it is a label only and does not change the score.
 
@@ -6,7 +6,7 @@ Only setups that passed every hard rule from the course deck are listed. **Score
 
 | Market | TF | Strategy | Score | Action | Stop | Target (2R) | Room (R) | Weekly/monthly zone | Why it scores | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| EURUSD | 6h | Trendline Breakout | 68 | SELL STOP 1.0675 | 1.0694 | 1.0636 | 6.64 | W SZ 1.0786-1.09 (average) prio AA | weekly/monthly zone (average); zone priority AA (1 price-action concept); trendline tested 4+ times; trendline drawn through recent pivots | volume not checked (no volume data) |
+| EURUSD | 6h | Follow the Footprints | 66 | SELL LIMIT 1.0865 | 1.0903 | 1.0788 | 4.38 | W SZ 1.0786-1.09 (average) prio AA | weekly/monthly zone (average); zone priority AA (1 price-action concept); weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down | 6h zone 1.0865-1.09: continuation, base 5, age 38 bars, achievement 3; D trend down; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up |
 | NZDUSD | D (deck) | Follow the Footprints | 61 | SELL LIMIT 0.54136 | 0.54524 | 0.5336 | - | W SZ 0.54684-0.5506 (average) prio AA | weekly/monthly zone (average); zone priority AA (1 price-action concept); weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down | D zone 0.54136-0.5449: reversal, base 1, age 10 bars, achievement 3; W trend down; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up |
 
 ## A+  highest probability
@@ -17,7 +17,7 @@ _None right now._
 
 | Market | TF | Strategy | Score | Action | Stop | Target (2R) | Room (R) | Weekly/monthly zone | Why it scores | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| EURUSD | 6h | Trendline Breakout | 68 | SELL STOP 1.0675 | 1.0694 | 1.0636 | 6.64 | W SZ 1.0786-1.09 (average) prio AA | weekly/monthly zone (average); zone priority AA (1 price-action concept); trendline tested 4+ times; trendline drawn through recent pivots | volume not checked (no volume data) |
+| EURUSD | 6h | Trendline Breakout | 68 | SELL STOP 1.0675 **TRIGGERED** | 1.0694 | 1.0636 | 6.64 | W SZ 1.0786-1.09 (average) prio AA | weekly/monthly zone (average); zone priority AA (1 price-action concept); trendline tested 4+ times; trendline drawn through recent pivots | volume not checked (no volume data); entry level already reached at 2026-12-23 16:00 UTC |
 | EURUSD | 6h | Follow the Footprints | 66 | SELL LIMIT 1.0865 | 1.0903 | 1.0788 | 4.38 | W SZ 1.0786-1.09 (average) prio AA | weekly/monthly zone (average); zone priority AA (1 price-action concept); weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down | 6h zone 1.0865-1.09: continuation, base 5, age 38 bars, achievement 3; D trend down; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up |
 | NZDUSD | D (deck) | Follow the Footprints | 61 | SELL LIMIT 0.54136 | 0.54524 | 0.5336 | - | W SZ 0.54684-0.5506 (average) prio AA | weekly/monthly zone (average); zone priority AA (1 price-action concept); weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down | D zone 0.54136-0.5449: reversal, base 1, age 10 bars, achievement 3; W trend down; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up |
 | NZDUSD | 3h | Follow the Footprints | 50 | SELL LIMIT 0.54124 | 0.54241 | 0.53891 | 4.08 | W SZ 0.54684-0.5506 (average) prio AA | weekly/monthly zone (average); zone priority AA (1 price-action concept); weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down | 2 nearby level-on-level zones merged: entry at the deepest proximal line, stop beyond the lowest zone (upper zone entry would be 0.53969); 3h zone 0.53969-0.54051: reversal, base 1, age 66 bars, achievement 2; D trend down |

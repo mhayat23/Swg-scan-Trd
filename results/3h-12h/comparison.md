@@ -1,10 +1,10 @@
-# Zone swing scanner: 3h, 6h, 8h, 12h and Daily - 2026-12-23 16:36 UTC
+# Zone swing scanner: 3h, 6h, 8h, 12h and Daily - 2026-12-23 17:50 UTC
 
 Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long · ▼ short · number = score 0-100 · ⚡ entry already reached · · = nothing valid right now · ◆ = the deck's own entry time frame for that market (forex and crypto 2h, 4h, D; commodities and indices 1h, 2h, D). Counts are setups, not results: the score is not a win rate and nothing here is backtested.
 
 | Market | 3h | 6h | 8h | 12h | D |
 |---|---|---|---|---|---|
-| **EURUSD** | · | 🔵 A **68** ▼ Trendline | · | · | · ◆ |
+| **EURUSD** | · | 🔵 A **68** ▼ Trendline ⚡ | · | · | · ◆ |
 | **GBPUSD** | · | · | · | · | · ◆ |
 | **USDJPY** | · | · | · | · | ⚪ B **47** ▲ FTF ◆ |
 | **USDCHF** | · | · | · | · | · ◆ |
@@ -38,7 +38,7 @@ Best setup per market, counted by time frame.
 
 | Market | TF | Strategy | Side | Tier | Order |
 |---|---|---|---|---|---|
-| EURUSD | 6h | Trendline | short | A 68 | Sell stop 1.0675, stop 1.0694, target 1.0636, room 6.64R |
+| EURUSD | 6h | FTF | short | A 66 | Sell limit 1.0865, stop 1.0903, target 1.0788, room 4.38R |
 | NZDUSD | D | FTF | short | A 61 | Sell limit 0.54136, stop 0.54524, target 0.5336, room -R |
 
 _Technical screen only, not investment advice._
