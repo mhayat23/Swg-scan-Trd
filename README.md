@@ -1,4 +1,4 @@
-> This copy lives in the repo `swg-scan-trd`; the page will be at https://mhayat23.github.io/swg-scan-trd/ . The code and project name are "Swing Setup".
+> **Live page:** https://mhayat23.github.io/Swg-scan-Trd/  (the code and project name are "Swing Setup")
 
 # swing-setup
 
