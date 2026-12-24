@@ -1,4 +1,4 @@
-# Zone swing scanner: 3h, 6h, 8h, 12h and Daily - 24 Dec 2026, 11:06 Dubai time
+# Zone swing scanner: 3h, 6h, 8h, 12h and Daily - 24 Dec 2026, 12:17 Dubai time
 
 Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long · ▼ short · number = score 0-100 · ⚡ entry already reached · · = nothing valid right now · ◆ = the deck's own entry time frame for that market (forex and crypto 2h, 4h, D; commodities and indices 1h, 2h, D). Counts are setups, not results: the score is not a win rate and nothing here is backtested.
 
