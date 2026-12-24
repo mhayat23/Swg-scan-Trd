@@ -1,4 +1,4 @@
-# All setups - 24 Dec 2026, 08:26 Dubai time
+# All setups - 25 Dec 2026, 01:58 Dubai time
 
 ## Flags
 
@@ -10,8 +10,8 @@
 | AMZN | 273.24 | mixed | W SZ 274.48-287.2 (best) prio A; W DZ 235.96-260.26 (average) prio - | up / sideways / down | 260.35 |
 | AVGO | 399.65 | cyan | W DZ 278-332.49 (best) prio A; M DZ 289.96-352.78 (best) prio A | sideways / down / up | 357.54 |
 | GOOGL | 289.42 | red | W SZ 274.96-301.68 (best) prio AA; W SZ 282.46-304.97 (average) prio - | sideways / down / down | 282.53 |
-| META | 732.04 | red | W SZ 709.33-771.27 (best) prio A | up / sideways / up | 670.44 |
-| GOOG | 286.02 | mixed | W SZ 272.44-298.15 (best) prio AA; M DZ 271.54-336.55 (average) prio A; W SZ 280.58-301.62 (average) prio - | sideways / sideways / sideways | 278.14 |
+| META | 730.22 | red | W SZ 709.33-771.27 (best) prio A | up / sideways / up | 676.13 |
+| GOOG | 285.5 | mixed | W SZ 272.44-298.15 (best) prio AA; M DZ 271.54-336.55 (average) prio A; W SZ 280.58-301.62 (average) prio - | sideways / sideways / down | 278.84 |
 | TSLA | 394.02 | mixed | W SZ 410.65-430.5 (best) prio AA; M DZ 345.88-360.9 (best) prio AA; M SZ 420.6-433.6 (best) prio - | down / sideways / down | 381.5 |
 | LLY | 1329.2 | green | W DZ 1239.1-1273.5 (best) prio AA | up / up / sideways | 1356.3 |
 | MU | 771.03 | mixed | W SZ 877.55-990 (best) prio AA; W DZ 548.13-727.08 (best) prio A | sideways / sideways / up | 758.89 |
@@ -21,8 +21,8 @@
 | JNJ | 256.17 | green | W DZ 245.17-261.6 (best) prio AA | up / sideways / down | 260.82 |
 | MA | 673.37 | none | - | up / up / sideways | 658.4 |
 | CSCO | 131.09 | none | - | sideways / down / up | 117.99 |
-| ABBV | 288.17 | cyan | W DZ 246.77-264.34 (best) prio AA; M DZ 241.2-261.59 (best) prio AA | up / up / down | 287.77 |
-| PLTR | 205.75 | cyan | W DZ 168.29-179.83 (best) prio A | sideways / sideways / sideways | 185.53 |
+| ABBV | 290.74 | cyan | W DZ 246.77-264.34 (best) prio AA; M DZ 241.2-261.59 (best) prio AA | up / up / down | 288.05 |
+| PLTR | 207.83 | cyan | W DZ 168.29-179.83 (best) prio A | sideways / sideways / sideways | 187.66 |
 | PG | 175.13 | red | W SZ 173.85-178.24 (best) prio - | sideways / up / down | 172.94 |
 | CVX | 208.5 | mixed | M DZ 185.87-209 (best) prio AA; W SZ 212.31-217.83 (best) prio A | sideways / up / down | 205.83 |
 | KO | 93.59 | mixed | W DZ 90.58-95.67 (best) prio AAA; W SZ 95.72-97.56 (best) prio - | up / up / down | 94.365 |
@@ -34,36 +34,29 @@
 | AMAT | 302.12 | mixed | M DZ 287.49-372.3 (average) prio A; W SZ 343.1-404.71 (average) prio - | sideways / down / sideways | 319.67 |
 | LRCX | 181.28 | green | M DZ 135.5-159.99 (average) prio - | sideways / sideways / down | 192.19 |
 | ORCL | 117.82 | cyan | W DZ 92.27-97.18 (best) prio A; W SZ 141.4-146.94 (best) prio A; M DZ 85.98-88.37 (best) prio A | down / down / up | 111.56 |
-| EMAAR.AE | 14.54 | none | - | down / sideways / up | 13.862 |
-| DIB.AE | 10 | none | - | down / down / up | 9.4968 |
-| ADIB.AE | - | no data | no data from Yahoo (tried ADIB.AE, ADIB.AD, Twelve Data); add data/ADIB.AE.csv | - | - |
-| DEWA.AE | 2.99 | red | M SZ 3-3.14 (best) prio - | sideways / down / up | 2.9336 |
-| ADNOCGAS.AE | - | no data | no data from Yahoo (tried ADNOCGAS.AE, ADNOCGAS.AD, Twelve Data); add data/ADNOCGAS.AE.csv | - | - |
-| DU.AE | 15.3 | none | - | up / sideways / up | 14.665 |
-| ADNOCLS.AE | - | no data | no data from Yahoo (tried ADNOCLS.AE, ADNOCLS.AD, Twelve Data); add data/ADNOCLS.AE.csv | - | - |
-| ADNOCDRILL.AE | - | no data | no data from Yahoo (tried ADNOCDRILL.AE, ADNOCDRILL.AD, Twelve Data); add data/ADNOCDRILL.AE.csv | - | - |
-| AIRARABIA.AE | 5.3 | red | W SZ 5.45-5.6 (best) prio - | down / sideways / up | 5.2482 |
-| EMAARDEV.AE | 14.62 | none | - | sideways / down / sideways | 14.59 |
-| ADNOCDIST.AE | - | no data | no data from Yahoo (tried ADNOCDIST.AE, ADNOCDIST.AD, Twelve Data); add data/ADNOCDIST.AE.csv | - | - |
-| SALIK.AE | 6.1 | red | W SZ 6.2-6.44 (best) prio AAA | down / down / up | 5.891 |
-| SIB.AE | - | no data | no data from Yahoo (tried SIB.AE, SIB.AD, Twelve Data); add data/SIB.AE.csv | - | - |
-| AMR.AE | - | no data | no data from Yahoo (tried AMR.AE, AMR.AD, Twelve Data); add data/AMR.AE.csv | - | - |
-| PUREHEALTH.AE | - | no data | no data from Yahoo (tried PUREHEALTH.AE, PUREHEALTH.AD, Twelve Data); add data/PUREHEALTH.AE.csv | - | - |
-| BOROUGE.AE | - | no data | no data from Yahoo (tried BOROUGE.AE, BOROUGE.AD, Twelve Data); add data/BOROUGE.AE.csv | - | - |
-| TALABAT.AE | 1.16 | red | M SZ 1.15-1.34 (best) prio A; M SZ 1.12-1.33 (best) prio - | up / up / sideways | 1.1676 |
-| PARKIN.AE | 6.88 | green | W DZ 6.58-6.7 (average) prio A | sideways / up / up | 6.6772 |
-| ETIHADENERGY.AE | 2.35 | none | - | sideways / down / sideways | 2.5473 |
-| DANA.AE | - | no data | no data from Yahoo (tried DANA.AE, DANA.AD, Twelve Data); add data/DANA.AE.csv | - | - |
-| APEX.AE | - | no data | no data from Yahoo (tried APEX.AE, APEX.AD, Twelve Data); add data/APEX.AE.csv | - | - |
-| PRESIGHT.AE | - | no data | no data from Yahoo (tried PRESIGHT.AE, PRESIGHT.AD, Twelve Data); add data/PRESIGHT.AE.csv | - | - |
-| EMPOWER.AE | 1.67 | green | M DZ 1.49-1.64 (best) prio A | down / sideways / sideways | 1.6507 |
-| LULU.AE | - | no data | no data from Yahoo (tried LULU.AE, LULU.AD, Twelve Data); add data/LULU.AE.csv | - | - |
-| NMDCENR.AE | - | no data | no data from Yahoo (tried NMDCENR.AE, NMDCENR.AD, Twelve Data); add data/NMDCENR.AE.csv | - | - |
-| SPACE42.AE | - | no data | no data from Yahoo (tried SPACE42.AE, SPACE42.AD, Twelve Data); add data/SPACE42.AE.csv | - | - |
-| UPP.AE | 0.718 | red | M SZ 0.7-0.795 (best) prio AA | sideways / down / up | 0.67175 |
-| DEYAAR.AE | 0.912 | red | M SZ 0.805-0.965 (best) prio AA | down / sideways / up | 0.85513 |
-| ANAN.AE | - | no data | no data from Yahoo (tried ANAN.AE, ANAN.AD, Twelve Data); add data/ANAN.AE.csv | - | - |
-| AMLAK.AE | 1.35 | cyan | W DZ 1.18-1.215 (best) prio A | down / down / sideways | 1.3368 |
+| ARM | 187.6 | red | W SZ 205.97-237.88 (average) prio - | sideways / sideways / sideways | 177.26 |
+| VRT | 186.97 | green | M DZ 147.82-196.15 (best) prio AA | up / down / sideways | 185.87 |
+| ANET | 231.83 | cyan | M DZ 135.13-180.35 (best) prio AAA; W DZ 184.59-189.56 (best) prio AA; W DZ 154.51-186.23 (best) prio AA | sideways / down / sideways | 204.79 |
+| ALAB | 211.97 | green | W DZ 179.54-209.66 (best) prio AAA; W DZ 167.14-216.63 (best) prio AA | sideways / sideways / sideways | 210.33 |
+| CRWD | 257.07 | green | W DZ 194.7-229.44 (best) prio AAA | sideways / down / down | 243.37 |
+| INOD | 31.67 | red | W SZ 35.46-39.5 (average) prio AA | sideways / down / sideways | 32.201 |
+| SNOW | 292.95 | mixed | W SZ 278.32-310.19 (best) prio AA; W DZ 246.01-293.28 (best) prio AA; W SZ 276.29-307.98 (average) prio - | sideways / down / down | 287.86 |
+| GTLB | 52.76 | mixed | W SZ 54.09-58.01 (best) prio A; M DZ 44.22-47.25 (average) prio - | sideways / sideways / sideways | 50.76 |
+| DDOG | 195.2 | none | - | up / sideways / sideways | 189.14 |
+| EMAAR.AE | 14.5 | none | - | down / sideways / sideways | 13.923 |
+| DIB.AE | 10.06 | none | - | down / down / up | 9.5505 |
+| DEWA.AE | 2.95 | red | M SZ 3-3.14 (best) prio - | sideways / down / sideways | 2.9352 |
+| DU.AE | 15.22 | none | - | up / sideways / up | 14.717 |
+| AIRARABIA.AE | 5.24 | green | M DZ 4.35-5.09 (average) prio - | down / sideways / up | 5.2474 |
+| EMAARDEV.AE | 14.66 | none | - | sideways / down / down | 14.597 |
+| SALIK.AE | 6.1 | red | W SZ 6.2-6.44 (best) prio AAA | down / down / up | 5.9109 |
+| TALABAT.AE | 1.15 | red | M SZ 1.15-1.34 (best) prio A; M SZ 1.12-1.33 (best) prio - | up / up / sideways | 1.1659 |
+| PARKIN.AE | 6.88 | green | W DZ 6.58-6.7 (average) prio A | sideways / up / up | 6.6965 |
+| ETIHADENERGY.AE | 2.34 | none | - | sideways / down / sideways | 2.5276 |
+| EMPOWER.AE | 1.69 | green | M DZ 1.49-1.64 (best) prio A | down / sideways / down | 1.6544 |
+| UPP.AE | 0.713 | red | M SZ 0.7-0.795 (best) prio AA | sideways / down / up | 0.67568 |
+| DEYAAR.AE | 0.911 | red | M SZ 0.805-0.965 (best) prio AA | down / sideways / up | 0.86045 |
+| AMLAK.AE | 1.355 | cyan | W DZ 1.18-1.215 (best) prio A | down / down / down | 1.3385 |
 | AIRLINK.KA | 95.04 | green | W DZ 85.45-89.62 (average) prio A | down / down / sideways | 103.97 |
 | ATRL.KA | 837.34 | green | M DZ 825.56-934 (average) prio AA | up / up / down | 878.97 |
 | CNERGY.KA | 10.72 | green | W DZ 9.48-10.74 (best) prio AAA | up / down / sideways | 11.295 |
@@ -99,7 +92,7 @@
 
 | Market | TF | Strategy | Score | Action | Stop | Target (2R) | Room (R) | Weekly/monthly zone | Why it scores | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| PARKIN.AE | D (deck) | Follow the Footprints | 82 | BUY LIMIT 6.64 | 6.5886 | 6.7428 | - | W DZ 6.58-6.7 (average) prio A | weekly/monthly zone (average); weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up; best-quality FTF: price arrives early after the zone formed | 2 nearby level-on-level zones merged: entry at the deepest proximal line, stop beyond the lowest zone (upper zone entry would be 6.75); D zone 6.7-6.75: continuation, base 2, age 2 bars, achievement 2; W trend up |
+| PARKIN.AE | D (deck) | Follow the Footprints | 82 | BUY LIMIT 6.64 | 6.5327 | 6.8545 | - | W DZ 6.58-6.7 (average) prio A | weekly/monthly zone (average); weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up; best-quality FTF: price arrives early after the zone formed | 2 nearby level-on-level zones merged: entry at the deepest proximal line, stop beyond the lowest zone (upper zone entry would be 6.75); D zone 6.7-6.75: continuation, base 2, age 3 bars, achievement 2; W trend up |
 
 ## Tier A
 
@@ -109,28 +102,29 @@ _None right now._
 
 | Market | TF | Strategy | Score | Action | Stop | Target (2R) | Room (R) | Weekly/monthly zone | Why it scores | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| MA | D (deck) | Follow the Footprints | 47 | BUY LIMIT 658.99 | 646.8 | 683.38 | - | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up; best-quality FTF: price arrives early after the zone formed; best-quality FTF: no opposing LTF zone ahead | D zone 648.01-658.99: reversal, base 2, age 1 bars, achievement 1; W trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
+| MA | D (deck) | Follow the Footprints | 47 | BUY LIMIT 658.99 | 640.72 | 695.53 | - | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up; best-quality FTF: price arrives early after the zone formed; best-quality FTF: no opposing LTF zone ahead | D zone 648.01-658.99: reversal, base 2, age 1 bars, achievement 1; W trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
 
 ## Rejected by the deck's rules
 
-22 candidate setups failed at least one hard rule. Most common reasons:
+30 candidate setups failed at least one hard rule. Most common reasons:
 
-- 8 x anticipated W trend at the zone is down: FTF trade not possible
-- 7 x W trend is down: FTF trade not possible
-- 5 x formed in a sideways structure
-- 4 x first candle has too much wick (not a leg candle)
-- 4 x not formed at the extreme of a pivot
+- 10 x anticipated W trend at the zone is down: FTF trade not possible
+- 9 x W trend is down: FTF trade not possible
+- 8 x first candle has too much wick (not a leg candle)
+- 8 x not formed at the extreme of a pivot
+- 7 x formed in a sideways structure
 - 4 x W trend is up: FTF trade not possible
 - 4 x anticipated W trend at the zone is up: FTF trade not possible
-- 3 x no best/average weekly/monthly DZ to react from and weekly/monthly trend is not up
+- 4 x not formed inside a best/average weekly or monthly DZ
 
 Near misses (exactly one rule failed):
 
 | Market | TF | Strategy | Side | Failed rule |
 |---|---|---|---|---|
 | AMD | D | EMA 8/20 | long | price is in or coming from the opposing weekly/monthly zone W SZ 473.39-594 (average) |
-| AIRARABIA.AE | D | EMA 8/20 | long | price is in or coming from the opposing weekly/monthly zone W SZ 5.45-5.6 (best) |
+| ALAB | D | EMA 8/20 | long | daily trend is not up (needs HH-HL) |
 | NVDA | D | Follow the Footprints | long | anticipated W trend at the zone is down: FTF trade not possible |
+| EMAARDEV.AE | D | EMA 8/20 | long | daily trend is not up (needs HH-HL) |
 | GHNI.KA | D | Inside Candle | long | price is not reacting from a best/average weekly or monthly DZ |
 
 _Technical screen only, not investment advice._
