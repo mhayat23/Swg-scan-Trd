@@ -1,4 +1,4 @@
-# Zone swing scanner: the deck's own time frames - 2026-12-23 23:43 UTC
+# Zone swing scanner: the deck's own time frames - 2026-12-24 01:03 UTC
 
 Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long · ▼ short · number = score 0-100 · ⚡ entry already reached · · = nothing valid right now · ◆ = the deck's own entry time frame for that market (forex and crypto 2h, 4h, D; commodities and indices 1h, 2h, D). n/a = the deck does not use this time frame for that market, so it is not scanned. Counts are setups, not results: the score is not a win rate and nothing here is backtested.
 
