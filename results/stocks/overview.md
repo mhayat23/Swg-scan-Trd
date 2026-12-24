@@ -1,4 +1,4 @@
-# Stocks zone scanner - 2026-12-23 16:24 UTC
+# Stocks zone scanner - 24 Dec 2026, 07:52 Dubai time
 
 Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long · ▼ short · score 0-100 (not a win rate, nothing here is backtested). Shorts are shown for US stocks only.
 
@@ -6,7 +6,7 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 
 | Stock | Flag | Best setup | Order | Stop | Target | Room (R) | Other setups |
 |---|---|---|---|---|---|---|---|
-| **LRCX** Lam Research | cyan | 🔵 A **62** ▼ EMA 8/20 | Sell limit 191.16 (deeper entry) | 197.71 | 178.07 | 1.98 | - |
+| **MA** Mastercard | none | ⚪ B **47** ▲ Follow the Footprints | Buy limit 658.99 | 646.8 | 683.38 | - | - |
 | **AAPL** Apple | green | · | | | | | |
 | **ABBV** AbbVie | cyan | · | | | | | |
 | **AMAT** Applied Materials | mixed | · | | | | | |
@@ -17,12 +17,12 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 | **CVX** Chevron | mixed | · | | | | | |
 | **GOOG** Alphabet (Class C) | mixed | · | | | | | |
 | **GOOGL** Alphabet (Class A) | red | · | | | | | |
-| **HD** Home Depot | red | · | | | | | |
+| **HD** Home Depot | mixed | · | | | | | |
 | **INTC** Intel | cyan | · | | | | | |
 | **JNJ** Johnson & Johnson | green | · | | | | | |
 | **KO** Coca-Cola | mixed | · | | | | | |
 | **LLY** Eli Lilly | green | · | | | | | |
-| **MA** Mastercard | none | · | | | | | |
+| **LRCX** Lam Research | green | · | | | | | |
 | **META** Meta Platforms | red | · | | | | | |
 | **MRK** Merck & Co | green | · | | | | | |
 | **MSFT** Microsoft | red | · | | | | | |
@@ -60,7 +60,7 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 
 | Stock | Flag | Best setup | Order | Stop | Target | Room (R) | Other setups |
 |---|---|---|---|---|---|---|---|
-| **AIRLINK.KA** Air Link Communication | cyan | · | | | | | |
+| **AIRLINK.KA** Air Link Communication | green | · | | | | | |
 | **ATRL.KA** Attock Refinery | green | · | | | | | |
 | **CNERGY.KA** Cnergyico PK | green | · | | | | | |
 | **DGKC.KA** D.G. Khan Cement | cyan | · | | | | | |
@@ -71,11 +71,11 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 | **FFC.KA** Fauji Fertilizer | none | · | | | | | |
 | **FFL.KA** Fauji Foods | mixed | · | | | | | |
 | **GHNI.KA** Ghandhara Industries | red | · | | | | | |
-| **HUBC.KA** The Hub Power Company | green | · | | | | | |
+| **HUBC.KA** The Hub Power Company | cyan | · | | | | | |
 | **LUCK.KA** Lucky Cement | mixed | · | | | | | |
 | **MARI.KA** Mari Energies | green | · | | | | | |
 | **MEBL.KA** Meezan Bank | red | · | | | | | |
-| **MLCF.KA** Maple Leaf Cement Factory | mixed | · | | | | | |
+| **MLCF.KA** Maple Leaf Cement Factory | green | · | | | | | |
 | **MTL.KA** Millat Tractors | cyan | · | | | | | |
 | **NCPL.KA** Nishat Chunian Power | none | · | | | | | |
 | **NML.KA** Nishat Mills | mixed | · | | | | | |
@@ -96,25 +96,24 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 | Stock | Strategy | Side | Tier | Order | Stop | Target |
 |---|---|---|---|---|---|---|
 | PARKIN.AE | Follow the Footprints | long | A+ 82 | Buy limit 6.64 | 6.5886 | 6.7428 |
-| LRCX | EMA 8/20 | short | A 62 | Sell limit 191.16 (deeper entry) | 197.71 | 178.07 |
 
 ## Data status
 
-- **ADIB.AE** (Abu Dhabi Islamic Bank): no data from Yahoo; add data/ADIB.AE.csv
-- **ADNOCGAS.AE** (ADNOC Gas): no data from Yahoo; add data/ADNOCGAS.AE.csv
-- **ADNOCLS.AE** (ADNOC Logistics and Services): no data from Yahoo; add data/ADNOCLS.AE.csv
-- **ADNOCDRILL.AE** (ADNOC Drilling): no data from Yahoo; add data/ADNOCDRILL.AE.csv
-- **ADNOCDIST.AE** (ADNOC Distribution): no data from Yahoo; add data/ADNOCDIST.AE.csv
-- **SIB.AE** (Sharjah Islamic Bank): no data from Yahoo; add data/SIB.AE.csv
-- **AMR.AE** (Americana Restaurants International): no data from Yahoo; add data/AMR.AE.csv
-- **PUREHEALTH.AE** (Pure Health Holding): no data from Yahoo; add data/PUREHEALTH.AE.csv
-- **BOROUGE.AE** (Borouge): no data from Yahoo; add data/BOROUGE.AE.csv
-- **DANA.AE** (Dana Gas): no data from Yahoo; add data/DANA.AE.csv
-- **APEX.AE** (Apex Investment): no data from Yahoo; add data/APEX.AE.csv
-- **PRESIGHT.AE** (Presight AI Holding): no data from Yahoo; add data/PRESIGHT.AE.csv
-- **LULU.AE** (Lulu Retail Holdings): no data from Yahoo; add data/LULU.AE.csv
-- **NMDCENR.AE** (NMDC Energy): no data from Yahoo; add data/NMDCENR.AE.csv
-- **SPACE42.AE** (Space42): no data from Yahoo; add data/SPACE42.AE.csv
-- **ANAN.AE** (Anan Investment Holding): no data from Yahoo; add data/ANAN.AE.csv
+- **ADIB.AE** (Abu Dhabi Islamic Bank): no data from Yahoo (tried ADIB.AE, ADIB.AD); add data/ADIB.AE.csv
+- **ADNOCGAS.AE** (ADNOC Gas): no data from Yahoo (tried ADNOCGAS.AE, ADNOCGAS.AD); add data/ADNOCGAS.AE.csv
+- **ADNOCLS.AE** (ADNOC Logistics and Services): no data from Yahoo (tried ADNOCLS.AE, ADNOCLS.AD); add data/ADNOCLS.AE.csv
+- **ADNOCDRILL.AE** (ADNOC Drilling): no data from Yahoo (tried ADNOCDRILL.AE, ADNOCDRILL.AD); add data/ADNOCDRILL.AE.csv
+- **ADNOCDIST.AE** (ADNOC Distribution): no data from Yahoo (tried ADNOCDIST.AE, ADNOCDIST.AD); add data/ADNOCDIST.AE.csv
+- **SIB.AE** (Sharjah Islamic Bank): no data from Yahoo (tried SIB.AE, SIB.AD); add data/SIB.AE.csv
+- **AMR.AE** (Americana Restaurants International): no data from Yahoo (tried AMR.AE, AMR.AD); add data/AMR.AE.csv
+- **PUREHEALTH.AE** (Pure Health Holding): no data from Yahoo (tried PUREHEALTH.AE, PUREHEALTH.AD); add data/PUREHEALTH.AE.csv
+- **BOROUGE.AE** (Borouge): no data from Yahoo (tried BOROUGE.AE, BOROUGE.AD); add data/BOROUGE.AE.csv
+- **DANA.AE** (Dana Gas): no data from Yahoo (tried DANA.AE, DANA.AD); add data/DANA.AE.csv
+- **APEX.AE** (Apex Investment): no data from Yahoo (tried APEX.AE, APEX.AD); add data/APEX.AE.csv
+- **PRESIGHT.AE** (Presight AI Holding): no data from Yahoo (tried PRESIGHT.AE, PRESIGHT.AD); add data/PRESIGHT.AE.csv
+- **LULU.AE** (Lulu Retail Holdings): no data from Yahoo (tried LULU.AE, LULU.AD); add data/LULU.AE.csv
+- **NMDCENR.AE** (NMDC Energy): no data from Yahoo (tried NMDCENR.AE, NMDCENR.AD); add data/NMDCENR.AE.csv
+- **SPACE42.AE** (Space42): no data from Yahoo (tried SPACE42.AE, SPACE42.AD); add data/SPACE42.AE.csv
+- **ANAN.AE** (Anan Investment Holding): no data from Yahoo (tried ANAN.AE, ANAN.AD); add data/ANAN.AE.csv
 
 _Technical screen only, not investment advice._
