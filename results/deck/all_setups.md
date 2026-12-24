@@ -1,4 +1,4 @@
-# All setups - 24 Dec 2026, 08:01 Dubai time
+# All setups - 24 Dec 2026, 08:58 Dubai time
 
 ## Flags
 
@@ -11,12 +11,12 @@
 | AUDUSD | 0.65181 | green | M DZ 0.64238-0.66177 (best) prio - | sideways / sideways / down | 0.65309 |
 | USDCAD | 1.4356 | mixed | W DZ 1.4171-1.434 (best) prio AA; M SZ 1.4375-1.4793 (best) prio - | up / up / sideways | 1.4354 |
 | NZDUSD | 0.53891 | cyan | W SZ 0.54684-0.5506 (average) prio AA | down / down / down | 0.53907 |
-| XAUUSD | 3647 | cyan | W DZ 3250.5-3371.2 (best) prio AA; M DZ 2949.7-3342.3 (best) prio A | down / down / sideways | 3710.8 |
-| XAGUSD | 42.32 | green | W DZ 36.96-39.054 (best) prio AA | down / down / down | 43.889 |
-| WTI | 81.04 | mixed | M DZ 74.24-90.34 (best) prio AA; W SZ 82.82-88.09 (average) prio - | sideways / sideways / down | 82.031 |
+| XAUUSD | 3650.4 | cyan | W DZ 3250.5-3371.2 (best) prio AA; M DZ 2949.7-3342.3 (best) prio A | down / down / sideways | 3710.8 |
+| XAGUSD | 42.405 | green | W DZ 36.96-39.054 (best) prio AA | down / down / down | 43.889 |
+| WTI | 80.9 | mixed | M DZ 74.24-90.34 (best) prio AA; W SZ 82.82-88.09 (average) prio - | sideways / sideways / down | 82.031 |
 | SP500 | 7378.1 | red | W SZ 7227.4-7427.4 (best) prio AA; W SZ 7580.1-7770.4 (best) prio - | sideways / sideways / down | 7246.4 |
 | UK100 | 10906 | cyan | M DZ 10128-10497 (average) prio A | up / down / up | 10755 |
-| JP225 | 60578 | red | W SZ 59290-62158 (best) prio AA; W SZ 62450-64831 (best) prio A | sideways / down / down | 59866 |
+| JP225 | 60545 | red | W SZ 59290-62158 (best) prio AA; W SZ 62450-64831 (best) prio A | sideways / down / down | 59866 |
 | BTCUSD | 47111 | green | M DZ 38505-42558 (best) prio - | sideways / sideways / sideways | 48413 |
 | ETHUSD | 1528 | none | - | sideways / sideways / sideways | 1513.8 |
 | BNBUSD | 453.2 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / sideways | 463.58 |
@@ -42,12 +42,12 @@ _None right now._
 
 ## Rejected by the deck's rules
 
-33 candidate setups failed at least one hard rule. Most common reasons:
+32 candidate setups failed at least one hard rule. Most common reasons:
 
 - 11 x D trend is down: FTF trade not possible
 - 11 x anticipated D trend at the zone is down: FTF trade not possible
 - 5 x no best/average weekly/monthly DZ to react from and weekly/monthly trend is not up
-- 5 x formed in a sideways structure
+- 4 x formed in a sideways structure
 - 3 x only 0.0R to M DZ 74.24-90.34 (best) and no workable deeper entry
 - 3 x daily trend is not down (needs LH-LL)
 - 3 x price is coming from the opposing weekly/monthly zone W SZ 59290-62158 (best)
