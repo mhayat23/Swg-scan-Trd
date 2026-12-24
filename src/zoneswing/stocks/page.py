@@ -101,6 +101,8 @@ td.mk{min-width:150px}
 .none{color:#b4bdc9}.stale{color:var(--amber);font-size:11px;font-weight:600}
 .legend{display:flex;gap:16px;flex-wrap:wrap;color:var(--mut);font-size:12px;align-items:center;margin:2px 0 14px}
 td.c,th.c{text-align:center}
+.warnbox{background:var(--amberbg);border:1px solid #f0d49a;color:#6b4506;border-radius:12px;padding:12px 16px;margin-bottom:18px;font-size:13px}
+.warnbox code{background:#fff;border:1px solid #f0d49a;border-radius:5px;padding:0 5px}
 .pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .pill{display:inline-flex;align-items:center;gap:5px;background:#f1f4f8;border:1px solid var(--line);border-radius:999px;padding:2px 9px;font-size:12px;font-weight:600;color:#334155}
 tr.quiet td{white-space:normal;background:#fafbfd}
@@ -157,8 +159,13 @@ def comparison_html(results: list[dict], stamp: str, shortlist_rows: list[dict],
                      f'<th>Room (R)</th><th class="l">Other setups</th></tr></thead><tbody>{_rows_html(results, code)}</tbody></table></div></section>')
     short = shortlist_card(shortlist_rows, SHORT, _order_text, _p, False, "stock")
     bad = [r for r in results if "error" in r]
-    status = ("<br>".join(f'<b>{html.escape(r["market"])}</b>: {html.escape(r["error"])}' for r in bad)
-              if bad else "Every stock loaded.")
+    notice = ""
+    if bad:
+        pills = "".join(f'<span class="pill" title="{html.escape(r.get("label", ""))}">{html.escape(r["market"])}</span>' for r in bad)
+        notice = (f'<div class="warnbox"><b>{len(bad)} of {len(results)} stocks could not be scanned.</b> No price history was found for '
+                  'them, so no setup can be calculated and none is shown for them (the scanner does not guess). '
+                  'Add a daily price file for each in the <code>data</code> folder, for example <code>data/ADIB.AE.csv</code>, '
+                  f'and the next scan includes them.<div class="pills">{pills}</div></div>')
     demo_bar = '<div class="demo">SAMPLE DATA: random prices to test the layout. These are not real setups.</div>' if demo else ""
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -166,10 +173,10 @@ def comparison_html(results: list[dict], stamp: str, shortlist_rows: list[dict],
 <div class="bar"><div><h1>{title}</h1><div class="sub">{html.escape(SUBTITLE)}</div></div><div class="when">Updated {stamp_html(stamp)}</div></div>
 {demo_bar}{short}
 <div class="kpis">{kpis}</div>
+{notice}
 {sections}
 <div class="legend"><span>Flag: <span class="dot green"></span> reacting from a demand zone &nbsp;<span class="dot red"></span> from a supply zone &nbsp;<span class="dot cyan"></span> approaching a zone</span>
 <span>Tier: A+ (70+) &middot; A (50&ndash;69) &middot; B &nbsp;&middot;&nbsp; &#9650; long &nbsp;&#9660; short &nbsp;&middot;&nbsp; &#9889; entry already reached</span></div>
-<section class="card"><header><h2>Data status</h2></header><div class="body"><div class="note" style="margin-top:0">{status}</div></div></section>
 <div class="foot">Technical screen only, not investment advice. Scores order setups; they are not win rates and nothing here is backtested. Shorts are shown for US stocks only. All times on this page are Dubai time.</div>
 </div></body></html>
 """
