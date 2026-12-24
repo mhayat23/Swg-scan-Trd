@@ -1,4 +1,4 @@
-# Stocks zone scanner - 24 Dec 2026, 07:52 Dubai time
+# Stocks zone scanner - 24 Dec 2026, 08:26 Dubai time
 
 Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long · ▼ short · score 0-100 (not a win rate, nothing here is backtested). Shorts are shown for US stocks only.
 
@@ -99,21 +99,21 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 
 ## Data status
 
-- **ADIB.AE** (Abu Dhabi Islamic Bank): no data from Yahoo (tried ADIB.AE, ADIB.AD); add data/ADIB.AE.csv
-- **ADNOCGAS.AE** (ADNOC Gas): no data from Yahoo (tried ADNOCGAS.AE, ADNOCGAS.AD); add data/ADNOCGAS.AE.csv
-- **ADNOCLS.AE** (ADNOC Logistics and Services): no data from Yahoo (tried ADNOCLS.AE, ADNOCLS.AD); add data/ADNOCLS.AE.csv
-- **ADNOCDRILL.AE** (ADNOC Drilling): no data from Yahoo (tried ADNOCDRILL.AE, ADNOCDRILL.AD); add data/ADNOCDRILL.AE.csv
-- **ADNOCDIST.AE** (ADNOC Distribution): no data from Yahoo (tried ADNOCDIST.AE, ADNOCDIST.AD); add data/ADNOCDIST.AE.csv
-- **SIB.AE** (Sharjah Islamic Bank): no data from Yahoo (tried SIB.AE, SIB.AD); add data/SIB.AE.csv
-- **AMR.AE** (Americana Restaurants International): no data from Yahoo (tried AMR.AE, AMR.AD); add data/AMR.AE.csv
-- **PUREHEALTH.AE** (Pure Health Holding): no data from Yahoo (tried PUREHEALTH.AE, PUREHEALTH.AD); add data/PUREHEALTH.AE.csv
-- **BOROUGE.AE** (Borouge): no data from Yahoo (tried BOROUGE.AE, BOROUGE.AD); add data/BOROUGE.AE.csv
-- **DANA.AE** (Dana Gas): no data from Yahoo (tried DANA.AE, DANA.AD); add data/DANA.AE.csv
-- **APEX.AE** (Apex Investment): no data from Yahoo (tried APEX.AE, APEX.AD); add data/APEX.AE.csv
-- **PRESIGHT.AE** (Presight AI Holding): no data from Yahoo (tried PRESIGHT.AE, PRESIGHT.AD); add data/PRESIGHT.AE.csv
-- **LULU.AE** (Lulu Retail Holdings): no data from Yahoo (tried LULU.AE, LULU.AD); add data/LULU.AE.csv
-- **NMDCENR.AE** (NMDC Energy): no data from Yahoo (tried NMDCENR.AE, NMDCENR.AD); add data/NMDCENR.AE.csv
-- **SPACE42.AE** (Space42): no data from Yahoo (tried SPACE42.AE, SPACE42.AD); add data/SPACE42.AE.csv
-- **ANAN.AE** (Anan Investment Holding): no data from Yahoo (tried ANAN.AE, ANAN.AD); add data/ANAN.AE.csv
+- **ADIB.AE** (Abu Dhabi Islamic Bank): no data from Yahoo (tried ADIB.AE, ADIB.AD, Twelve Data); add data/ADIB.AE.csv
+- **ADNOCGAS.AE** (ADNOC Gas): no data from Yahoo (tried ADNOCGAS.AE, ADNOCGAS.AD, Twelve Data); add data/ADNOCGAS.AE.csv
+- **ADNOCLS.AE** (ADNOC Logistics and Services): no data from Yahoo (tried ADNOCLS.AE, ADNOCLS.AD, Twelve Data); add data/ADNOCLS.AE.csv
+- **ADNOCDRILL.AE** (ADNOC Drilling): no data from Yahoo (tried ADNOCDRILL.AE, ADNOCDRILL.AD, Twelve Data); add data/ADNOCDRILL.AE.csv
+- **ADNOCDIST.AE** (ADNOC Distribution): no data from Yahoo (tried ADNOCDIST.AE, ADNOCDIST.AD, Twelve Data); add data/ADNOCDIST.AE.csv
+- **SIB.AE** (Sharjah Islamic Bank): no data from Yahoo (tried SIB.AE, SIB.AD, Twelve Data); add data/SIB.AE.csv
+- **AMR.AE** (Americana Restaurants International): no data from Yahoo (tried AMR.AE, AMR.AD, Twelve Data); add data/AMR.AE.csv
+- **PUREHEALTH.AE** (Pure Health Holding): no data from Yahoo (tried PUREHEALTH.AE, PUREHEALTH.AD, Twelve Data); add data/PUREHEALTH.AE.csv
+- **BOROUGE.AE** (Borouge): no data from Yahoo (tried BOROUGE.AE, BOROUGE.AD, Twelve Data); add data/BOROUGE.AE.csv
+- **DANA.AE** (Dana Gas): no data from Yahoo (tried DANA.AE, DANA.AD, Twelve Data); add data/DANA.AE.csv
+- **APEX.AE** (Apex Investment): no data from Yahoo (tried APEX.AE, APEX.AD, Twelve Data); add data/APEX.AE.csv
+- **PRESIGHT.AE** (Presight AI Holding): no data from Yahoo (tried PRESIGHT.AE, PRESIGHT.AD, Twelve Data); add data/PRESIGHT.AE.csv
+- **LULU.AE** (Lulu Retail Holdings): no data from Yahoo (tried LULU.AE, LULU.AD, Twelve Data); add data/LULU.AE.csv
+- **NMDCENR.AE** (NMDC Energy): no data from Yahoo (tried NMDCENR.AE, NMDCENR.AD, Twelve Data); add data/NMDCENR.AE.csv
+- **SPACE42.AE** (Space42): no data from Yahoo (tried SPACE42.AE, SPACE42.AD, Twelve Data); add data/SPACE42.AE.csv
+- **ANAN.AE** (Anan Investment Holding): no data from Yahoo (tried ANAN.AE, ANAN.AD, Twelve Data); add data/ANAN.AE.csv
 
 _Technical screen only, not investment advice._

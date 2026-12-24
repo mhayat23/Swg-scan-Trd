@@ -1,4 +1,4 @@
-# All setups - 24 Dec 2026, 07:52 Dubai time
+# All setups - 24 Dec 2026, 08:26 Dubai time
 
 ## Flags
 
@@ -36,33 +36,33 @@
 | ORCL | 117.82 | cyan | W DZ 92.27-97.18 (best) prio A; W SZ 141.4-146.94 (best) prio A; M DZ 85.98-88.37 (best) prio A | down / down / up | 111.56 |
 | EMAAR.AE | 14.54 | none | - | down / sideways / up | 13.862 |
 | DIB.AE | 10 | none | - | down / down / up | 9.4968 |
-| ADIB.AE | - | no data | no data from Yahoo (tried ADIB.AE, ADIB.AD); add data/ADIB.AE.csv | - | - |
+| ADIB.AE | - | no data | no data from Yahoo (tried ADIB.AE, ADIB.AD, Twelve Data); add data/ADIB.AE.csv | - | - |
 | DEWA.AE | 2.99 | red | M SZ 3-3.14 (best) prio - | sideways / down / up | 2.9336 |
-| ADNOCGAS.AE | - | no data | no data from Yahoo (tried ADNOCGAS.AE, ADNOCGAS.AD); add data/ADNOCGAS.AE.csv | - | - |
+| ADNOCGAS.AE | - | no data | no data from Yahoo (tried ADNOCGAS.AE, ADNOCGAS.AD, Twelve Data); add data/ADNOCGAS.AE.csv | - | - |
 | DU.AE | 15.3 | none | - | up / sideways / up | 14.665 |
-| ADNOCLS.AE | - | no data | no data from Yahoo (tried ADNOCLS.AE, ADNOCLS.AD); add data/ADNOCLS.AE.csv | - | - |
-| ADNOCDRILL.AE | - | no data | no data from Yahoo (tried ADNOCDRILL.AE, ADNOCDRILL.AD); add data/ADNOCDRILL.AE.csv | - | - |
+| ADNOCLS.AE | - | no data | no data from Yahoo (tried ADNOCLS.AE, ADNOCLS.AD, Twelve Data); add data/ADNOCLS.AE.csv | - | - |
+| ADNOCDRILL.AE | - | no data | no data from Yahoo (tried ADNOCDRILL.AE, ADNOCDRILL.AD, Twelve Data); add data/ADNOCDRILL.AE.csv | - | - |
 | AIRARABIA.AE | 5.3 | red | W SZ 5.45-5.6 (best) prio - | down / sideways / up | 5.2482 |
 | EMAARDEV.AE | 14.62 | none | - | sideways / down / sideways | 14.59 |
-| ADNOCDIST.AE | - | no data | no data from Yahoo (tried ADNOCDIST.AE, ADNOCDIST.AD); add data/ADNOCDIST.AE.csv | - | - |
+| ADNOCDIST.AE | - | no data | no data from Yahoo (tried ADNOCDIST.AE, ADNOCDIST.AD, Twelve Data); add data/ADNOCDIST.AE.csv | - | - |
 | SALIK.AE | 6.1 | red | W SZ 6.2-6.44 (best) prio AAA | down / down / up | 5.891 |
-| SIB.AE | - | no data | no data from Yahoo (tried SIB.AE, SIB.AD); add data/SIB.AE.csv | - | - |
-| AMR.AE | - | no data | no data from Yahoo (tried AMR.AE, AMR.AD); add data/AMR.AE.csv | - | - |
-| PUREHEALTH.AE | - | no data | no data from Yahoo (tried PUREHEALTH.AE, PUREHEALTH.AD); add data/PUREHEALTH.AE.csv | - | - |
-| BOROUGE.AE | - | no data | no data from Yahoo (tried BOROUGE.AE, BOROUGE.AD); add data/BOROUGE.AE.csv | - | - |
+| SIB.AE | - | no data | no data from Yahoo (tried SIB.AE, SIB.AD, Twelve Data); add data/SIB.AE.csv | - | - |
+| AMR.AE | - | no data | no data from Yahoo (tried AMR.AE, AMR.AD, Twelve Data); add data/AMR.AE.csv | - | - |
+| PUREHEALTH.AE | - | no data | no data from Yahoo (tried PUREHEALTH.AE, PUREHEALTH.AD, Twelve Data); add data/PUREHEALTH.AE.csv | - | - |
+| BOROUGE.AE | - | no data | no data from Yahoo (tried BOROUGE.AE, BOROUGE.AD, Twelve Data); add data/BOROUGE.AE.csv | - | - |
 | TALABAT.AE | 1.16 | red | M SZ 1.15-1.34 (best) prio A; M SZ 1.12-1.33 (best) prio - | up / up / sideways | 1.1676 |
 | PARKIN.AE | 6.88 | green | W DZ 6.58-6.7 (average) prio A | sideways / up / up | 6.6772 |
 | ETIHADENERGY.AE | 2.35 | none | - | sideways / down / sideways | 2.5473 |
-| DANA.AE | - | no data | no data from Yahoo (tried DANA.AE, DANA.AD); add data/DANA.AE.csv | - | - |
-| APEX.AE | - | no data | no data from Yahoo (tried APEX.AE, APEX.AD); add data/APEX.AE.csv | - | - |
-| PRESIGHT.AE | - | no data | no data from Yahoo (tried PRESIGHT.AE, PRESIGHT.AD); add data/PRESIGHT.AE.csv | - | - |
+| DANA.AE | - | no data | no data from Yahoo (tried DANA.AE, DANA.AD, Twelve Data); add data/DANA.AE.csv | - | - |
+| APEX.AE | - | no data | no data from Yahoo (tried APEX.AE, APEX.AD, Twelve Data); add data/APEX.AE.csv | - | - |
+| PRESIGHT.AE | - | no data | no data from Yahoo (tried PRESIGHT.AE, PRESIGHT.AD, Twelve Data); add data/PRESIGHT.AE.csv | - | - |
 | EMPOWER.AE | 1.67 | green | M DZ 1.49-1.64 (best) prio A | down / sideways / sideways | 1.6507 |
-| LULU.AE | - | no data | no data from Yahoo (tried LULU.AE, LULU.AD); add data/LULU.AE.csv | - | - |
-| NMDCENR.AE | - | no data | no data from Yahoo (tried NMDCENR.AE, NMDCENR.AD); add data/NMDCENR.AE.csv | - | - |
-| SPACE42.AE | - | no data | no data from Yahoo (tried SPACE42.AE, SPACE42.AD); add data/SPACE42.AE.csv | - | - |
+| LULU.AE | - | no data | no data from Yahoo (tried LULU.AE, LULU.AD, Twelve Data); add data/LULU.AE.csv | - | - |
+| NMDCENR.AE | - | no data | no data from Yahoo (tried NMDCENR.AE, NMDCENR.AD, Twelve Data); add data/NMDCENR.AE.csv | - | - |
+| SPACE42.AE | - | no data | no data from Yahoo (tried SPACE42.AE, SPACE42.AD, Twelve Data); add data/SPACE42.AE.csv | - | - |
 | UPP.AE | 0.718 | red | M SZ 0.7-0.795 (best) prio AA | sideways / down / up | 0.67175 |
 | DEYAAR.AE | 0.912 | red | M SZ 0.805-0.965 (best) prio AA | down / sideways / up | 0.85513 |
-| ANAN.AE | - | no data | no data from Yahoo (tried ANAN.AE, ANAN.AD); add data/ANAN.AE.csv | - | - |
+| ANAN.AE | - | no data | no data from Yahoo (tried ANAN.AE, ANAN.AD, Twelve Data); add data/ANAN.AE.csv | - | - |
 | AMLAK.AE | 1.35 | cyan | W DZ 1.18-1.215 (best) prio A | down / down / sideways | 1.3368 |
 | AIRLINK.KA | 95.04 | green | W DZ 85.45-89.62 (average) prio A | down / down / sideways | 103.97 |
 | ATRL.KA | 837.34 | green | M DZ 825.56-934 (average) prio AA | up / up / down | 878.97 |
