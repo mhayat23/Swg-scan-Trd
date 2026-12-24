@@ -16,6 +16,7 @@ import html
 from .markets import MARKETS, OPTIONAL_MARKETS
 from .params import DECK_ENTRY_TFS
 from .profile import PROFILE
+from .ui import BASE_CSS, dubai, shortlist_card, stamp_html
 
 GROUPS = PROFILE["groups"]
 TF_ORDER = [tf for _, tfs, _ in GROUPS for tf in tfs]
@@ -106,7 +107,7 @@ def _cell_md(s: dict | None) -> str:
 def comparison_md(results: list[dict], stamp: str, shortlist_rows: list[dict]) -> str:
     cells = best_cells(results)
     na = " n/a = the deck does not use this time frame for that market, so it is not scanned. " if PROFILE["deck_only"] else " "
-    lines = [f"# {PROFILE['title']} - {stamp} UTC", "",
+    lines = [f"# {PROFILE['title']} - {dubai(stamp)}", "",
              "Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long · ▼ short · "
              "number = score 0-100 · ⚡ entry already reached · · = nothing valid right now · "
              "◆ = the deck's own entry time frame for that market (forex and crypto 2h, 4h, D; commodities and indices 1h, 2h, D)."
@@ -144,23 +145,19 @@ def comparison_md(results: list[dict], stamp: str, shortlist_rows: list[dict]) -
 
 
 _CSS = """
-:root{color-scheme:dark;--bg:#0f1419;--panel:#171d24;--line:#2a323c;--tx:#e6ebf0;--mut:#8a97a6;--deck:#f5b942}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.4 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;padding:26px 30px}
-.wrap{max-width:1560px;margin:0 auto}h1{font-size:21px;margin:0 0 4px}.sub{color:var(--mut);margin-bottom:14px}
-.warn{background:#3a2a10;border:1px solid #8a6417;color:#f5c969;padding:8px 12px;border-radius:8px;margin-bottom:16px;font-weight:600;font-size:13px}
-.grid{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start}@media (max-width:1100px){.grid{grid-template-columns:1fr}}
-.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:18px}
-.panel h2{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin:0 0 10px}
-.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{padding:6px 5px;text-align:center;border-bottom:1px solid var(--line)}
-th{font-size:12px;color:var(--mut);font-weight:600}td.mk{text-align:left;font-weight:700;min-width:92px}td.mk small{display:block;color:var(--mut);font-weight:400;font-size:11px}
-.grp th{border-bottom:none;padding-bottom:2px;color:var(--tx);font-size:12px}.g1{background:#1d2530}.g2{background:#1d2a28}
-.sepL{border-left:2px solid var(--line)}td.cell{min-width:104px}td.deck{box-shadow:inset 0 0 0 1.5px var(--deck);border-radius:6px}
-.chip{display:flex;flex-direction:column;align-items:center;border-radius:7px;padding:3px 4px;line-height:1.2}.chip b{font-size:12px}.chip .sc{font-size:15px;font-weight:700}.chip .st{font-size:11px;opacity:.9}
-.Ap{background:rgba(31,169,113,.20);color:#5fe3a8}.A{background:rgba(59,130,246,.18);color:#8db8ff}.B{background:rgba(107,118,132,.18);color:#aab4c0}
-.none{color:#46505c}.na{color:#46505c;font-size:11px;background:repeating-linear-gradient(135deg,transparent 0 6px,rgba(255,255,255,.03) 6px 12px)}
-.legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;color:var(--mut);font-size:12px;align-items:center}.dot{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
-.long{color:#5fe3a8}.short{color:#ff8b8b}td.bar{width:80px}td.bar i{display:block;height:7px;border-radius:4px;background:#3b82f6}tr.sepRow td{border-top:2px solid var(--line)}
-.note{color:var(--mut);font-size:12px;margin-top:10px}td.left,th.left{text-align:left}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start}@media (max-width:1150px){.grid{grid-template-columns:1fr}}
+.mx th,.mx td{text-align:center;padding:8px 6px}.mx th.l,.mx td.mk{text-align:left;padding-left:14px}
+.mx tr.grp th{background:#fff;border-top:none;border-bottom:none;padding:10px 6px 4px;font-size:11.5px;color:var(--navy);letter-spacing:.03em}
+.mx tr.grp th.g1{box-shadow:inset 0 -2px 0 #1d4ed8}.mx tr.grp th.g2{box-shadow:inset 0 -2px 0 #0f8a4b}.mx tr.grp th.g0{box-shadow:inset 0 -2px 0 #94a3b8}
+.sepL{border-left:1px solid var(--line)}td.cell{min-width:96px}
+td.deck .chip,td.deck.empty1{outline:1.5px solid #f2a93b;outline-offset:1px}
+.chip{display:inline-flex;flex-direction:column;align-items:center;border-radius:8px;padding:3px 8px;line-height:1.2;min-width:80px}
+.chip b{font-size:11px;letter-spacing:.03em}.chip .sc{font-size:15px;font-weight:700}.chip .st{font-size:11px;opacity:.85}
+.Ap{background:#dff5e8;color:#0b6b3a}.A{background:#e0eaff;color:#1a40a8}.B{background:#eef1f5;color:#4a5667}
+.none{color:#b4bdc9}.na{color:#b4bdc9;font-size:11px;background:repeating-linear-gradient(135deg,transparent 0 6px,rgba(15,27,45,.035) 6px 12px)}
+.legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;color:var(--mut);font-size:12px;align-items:center}
+.dot{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+td.bar{width:90px}td.bar{vertical-align:middle}td.bar i{display:inline-block;vertical-align:middle;height:7px;border-radius:4px;background:#1d4ed8}tr.sepRow td{border-top:2px solid var(--line)}
 """
 
 
@@ -170,6 +167,12 @@ def _chip(s: dict) -> str:
     on = " ⚡" if s["state"] == "triggered" else ""
     return (f'<div class="chip {cls}" title="{html.escape(_tip(s))}"><b>{html.escape(s["tier"])}</b>'
             f'<span class="sc">{s["score"]}</span><span class="st">{arrow} {html.escape(SHORT[s["strategy"]])}{on}</span></div>')
+
+
+def _order_text(s: dict) -> str:
+    fill = s["deeper_entry"] if s.get("deeper_entry") is not None else s["entry"]
+    limit = s["order"] == "limit" or s.get("deeper_entry") is not None
+    return ("Buy" if s["side"] == "long" else "Sell") + (" limit " if limit else " stop ") + _p(fill)
 
 
 def comparison_html(results: list[dict], stamp: str, shortlist_rows: list[dict]) -> str:
@@ -196,34 +199,29 @@ def comparison_html(results: list[dict], stamp: str, shortlist_rows: list[dict])
         body += f"<tr>{tds}</tr>"
     board = ""
     for row in scoreboard(cells):
-        board += (f'<tr class="{"sepRow" if row["tf"] in FIRST_OF_GROUP else ""}"><td>{row["tf"]}</td><td>{row["a_plus"]}</td>'
+        board += (f'<tr class="{"sepRow" if row["tf"] in FIRST_OF_GROUP else ""}"><td class="l"><b>{row["tf"]}</b></td><td>{row["a_plus"]}</td>'
                   f'<td>{row["a"]}</td><td>{row["b"]}</td><td>{row["all"]}</td><td>{row["avg"]}</td>'
                   f'<td class="bar"><i style="width:{row["avg"]}%"></i></td></tr>')
-    if shortlist_rows:
-        short = "".join(
-            f'<tr><td class="left"><b>{html.escape(s["market"])}</b></td><td>{s["tf"]}</td><td>{SHORT[s["strategy"]]}</td>'
-            f'<td class="{s["side"]}">{s["side"].title()}</td><td>{s["tier"]} {s["score"]}</td></tr>' for s in shortlist_rows)
-        short = ('<table><tr><th class="left">Market</th><th>TF</th><th>Strategy</th><th>Side</th><th>Tier</th></tr>'
-                 + short + "</table>")
-    else:
-        short = '<div class="note">None right now.</div>'
+    short = shortlist_card(shortlist_rows, SHORT, _order_text, _p, True, "market")
     na_legend = ("<span>n/a = the deck does not use this time frame for that market (not scanned)</span>"
                  if PROFILE["deck_only"] else "")
     title = html.escape(PROFILE["title"])
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{title}</title><style>{_CSS}</style></head><body><div class="wrap">
-<h1>{title}</h1>
-<div class="sub">{html.escape(PROFILE["subtitle"])} &middot; updated {html.escape(stamp)} UTC &middot; forex, metals, oil and indices: day starts 17:00 New York; crypto: 00:00 UTC</div>
-<div class="warn">Technical screen only, not investment advice. Scores order setups; they are not win rates and nothing here is backtested. Hover a cell for entry, stop and target.</div>
-<div class="grid"><div><div class="panel"><h2>Best setup per market &times; time frame</h2><div class="scroll"><table>
+<title>{title}</title><style>{BASE_CSS}{_CSS}</style></head><body><div class="wrap">
+<div class="bar"><div><h1>{title}</h1><div class="sub">{html.escape(PROFILE["subtitle"])}</div></div>
+<div class="when">Updated {stamp_html(stamp)}</div></div>
+{short}
+<div class="grid"><div><section class="card"><header><h2>Best setup per market &times; time frame</h2><span class="hint">hover a cell for entry, stop and target</span></header>
+<div class="body"><div class="scroll"><table class="mx">
 <tr class="grp"><th></th>{groups}</tr>
-<tr><th></th>{head}</tr>{body}</table></div>
-<div class="legend"><span><span class="dot" style="background:rgba(31,169,113,.5)"></span>A+ (70+)</span><span><span class="dot" style="background:rgba(59,130,246,.5)"></span>A (50&ndash;69)</span><span><span class="dot" style="background:rgba(107,118,132,.5)"></span>B</span>
-<span><span class="dot" style="box-shadow:inset 0 0 0 1.5px var(--deck)"></span>the deck's own time frame for that market (forex/crypto 2h, 4h, D &middot; commodities and indices 1h, 2h, D)</span>
+<tr><th class="l">Market</th>{head}</tr>{body}</table></div>
+<div class="legend"><span><span class="dot" style="background:#0f8a4b"></span>A+ (70+)</span><span><span class="dot" style="background:#1d4ed8"></span>A (50&ndash;69)</span><span><span class="dot" style="background:#cbd5e1"></span>B</span>
+<span><span class="dot" style="outline:1.5px solid #f2a93b"></span>the deck's own time frame (forex/crypto 2h, 4h, D &middot; commodities and indices 1h, 2h, D)</span>
 <span>&#9650; long &nbsp;&#9660; short &nbsp;&middot;&nbsp; number = score 0&ndash;100 &nbsp;&middot;&nbsp; &#9889; entry already reached</span>{na_legend}</div>
-<div class="note">{html.escape(PROFILE["grid_note"])}</div></div></div>
-<div><div class="panel"><h2>Time-frame scoreboard</h2><table><tr><th>TF</th><th>A+</th><th>A</th><th>B</th><th>All</th><th>Avg</th><th></th></tr>{board}</table>
-<div class="note">Best setup per market, counted by time frame. This counts setups, not results; a backtest is needed to say which time frame performs best.</div></div>
-<div class="panel"><h2>Shortlist &middot; max 2 per side</h2>{short}</div></div></div></div></body></html>
+<div class="note">{html.escape(PROFILE["grid_note"])}</div></div></section></div>
+<div><section class="card"><header><h2>Time-frame scoreboard</h2></header><div class="scroll"><table><thead><tr><th class="l">TF</th><th>A+</th><th>A</th><th>B</th><th>All</th><th>Avg</th><th></th></tr></thead><tbody>{board}</tbody></table></div>
+<div class="body"><div class="note">Best setup per market, counted by time frame. This counts setups, not results; a backtest is needed to say which time frame performs best.</div></div></section></div></div>
+<div class="foot">Technical screen only, not investment advice. Scores order setups; they are not win rates and nothing here is backtested. Forex, metals, oil and indices: day starts 17:00 New York (02:00 Dubai in winter); crypto: 00:00 UTC (04:00 Dubai). All times on this page are Dubai time.</div>
+</div></body></html>
 """

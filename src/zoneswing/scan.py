@@ -40,6 +40,7 @@ from .ftf import evaluate_ftf
 from .markets import LTFS, MARKETS, OPTIONAL_MARKETS, tfs_for
 from .params import P
 from .setups import STRATEGY_NAMES, Setup, evaluate_patterns
+from .ui import dubai, dubai_ts
 
 TIER_RANK = {"A+": 0, "A": 1, "B": 2, "rejected": 3}
 
@@ -68,11 +69,11 @@ def apply_lifecycle(setups: list[Setup], finest: pd.DataFrame) -> None:
                 s.state, s.tier, s.status = "invalid", "rejected", "rejected"
                 s.rejects.append("price crossed the stop " + ("before the entry (deck: reject)" if not hit_entry
                                  else "in the same candle as the entry (cannot tell which came first)"))
-                s.notes.append(f"invalidated at {ts:%Y-%m-%d %H:%M} UTC")
+                s.notes.append(f"invalidated at {dubai_ts(ts)}")
                 break
             if hit_entry:
                 s.state = "triggered"
-                s.notes.append(f"entry level already reached at {ts:%Y-%m-%d %H:%M} UTC")
+                s.notes.append(f"entry level already reached at {dubai_ts(ts)}")
                 break
 
 
@@ -233,7 +234,7 @@ def _table(rows: list[dict]) -> list[str]:
 def high_probability_md(results: list[dict], stamp: str) -> str:
     sets = _all_setups(results)
     live = [s for s in sets if s["tier"] != "rejected"]
-    lines = [f"# High-probability setups - {stamp} UTC", "",
+    lines = [f"# High-probability setups - {dubai(stamp)}", "",
              "Only setups that passed every hard rule from the course deck are listed. **Score** (0-100) adds up the deck's "
              "probability enhancers; A+ is 70 and above, A is 50-69. The score orders setups, it is **not** a win rate and has "
              "not been backtested. Entry: STOP = order beyond a level, LIMIT = resting order at a zone. "
@@ -260,7 +261,7 @@ def high_probability_md(results: list[dict], stamp: str) -> str:
 
 def all_setups_md(results: list[dict], stamp: str) -> str:
     sets = _all_setups(results)
-    lines = [f"# All setups - {stamp} UTC", "", "## Flags", "",
+    lines = [f"# All setups - {dubai(stamp)}", "", "## Flags", "",
              "| Market | Price | Flag | Weekly/monthly zones | Trend M / W / D | EMA20 (D) |", "|---|---|---|---|---|---|"]
     for r in results:
         if "error" in r:

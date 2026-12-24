@@ -56,7 +56,7 @@ def test_markdown_and_html_show_every_market_time_frame_and_deck_marks():
     want = sum(tf in DECK_ENTRY_TFS[t] and applicable(t, tf) for t in ("forex", "commodity") for tf in TF_ORDER)
     assert page.count('class="cell deck') == want                           # outlines only on the deck's own time frames
     assert "Sell stop 1.1" in page and "TRIGGERED" in page                  # hover text
-    assert "<script" not in page and "color-scheme:dark" in page            # static dark page, nothing to run
+    assert "<script" not in page and "color-scheme:dark" not in page        # static light page, nothing to run
 
 
 def test_deck_only_marks_other_time_frames_not_applicable(monkeypatch):
@@ -80,3 +80,15 @@ def test_cli_writes_comparison_files(tmp_path, monkeypatch):
     assert (tmp_path / "results" / "comparison.md").read_text().startswith(f"# {PROFILE['title']}")
     assert "<table>" in (tmp_path / "docs" / "index.html").read_text()
     assert scan.main(["--out", str(tmp_path / "r2")]) == 0 and not (tmp_path / "r2" / "docs").exists()
+
+
+def test_shortlist_comes_first_and_times_are_dubai_time():
+    sl = shortlist([s for r in RESULTS for s in r.get("setups", []) if s["tier"] != "rejected"])
+    page = comparison_html(RESULTS, "2026-12-19 10:00", sl)
+    assert page.index("Shortlisted trades") < page.index("Best setup per market &times;")        # shortlist right under the tabs
+    assert "19 Dec 2026, 14:00 Dubai time" in page and "10:00 UTC" not in page
+    assert "Sell stop 1.1" in page and "Target (2R)" in page
+    md = comparison_md(RESULTS, "2026-12-19 10:00", sl)
+    assert "19 Dec 2026, 14:00 Dubai time" in md
+    empty = comparison_html(RESULTS, "2026-12-19 10:00", [])
+    assert "No shortlisted trade right now" in empty
