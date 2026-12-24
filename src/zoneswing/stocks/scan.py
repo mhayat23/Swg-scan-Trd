@@ -73,7 +73,7 @@ def main(argv: list[str] | None = None) -> int:
             from .demo import make_demo
             daily, source, note = make_demo(t, now.normalize()), "demo", ""
         else:
-            daily, source, note = load_history(t, cfg, ROOT / "data")
+            daily, source, note = load_history(t, cfg, ROOT / "data", m.get("yahoo"))
             time.sleep(0.4)
         if daily is None:
             results.append({"market": t, "error": note, **extra})

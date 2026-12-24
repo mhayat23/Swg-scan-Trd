@@ -64,6 +64,28 @@ def fetch_yahoo(ticker: str, years: int) -> pd.DataFrame | None:
     return None
 
 
+UAE_SUFFIXES = (".AE", ".AD")        # Yahoo's DFM suffix, then the Abu Dhabi (ADX) suffix (not confirmed; tried automatically)
+
+
+def yahoo_symbols(ticker: str, extra: str | None = None) -> list[str]:
+    """Yahoo symbols to try for one stock: the ones named in stocks.csv (column `yahoo`), then the ticker itself, and for
+    UAE stocks the other exchange suffix too (DFM and ADX stocks both end in .AE in stocks.csv)."""
+    out = [x for x in (extra or "").replace(",", " ").replace(";", " ").split() if x]
+    out.append(ticker)
+    if ticker.endswith(".AE"):
+        out += [ticker[:-3] + sfx for sfx in UAE_SUFFIXES]
+    return list(dict.fromkeys(out))
+
+
+def fetch_yahoo_any(ticker: str, years: int, extra: str | None = None) -> tuple[pd.DataFrame | None, str]:
+    """First Yahoo symbol that returns candles -> (frame, symbol used)."""
+    for sym in yahoo_symbols(ticker, extra):
+        df = fetch_yahoo(sym, years)
+        if df is not None:
+            return df, sym
+    return None, ""
+
+
 def fetch_psx(ticker: str) -> pd.DataFrame | None:
     """PSX's own data portal via the free `psxdata` library."""
     symbol = ticker.split(".")[0]
@@ -125,16 +147,18 @@ def read_manual_csv(path: Path) -> pd.DataFrame | None:
     return clean(out)
 
 
-def load_history(ticker: str, cfg: dict, data_dir: Path) -> tuple[pd.DataFrame | None, str, str]:
+def load_history(ticker: str, cfg: dict, data_dir: Path, yahoo: str | None = None) -> tuple[pd.DataFrame | None, str, str]:
     """Return (daily frame, source label, note). The frame is None when nothing could be loaded."""
     years = cfg["history_years"]
     region = region_of(ticker)
     if region == "PSX":
         auto, src = fetch_psx(ticker), "PSX portal"
         if auto is None:
-            auto, src = fetch_yahoo(ticker, years), "Yahoo"
+            auto, sym = fetch_yahoo_any(ticker, years, yahoo)
+            src = "Yahoo" if sym in ("", ticker) else f"Yahoo {sym}"
     else:
-        auto, src = fetch_yahoo(ticker, years), "Yahoo"
+        auto, sym = fetch_yahoo_any(ticker, years, yahoo)
+        src = "Yahoo" if sym in ("", ticker) else f"Yahoo {sym}"
 
     manual = None
     csv_path = Path(data_dir) / f"{ticker}.csv"
@@ -149,7 +173,8 @@ def load_history(ticker: str, cfg: dict, data_dir: Path) -> tuple[pd.DataFrame |
     if manual is not None:
         return manual, "CSV", "automatic download failed; using CSV only"
     where = "PSX portal / Yahoo" if region == "PSX" else "Yahoo"
-    return None, "none", f"no data from {where}; add data/{ticker}.csv"
+    tried = ", ".join(yahoo_symbols(ticker, yahoo))
+    return None, "none", f"no data from {where} (tried {tried}); add data/{ticker}.csv"
 
 
 def build_stock_frames(daily: pd.DataFrame, now: pd.Timestamp | None = None) -> dict[str, pd.DataFrame]:

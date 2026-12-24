@@ -114,3 +114,21 @@ def test_full_demo_run_writes_every_file(tmp_path):
     for t in ("HUBC.KA", "LUCK.KA", "EMAAR.AE", "DEWA.AE"):
         assert all(s["side"] == "long" for s in rows[t].get("setups", []))
     assert "No stocks" not in page
+
+
+def test_uae_stock_tries_the_other_exchange_suffix_and_a_csv_override(tmp_path, monkeypatch):
+    assert sd.yahoo_symbols("ADIB.AE") == ["ADIB.AE", "ADIB.AD"]
+    assert sd.yahoo_symbols("AAPL") == ["AAPL"]
+    assert sd.yahoo_symbols("X.AE", "X1.AD; X2.AD") == ["X1.AD", "X2.AD", "X.AE", "X.AD"]
+    auto = make_demo("X", pd.Timestamp("2026-12-18"), years=2)
+    tried = []
+
+    def fake(sym, years):
+        tried.append(sym)
+        return auto if sym == "ADIB.AD" else None
+    monkeypatch.setattr(sd, "fetch_yahoo", fake)
+    df, src, note = sd.load_history("ADIB.AE", {"history_years": 15}, tmp_path)
+    assert tried == ["ADIB.AE", "ADIB.AD"] and src == "Yahoo ADIB.AD" and df.equals(auto)
+    monkeypatch.setattr(sd, "fetch_yahoo", lambda s, y: None)
+    df, src, note = sd.load_history("ADIB.AE", {"history_years": 15}, tmp_path)
+    assert df is None and "tried ADIB.AE, ADIB.AD" in note and "data/ADIB.AE.csv" in note
