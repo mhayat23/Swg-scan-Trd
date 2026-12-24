@@ -35,7 +35,7 @@ contains the other three; the extra tabs are the same data filtered. The Stocks 
 | SP500, UK100, JP225 | **Yahoo Finance** (`^GSPC`, `^FTSE`, `^N225`, cash indices) until you add an OANDA token; then OANDA (`SPX500_USD`, `UK100_GBP`, `JP225_USD`; index CFDs exist only in some account regions, check with `--list-instruments`) |
 | BTCUSD, ETHUSD | Bitstamp public API (no key), Binance market-data host as fallback |
 | BNBUSD, ZECUSD | Binance market-data host (no key; priced in USDT) |
-| 30 US, 30 UAE (DFM, ADX), 30 PSX stocks | Yahoo Finance; PSX data portal first for PSX; your own CSV files in `data/` as a fallback |
+| 30 US, 30 UAE (DFM, ADX), 30 PSX stocks | Yahoo Finance (UAE: `.AE` and `.AD` symbols are both tried); PSX data portal first for PSX; for UAE stocks Yahoo lacks, an optional free Twelve Data key (secret `TWELVEDATA_API_KEY`); your own CSV files in `data/` as the last fallback |
 
 Everything is free: Yahoo, Bitstamp and Binance need no key, a practice OANDA account gives a free token if you want it later, and a
 public GitHub repo has free Actions and free Pages.
@@ -92,7 +92,7 @@ your 4-5 / 8-10 and the deck's 10-15). Change `ZONE_RECENT_DAYS` in `src/zoneswi
 
 **Stocks:** Breakout stops are exactly the breakout candle's low (high for a breakdown). Shorts are generated for US stocks only;
 UAE and PSX stocks are long-only (`allow_short_markets` in `config.json`). A stock with no data, or under about 2 years of Daily
-history, is listed under *Data status* on its tab; add a CSV as described in `data/README.md`.
+history, is listed in the yellow notice at the top of its tab; add a CSV as described in `data/README.md`.
 
 Every number that turns a deck word ("extended", "good gap") into a figure is in `src/zoneswing/params.py`; they are my translations,
 not the deck's. `docs/STRATEGY_ANALYSIS.md` lists the deck's gaps and my assumptions (the 45° trendline slope is not implemented;

@@ -132,3 +132,30 @@ def test_uae_stock_tries_the_other_exchange_suffix_and_a_csv_override(tmp_path, 
     monkeypatch.setattr(sd, "fetch_yahoo", lambda s, y: None)
     df, src, note = sd.load_history("ADIB.AE", {"history_years": 15}, tmp_path)
     assert df is None and "tried ADIB.AE, ADIB.AD" in note and "data/ADIB.AE.csv" in note
+
+
+def test_twelvedata_fallback_for_uae_stocks(tmp_path, monkeypatch):
+    monkeypatch.setattr(sd.time, "sleep", lambda s: None)
+    rows = [{"datetime": f"2026-0{m}-{d:02d}", "open": "1.0", "high": "1.2", "low": "0.9", "close": "1.1", "volume": "1000"}
+            for m in (1, 2) for d in (5, 6, 7)]
+
+    class R:
+        def __init__(self, body): self.body = body
+        def json(self): return self.body
+    calls = []
+
+    def getter(url, params, timeout):
+        calls.append(params["exchange"])
+        return R({"values": rows} if params["exchange"] == "ADX" else {"status": "error", "message": "not found"})
+    df = sd.fetch_twelvedata("ADIB.AE", "key", getter=getter)
+    assert calls == ["ADX"] and len(df) == 6 and df.index.is_monotonic_increasing and df["close"].iloc[-1] == 1.1
+    assert sd.fetch_twelvedata("X.AE", "key", getter=lambda u, params, timeout: R({"status": "error", "message": "bad key"})) is None
+    # wired into load_history only for UAE stocks and only when a key exists
+    monkeypatch.setattr(sd, "fetch_yahoo", lambda s, y: None)
+    monkeypatch.setattr(sd, "fetch_twelvedata", lambda t, k: df)
+    monkeypatch.delenv("TWELVEDATA_API_KEY", raising=False)
+    assert sd.load_history("ADIB.AE", {"history_years": 15}, tmp_path)[0] is None
+    monkeypatch.setenv("TWELVEDATA_API_KEY", "key")
+    got, src, _ = sd.load_history("ADIB.AE", {"history_years": 15}, tmp_path)
+    assert src == "Twelve Data" and got is df
+    assert sd.load_history("AAPL", {"history_years": 15}, tmp_path)[0] is None

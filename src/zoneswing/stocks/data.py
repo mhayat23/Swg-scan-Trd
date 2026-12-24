@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import logging
 import re
+import os
 import time
 from pathlib import Path
 
@@ -86,6 +87,38 @@ def fetch_yahoo_any(ticker: str, years: int, extra: str | None = None) -> tuple[
     return None, ""
 
 
+TWELVE_URL = "https://api.twelvedata.com/time_series"
+TWELVE_EXCHANGES = ("ADX", "DFM")          # Twelve Data lists Abu Dhabi stocks under ADX (MIC XADS)
+
+
+def fetch_twelvedata(ticker: str, key: str, exchanges=TWELVE_EXCHANGES, getter=None) -> pd.DataFrame | None:
+    """Daily candles from Twelve Data (free API key), for UAE stocks Yahoo does not carry."""
+    import requests
+
+    get = getter or requests.get
+    symbol = ticker.split(".")[0]
+    for ex in exchanges:
+        try:
+            r = get(TWELVE_URL, params={"symbol": symbol, "exchange": ex, "interval": "1day", "outputsize": 5000,
+                                        "order": "ASC", "apikey": key}, timeout=30)
+            body = r.json()
+            time.sleep(8)                    # the free plan allows about 8 requests a minute
+            vals = body.get("values") if isinstance(body, dict) else None
+            if not vals:
+                log.info("  twelvedata %s on %s: %s", symbol, ex, (body or {}).get("message", "no rows") if isinstance(body, dict) else "no rows")
+                continue
+            df = pd.DataFrame(vals)
+            df = df.set_index(pd.to_datetime(df["datetime"], errors="coerce"))
+            for c in ("open", "high", "low", "close", "volume"):
+                df[c] = pd.to_numeric(df.get(c), errors="coerce")
+            out = clean(df[["open", "high", "low", "close", "volume"]])
+            if out is not None:
+                return out
+        except Exception as exc:
+            log.info("  twelvedata failed for %s on %s: %s", symbol, ex, exc)
+    return None
+
+
 def fetch_psx(ticker: str) -> pd.DataFrame | None:
     """PSX's own data portal via the free `psxdata` library."""
     symbol = ticker.split(".")[0]
@@ -159,6 +192,9 @@ def load_history(ticker: str, cfg: dict, data_dir: Path, yahoo: str | None = Non
     else:
         auto, sym = fetch_yahoo_any(ticker, years, yahoo)
         src = "Yahoo" if sym in ("", ticker) else f"Yahoo {sym}"
+        key = os.environ.get("TWELVEDATA_API_KEY", "").strip()
+        if auto is None and region == "UAE" and key:
+            auto, src = fetch_twelvedata(ticker, key), "Twelve Data"
 
     manual = None
     csv_path = Path(data_dir) / f"{ticker}.csv"
@@ -174,6 +210,8 @@ def load_history(ticker: str, cfg: dict, data_dir: Path, yahoo: str | None = Non
         return manual, "CSV", "automatic download failed; using CSV only"
     where = "PSX portal / Yahoo" if region == "PSX" else "Yahoo"
     tried = ", ".join(yahoo_symbols(ticker, yahoo))
+    if region == "UAE":
+        tried += ", Twelve Data" if os.environ.get("TWELVEDATA_API_KEY", "").strip() else " (no Twelve Data key set)"
     return None, "none", f"no data from {where} (tried {tried}); add data/{ticker}.csv"
 
 
