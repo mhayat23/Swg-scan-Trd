@@ -29,9 +29,7 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -e ".[stocks]"
-      - name: Scan the 90 stocks (Daily / Weekly / Monthly)
-        env:
-          TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}   # optional: free key, used for UAE stocks Yahoo does not carry
+      - name: Scan the 83 stocks (Daily / Weekly / Monthly)
         run: python -m zoneswing.stocks.scan | tee scan.log
       - name: Show stocks with no data in the run summary
         if: always()

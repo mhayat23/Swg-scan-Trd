@@ -14,15 +14,17 @@ from zoneswing.stocks.scan import P_STOCK, main
 from test_rules import Z, mk_ctx, ohlc_from_close
 
 
-def test_stock_list_is_30_us_30_uae_30_psx():
-    assert len(MARKETS) == 90
+def test_stock_list_is_39_us_14_uae_30_psx():
+    assert len(MARKETS) == 83
     names = [m["name"] for m in MARKETS]
-    assert len(set(names)) == 90
+    assert len(set(names)) == 83
     by = {r: [m for m in MARKETS if m["region"] == r] for r in ("US", "UAE", "PSX")}
-    assert {r: len(v) for r, v in by.items()} == {"US": 30, "UAE": 30, "PSX": 30}
+    assert {r: len(v) for r, v in by.items()} == {"US": 39, "UAE": 14, "PSX": 30}
     assert all(m["name"].endswith(".KA") for m in by["PSX"]) and all(m["name"].endswith(".AE") for m in by["UAE"])
     assert all(m["type"] == "stock" and m["source"] == "stocks" for m in MARKETS)
     assert {"GOOG", "GOOGL", "MSFT", "AMZN", "META"} <= set(names)
+    assert {"ARM", "VRT", "ANET", "ALAB", "PLTR", "CRWD", "SNOW", "DDOG", "INOD", "GTLB"} <= set(names)
+    assert not {"ADIB.AE", "SPACE42.AE", "LULU.AE"} & set(names)      # no Yahoo data, removed
 
 
 def test_region_and_time_frames():
@@ -116,46 +118,27 @@ def test_full_demo_run_writes_every_file(tmp_path):
     assert "No stocks" not in page
 
 
-def test_uae_stock_tries_the_other_exchange_suffix_and_a_csv_override(tmp_path, monkeypatch):
-    assert sd.yahoo_symbols("ADIB.AE") == ["ADIB.AE", "ADIB.AD"]
+def test_stock_can_use_a_yahoo_symbol_override_from_stocks_csv(tmp_path, monkeypatch):
     assert sd.yahoo_symbols("AAPL") == ["AAPL"]
-    assert sd.yahoo_symbols("X.AE", "X1.AD; X2.AD") == ["X1.AD", "X2.AD", "X.AE", "X.AD"]
+    assert sd.yahoo_symbols("EMAAR.AE") == ["EMAAR.AE"]
+    assert sd.yahoo_symbols("X.AE", "X1.AE; X2.AE") == ["X1.AE", "X2.AE", "X.AE"]
     auto = make_demo("X", pd.Timestamp("2026-12-18"), years=2)
     tried = []
 
     def fake(sym, years):
         tried.append(sym)
-        return auto if sym == "ADIB.AD" else None
+        return auto if sym == "X1.AE" else None
     monkeypatch.setattr(sd, "fetch_yahoo", fake)
-    df, src, note = sd.load_history("ADIB.AE", {"history_years": 15}, tmp_path)
-    assert tried == ["ADIB.AE", "ADIB.AD"] and src == "Yahoo ADIB.AD" and df.equals(auto)
+    df, src, note = sd.load_history("X.AE", {"history_years": 15}, tmp_path, "X1.AE")
+    assert tried == ["X1.AE"] and src == "Yahoo X1.AE" and df.equals(auto)
     monkeypatch.setattr(sd, "fetch_yahoo", lambda s, y: None)
-    df, src, note = sd.load_history("ADIB.AE", {"history_years": 15}, tmp_path)
-    assert df is None and "tried ADIB.AE, ADIB.AD" in note and "data/ADIB.AE.csv" in note
+    df, src, note = sd.load_history("X.AE", {"history_years": 15}, tmp_path)
+    assert df is None and "tried X.AE" in note and "data/X.AE.csv" in note
 
 
-def test_twelvedata_fallback_for_uae_stocks(tmp_path, monkeypatch):
-    monkeypatch.setattr(sd.time, "sleep", lambda s: None)
-    rows = [{"datetime": f"2026-0{m}-{d:02d}", "open": "1.0", "high": "1.2", "low": "0.9", "close": "1.1", "volume": "1000"}
-            for m in (1, 2) for d in (5, 6, 7)]
-
-    class R:
-        def __init__(self, body): self.body = body
-        def json(self): return self.body
-    calls = []
-
-    def getter(url, params, timeout):
-        calls.append(params["exchange"])
-        return R({"values": rows} if params["exchange"] == "ADX" else {"status": "error", "message": "not found"})
-    df = sd.fetch_twelvedata("ADIB.AE", "key", getter=getter)
-    assert calls == ["ADX"] and len(df) == 6 and df.index.is_monotonic_increasing and df["close"].iloc[-1] == 1.1
-    assert sd.fetch_twelvedata("X.AE", "key", getter=lambda u, params, timeout: R({"status": "error", "message": "bad key"})) is None
-    # wired into load_history only for UAE stocks and only when a key exists
-    monkeypatch.setattr(sd, "fetch_yahoo", lambda s, y: None)
-    monkeypatch.setattr(sd, "fetch_twelvedata", lambda t, k: df)
-    monkeypatch.delenv("TWELVEDATA_API_KEY", raising=False)
-    assert sd.load_history("ADIB.AE", {"history_years": 15}, tmp_path)[0] is None
-    monkeypatch.setenv("TWELVEDATA_API_KEY", "key")
-    got, src, _ = sd.load_history("ADIB.AE", {"history_years": 15}, tmp_path)
-    assert src == "Twelve Data" and got is df
-    assert sd.load_history("AAPL", {"history_years": 15}, tmp_path)[0] is None
+def test_shariah_tag_is_read_and_shown_on_the_page():
+    by = {m["name"]: m for m in MARKETS}
+    assert by["ARM"]["shariah"] == "Shariah" and by["PLTR"]["shariah"] == "Non-Shariah" and by["SNOW"]["shariah"] == "Disputed"
+    from zoneswing.stocks.page import _shariah_tag
+    assert "Non-Shariah" in _shariah_tag("Non-Shariah") and 'class="shr ok"' in _shariah_tag("Shariah")
+    assert 'class="shr mix"' in _shariah_tag("Disputed") and _shariah_tag("") == ""

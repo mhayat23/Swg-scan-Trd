@@ -11,7 +11,7 @@ Ravi Chandiramani's supply/demand-zone swing course ("Swing Setup") as code. One
 | **1h · 2h · 4h · Daily** | 17 markets, all four time frames on every market, no cap | hourly |
 | **3h · 6h · 8h · 12h · Daily** | 17 markets, all five time frames on every market | hourly |
 | **All time frames** | 17 markets × all eight time frames side by side, the deck's own outlined | hourly |
-| **Stocks** | 90 stocks (30 US, 30 UAE, 30 PSX), Daily entry, Weekly intermediate, Monthly higher time frame | once a day |
+| **Stocks** | 83 stocks (39 US, 14 UAE, 30 PSX), Daily entry, Weekly intermediate, Monthly higher time frame | once a day |
 
 High-probability setups (A+ and A) come first on every tab and in their own files.
 
@@ -35,7 +35,7 @@ contains the other three; the extra tabs are the same data filtered. The Stocks 
 | SP500, UK100, JP225 | **Yahoo Finance** (`^GSPC`, `^FTSE`, `^N225`, cash indices) until you add an OANDA token; then OANDA (`SPX500_USD`, `UK100_GBP`, `JP225_USD`; index CFDs exist only in some account regions, check with `--list-instruments`) |
 | BTCUSD, ETHUSD | Bitstamp public API (no key), Binance market-data host as fallback |
 | BNBUSD, ZECUSD | Binance market-data host (no key; priced in USDT) |
-| 30 US, 30 UAE (DFM, ADX), 30 PSX stocks | Yahoo Finance (UAE: `.AE` and `.AD` symbols are both tried); PSX data portal first for PSX; for UAE stocks Yahoo lacks, an optional free Twelve Data key (secret `TWELVEDATA_API_KEY`); your own CSV files in `data/` as the last fallback |
+| 39 US, 14 UAE (DFM, ADX), 30 PSX stocks | Yahoo Finance only (PSX data portal first for PSX); your own CSV files in `data/` as the last fallback. Stocks Yahoo has no data for were removed from the list |
 
 Everything is free: Yahoo, Bitstamp and Binance need no key, a practice OANDA account gives a free token if you want it later, and a
 public GitHub repo has free Actions and free Pages.
@@ -125,11 +125,11 @@ python -m zoneswing.yahoo                                    # check what Yahoo 
 python -m zoneswing.suite --out results --site docs          # 17 markets, writes the four markets tabs
 python -m zoneswing.suite --markets BTCUSD,XAUUSD            # a subset
 OANDA_ACCOUNT_ID=... python -m zoneswing.suite --list-instruments
-python -m zoneswing.stocks.scan                              # the 90 stocks, writes results/stocks and docs/stocks.html
+python -m zoneswing.stocks.scan                              # the 83 stocks, writes results/stocks and docs/stocks.html
 python -m zoneswing.stocks.scan --demo                       # random sample prices (do not commit the output)
 ```
 
-Change the stock list in `stocks.csv` (columns `ticker,name`; Yahoo symbols: US as is, PSX `.KA`, DFM and ADX `.AE`).
+Change the stock list in `stocks.csv` (columns `ticker,name,market,yahoo,shariah`; `shariah` is the small tag: Shariah, Non-Shariah or Disputed, blank for none; Yahoo symbols: US as is, PSX `.KA`, DFM and ADX `.AE`).
 
 ## Layout
 

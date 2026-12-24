@@ -1,6 +1,7 @@
 """Stocks to scan: the list lives in stocks.csv (columns: ticker,name). Edit that file to add or remove stocks.
 
 Optional column `yahoo`: other Yahoo symbols to try for that stock (separate several with spaces).
+Optional column `shariah`: Shariah, Non-Shariah or Disputed; shown as a small tag next to the ticker (blank = no tag).
 Ticker format is the Yahoo Finance symbol: US as is (AAPL), PSX with .KA (HUBC.KA), DFM and ADX with .AE (EMAAR.AE).
 The market (US / UAE / PSX) is read from the ending of the ticker.
 """
@@ -31,7 +32,8 @@ def read_stocks(path: Path = CSV_PATH) -> list[dict]:
         t = (r.get("ticker") or "").strip()
         if t:
             out.append({"name": t, "label": (r.get("name") or t).strip(), "type": "stock",
-                        "region": region_of(t), "source": "stocks", "yahoo": (r.get("yahoo") or "").strip()})
+                        "region": region_of(t), "source": "stocks", "yahoo": (r.get("yahoo") or "").strip(),
+                        "shariah": (r.get("shariah") or "").strip()})
     return out
 
 

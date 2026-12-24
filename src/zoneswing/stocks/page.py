@@ -36,6 +36,10 @@ def _order(s: dict) -> str:
     return txt + (" - TRIGGERED" if s["state"] == "triggered" else "")
 
 
+def _md_shariah(r: dict) -> str:
+    return f" _({r['shariah']})_" if r.get("shariah") else ""
+
+
 def _region(r: dict) -> str:
     return r.get("region") or "US"
 
@@ -73,10 +77,10 @@ def comparison_md(results: list[dict], stamp: str, shortlist_rows: list[dict], d
                 b = live[0]
                 arrow = "▲" if b["side"] == "long" else "▼"
                 others = "; ".join(f"{SHORT[s['strategy']]} {s['tier']} {s['score']}" for s in live[1:5]) or "-"
-                lines.append(f"| **{r['market']}** {r['label']} | {r['flag']} | {emoji[b['tier']]} {b['tier']} **{b['score']}** {arrow} "
+                lines.append(f"| **{r['market']}** {r['label']}{_md_shariah(r)} | {r['flag']} | {emoji[b['tier']]} {b['tier']} **{b['score']}** {arrow} "
                              f"{SHORT[b['strategy']]} | {_order(b)} | {_p(b['stop'])} | {_p(b['target'])} | {_p(b['room_rr'])} | {others} |")
             else:
-                lines.append(f"| **{r['market']}** {r['label']} | {r['flag']} | · | | | | | |")
+                lines.append(f"| **{r['market']}** {r['label']}{_md_shariah(r)} | {r['flag']} | · | | | | | |")
         lines.append("")
     lines += ["## Shortlist (at most 2 per side)", ""]
     if shortlist_rows:
@@ -106,7 +110,18 @@ td.c,th.c{text-align:center}
 .pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .pill{display:inline-flex;align-items:center;gap:5px;background:#f1f4f8;border:1px solid var(--line);border-radius:999px;padding:2px 9px;font-size:12px;font-weight:600;color:#334155}
 tr.quiet td{white-space:normal;background:#fafbfd}
+.shr{display:inline-block;margin-left:4px;padding:0 6px;border-radius:999px;font-size:10px;font-weight:700;letter-spacing:.02em;vertical-align:middle;border:1px solid}
+.shr.ok{background:#e8f6ee;color:#17693a;border-color:#b6e0c6}.shr.no{background:#fdecec;color:#a12626;border-color:#f3c0c0}.shr.mix{background:#fff6e0;color:#8a5a00;border-color:#f0d49a}
 """
+
+
+def _shariah_tag(value: str) -> str:
+    """Small label next to a ticker: Shariah / Non-Shariah / Disputed (screeners disagree). Blank = no tag."""
+    v = (value or "").strip()
+    if not v:
+        return ""
+    cls = {"shariah": "ok", "non-shariah": "no"}.get(v.lower(), "mix")
+    return f' <span class="shr {cls}">{html.escape(v)}</span>'
 
 
 def _chip(s: dict) -> str:
@@ -124,9 +139,9 @@ def _rows_html(results: list[dict], code: str) -> str:
         dot = f'<span class="dot {flag}" title="{html.escape(FLAG_TEXT.get(flag, ""))}"></span>' if flag in FLAG_TEXT else '<span class="none">–</span>'
         stale = ' <span class="stale">old data</span>' if r.get("stale") else ""
         if not live:
-            quiet.append(f'<span class="pill" title="{html.escape(r.get("label", ""))}">{dot if flag in FLAG_TEXT else ""}{html.escape(r["market"])}{stale}</span>')
+            quiet.append(f'<span class="pill" title="{html.escape(r.get("label", ""))}">{dot if flag in FLAG_TEXT else ""}{html.escape(r["market"])}{stale}{_shariah_tag(r.get("shariah", ""))}</span>')
             continue
-        name = f'<td class="mk">{html.escape(r["market"])}{stale}<small>{html.escape(r.get("label", ""))}</small></td>'
+        name = f'<td class="mk">{html.escape(r["market"])}{stale}{_shariah_tag(r.get("shariah", ""))}<small>{html.escape(r.get("label", ""))}</small></td>'
         b = live[0]
         others = "<br>".join(f'{html.escape(SHORT[s["strategy"]])} {s["tier"]} {s["score"]} {"▲" if s["side"] == "long" else "▼"}' for s in live[1:5]) or "–"
         out += (f'<tr>{name}<td class="c">{dot}</td><td class="c">{_chip(b)}</td><td class="l {b["side"]}">{html.escape(_order(b))}</td>'
@@ -157,7 +172,9 @@ def comparison_html(results: list[dict], stamp: str, shortlist_rows: list[dict],
                      f'A+ {s["a_plus"]} &middot; A {s["a"]} &middot; B {s["b"]}</span></header><div class="scroll"><table><thead>'
                      '<tr><th class="l">Stock</th><th class="c">Flag</th><th class="c">Best setup</th><th class="l">Order</th><th>Stop</th><th>Target</th>'
                      f'<th>Room (R)</th><th class="l">Other setups</th></tr></thead><tbody>{_rows_html(results, code)}</tbody></table></div></section>')
-    short = shortlist_card(shortlist_rows, SHORT, _order_text, _p, False, "stock")
+    tags = {r["market"]: r.get("shariah", "") for r in results}
+    short = shortlist_card([{**s, "tag_html": _shariah_tag(tags.get(s["market"], ""))} for s in shortlist_rows],
+                           SHORT, _order_text, _p, False, "stock")
     bad = [r for r in results if "error" in r]
     notice = ""
     if bad:

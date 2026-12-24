@@ -24,7 +24,7 @@ const T=[["deck.html","Deck time frames","17 markets, the deck's own"],
 ["1h-4h.html","1h · 2h · 4h · Daily","17 markets, all time frames equal"],
 ["3h-12h.html","3h · 6h · 8h · 12h · Daily","17 markets"],
 ["all.html","All time frames","17 markets, side by side"],
-["stocks.html","Stocks","90 stocks, Daily · Weekly · Monthly"]];
+["stocks.html","Stocks","83 stocks, Daily · Weekly · Monthly"]];
 const nav=document.getElementById("tabs"),f=document.getElementById("f"),full=document.getElementById("full");
 function show(i){i=T[i]?i:0;[...nav.children].forEach((b,j)=>b.setAttribute("aria-selected",j==i));f.src=T[i][0];full.href=T[i][0];try{history.replaceState(null,"","#"+i)}catch(e){}}
 T.forEach((t,i)=>{const b=document.createElement("button");b.role="tab";b.innerHTML=t[1]+"<small>"+t[2]+"</small>";b.onclick=()=>show(i);nav.appendChild(b)});

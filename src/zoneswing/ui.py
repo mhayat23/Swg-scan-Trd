@@ -91,7 +91,7 @@ def shortlist_card(rows: list[dict], strategy_names: dict, order_text, p, show_t
     for s in rows:
         room = "-" if s.get("room_rr") is None else f'{s["room_rr"]:.2f}R'
         tf_cell = f'<td>{html.escape(s["tf"])}</td>' if show_tf else ""
-        body += (f'<tr><td class="mk">{html.escape(s["market"])}</td>{tf_cell}'
+        body += (f'<tr><td class="mk">{html.escape(s["market"])}{s.get("tag_html", "")}</td>{tf_cell}'
                  f'<td class="l">{html.escape(strategy_names[s["strategy"]])}</td><td>{side_badge(s["side"])}</td>'
                  f'<td>{badge(s["tier"], s["score"], s["state"] == "triggered")}</td>'
                  f'<td class="l num {s["side"]}">{html.escape(order_text(s))}</td><td class="num">{p(s["stop"])}</td>'

@@ -68,7 +68,7 @@ def main(argv: list[str] | None = None) -> int:
     for i, m in enumerate(stocks, 1):
         t = m["name"]
         log.info("[%d/%d] %s", i, len(stocks), t)
-        extra = {"label": m["label"], "region": m["region"]}
+        extra = {"label": m["label"], "region": m["region"], "shariah": m.get("shariah", "")}
         if a.demo:
             from .demo import make_demo
             daily, source, note = make_demo(t, now.normalize()), "demo", ""
