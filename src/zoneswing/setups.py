@@ -207,6 +207,11 @@ def finish_setup(ctx: Ctx, market_tf: str, strategy: str, side: str, entry: floa
         missing=card.missed(), rejects=rejects, notes=notes, pattern_time=str(df_time))
 
 
+def _wider(side: str, stop: float, atr_tf: float, p) -> float:
+    """Give the stop more room: `stop_extra_atr` x ATR further from the entry than the pattern's own stop."""
+    return stop - p.stop_extra_atr * atr_tf if side == "long" else stop + p.stop_extra_atr * atr_tf
+
+
 def _stop_beyond_zone(ctx: Ctx, side: str, stop: float, zone: Zone | None, notes: list) -> float:
     """Deck: when the stop is near the distal line of the HTF zone, put it beyond the zone."""
     if zone is None:
@@ -245,6 +250,7 @@ def eval_inside(ctx: Ctx, tf: str, side: str) -> Setup | None:
     if is_sideways(df.iloc[:-2], p.sideways_er):
         rejects.append("formed in a sideways structure")
     entry, stop = raw["entry"], raw["stop"]
+    stop = _wider(side, stop, atr_tf, ctx.p)
     if side == "long" and abs(mother["high"] - ins["high"]) < 0.1 * atr_tf:
         entry = float(mother["high"]); notes.append("mother and inside highs are almost equal: entry above both")
     if side == "short" and abs(mother["low"] - ins["low"]) < 0.1 * atr_tf:
@@ -301,6 +307,7 @@ def eval_engulf(ctx: Ctx, tf: str, side: str) -> Setup | None:
     if not at_extreme(df, side, 10):
         rejects.append("not formed at the extreme of a pivot")
     entry, stop = raw["entry"], raw["stop"]
+    stop = _wider(side, stop, atr_tf, ctx.p)
     pair_lo, pair_hi = float(df["low"].iloc[-2:].min()), float(df["high"].iloc[-2:].max())
     kind = "demand" if side == "long" else "supply"
     zone = None
@@ -330,6 +337,7 @@ def _breakout_common(ctx, df, tf, side, raw, label, extra_items) -> Setup:
     p, atr_tf = ctx.p, float(atr(df).iloc[-1])
     rejects, notes = [], []
     entry, stop = raw["entry"], raw["stop"]
+    stop = _wider(side, stop, atr_tf, ctx.p)
     zone = _context_rejects(ctx, side, entry, True, rejects)
     if not raw.get("volume_checked"):
         notes.append("volume not checked (no volume data)")
@@ -389,6 +397,7 @@ def eval_ema820(ctx: Ctx, side: str) -> Setup | None:
     if ctx.trend["D"] != want:
         rejects.append(f"daily trend is not {want} (needs {'HH-HL' if side == 'long' else 'LH-LL'})")
     entry, stop = raw["entry"], raw["stop"]
+    stop = _wider(side, stop, float(atr(df).iloc[-1]), ctx.p)
     opp = "supply" if side == "long" else "demand"
     for z in ctx.opposing_inside(side, entry) + ctx.reacting(opp, entry, good_only=False):
         rejects.append(f"price is in or coming from the opposing weekly/monthly zone {z.label()}")
@@ -439,6 +448,7 @@ def eval_pro_gap(ctx: Ctx, side: str) -> list[Setup]:
     for raw in pro_gap(df, side, ext_atr=ctx.p.ext_atr):
         rejects, notes = [], []
         entry, stop = raw["entry"], raw["stop"]
+        stop = _wider(side, stop, float(atr(df).iloc[-1]), ctx.p)
         for z in ctx.opposing_inside(side, entry):
             rejects.append(f"pro gap lies inside the opposing weekly/monthly zone {z.label()}")
         kind = "demand" if side == "long" else "supply"

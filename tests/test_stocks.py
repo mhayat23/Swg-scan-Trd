@@ -39,7 +39,7 @@ def test_breakout_stop_is_the_breakout_candle_for_stocks_only():
 
     def stop_for(flag):
         ctx = mk_ctx({"D": df}, 100.5, atr_d=2.0, ema_d=100.0, wm=[Z("demand", "W", 101.0, 99.5)],
-                     p=Params(breakout_stop_beyond_zone=flag))
+                     p=Params(breakout_stop_beyond_zone=flag, stop_extra_atr=0.0))
         return _breakout_common(ctx, df, "D", "long", raw, "rectangle_breakout", lambda card: None).stop
 
     assert stop_for(False) == pytest.approx(99.8)           # exactly the breakout candle's low

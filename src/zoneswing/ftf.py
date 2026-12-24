@@ -92,7 +92,7 @@ def eval_ftf(ctx: Ctx, ltf: str, itf: str, side: str) -> Setup | None:
     else:
         entry, far = pick.proximal, pick.distal
     z = pick
-    buf = p.stop_buffer_atr * atr_l
+    buf = (p.stop_buffer_atr + p.stop_extra_atr) * atr_l       # beyond the zone's far line, plus extra room
     stop = far - buf if long else far + buf
 
     # ---- rule 1: HTF context -----------------------------------------------------------------

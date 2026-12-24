@@ -21,6 +21,7 @@ class Params:
     min_rr: float = 2.0
     ftf_rr: float = 3.0          # FTF rule 6: 3:1 to the opposing LTF zone
     stop_buffer_atr: float = 0.1
+    stop_extra_atr: float = 0.5  # extra room beyond the pattern's own stop, in ATR of the trade time frame (0 = the bare pattern stop)
     breakout_stop_beyond_zone: bool = True   # False = breakout stop is exactly the breakout candle's low/high
     # --- market structure ------------------------------------------------------
     sideways_er: float = 0.25    # efficiency ratio (20 bars) below this = sideways structure
