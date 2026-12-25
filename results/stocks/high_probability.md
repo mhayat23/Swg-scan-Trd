@@ -1,4 +1,4 @@
-# High-probability setups - 25 Dec 2026, 01:58 Dubai time
+# High-probability setups - 25 Dec 2026, 07:18 Dubai time
 
 Only setups that passed every hard rule from the course deck are listed. **Score** (0-100) adds up the deck's probability enhancers; A+ is 70 and above, A is 50-69. The score orders setups, it is **not** a win rate and has not been backtested. Entry: STOP = order beyond a level, LIMIT = resting order at a zone. Target is 2R; Room is the reward-to-risk to the nearest opposing zone or EMA 20 (D). TF marked (deck) is one of the course deck's own entry time frames for that market; it is a label only and does not change the score.
 
@@ -20,8 +20,8 @@ _None right now._
 
 ## Watchlist (deck flags)
 
-- **green** (reacting from a best/average weekly or monthly demand zone): AAPL, LLY, AMD, JNJ, MRK, LRCX, VRT, ALAB, CRWD, AIRARABIA.AE, PARKIN.AE, EMPOWER.AE, AIRLINK.KA, ATRL.KA, CNERGY.KA, EFERT.KA, MARI.KA, MLCF.KA, OGDC.KA, PAEL.KA, PPL.KA, PSO.KA, SAZEW.KA, SYS.KA
-- **red** (reacting from a best/average weekly or monthly supply zone): MSFT, GOOGL, META, V, PG, UNH, RTX, ARM, INOD, DEWA.AE, SALIK.AE, TALABAT.AE, UPP.AE, DEYAAR.AE, FCCL.KA, GHNI.KA, MEBL.KA
-- **cyan** (approaching such a zone: set an alert): NVDA, AVGO, ABBV, PLTR, INTC, ORCL, ANET, AMLAK.AE, DGKC.KA, ENGROH.KA, HUBC.KA, MTL.KA, NRL.KA, PIBTL.KA, PRL.KA, SNGP.KA
+- **green** (reacting from a best/average weekly or monthly demand zone): AAPL, MU, AMD, JNJ, AMAT, LRCX, VRT, ALAB, AIRARABIA.AE, PARKIN.AE, EMPOWER.AE, ATRL.KA, CNERGY.KA, EFERT.KA, HUBC.KA, MARI.KA, MLCF.KA, NML.KA, NRL.KA, OGDC.KA, PAEL.KA, PPL.KA, PSO.KA, SAZEW.KA, SYS.KA
+- **red** (reacting from a best/average weekly or monthly supply zone): MSFT, GOOGL, META, LLY, PG, MRK, UNH, RTX, ARM, INOD, GTLB, DEWA.AE, SALIK.AE, TALABAT.AE, UPP.AE, DEYAAR.AE, FCCL.KA, GHNI.KA, MEBL.KA
+- **cyan** (approaching such a zone: set an alert): NVDA, AVGO, ABBV, PLTR, INTC, ORCL, ANET, CRWD, AMLAK.AE, AIRLINK.KA, DGKC.KA, ENGROH.KA, MTL.KA, PIBTL.KA, PRL.KA, SNGP.KA
 
 _Technical screen only, not investment advice._

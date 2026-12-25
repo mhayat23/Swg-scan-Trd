@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-24 21:58",
+  "updated": "2026-12-25 03:18",
   "demo": false,
   "results": [
     {
       "market": "AAPL",
       "type": "stock",
-      "price": 342.429993,
+      "price": 345.670013,
       "flag": "green",
       "flag_zones": [
         "M DZ 273.75-333.02 (best) prio AA"
@@ -15,8 +15,8 @@
         "W": "sideways",
         "D": "down"
       },
-      "ema20_daily": 341.668891,
-      "atr_daily": 6.877968,
+      "ema20_daily": 342.049951,
+      "atr_daily": 6.629541,
       "setups": [
         {
           "market": "AAPL",
@@ -24,11 +24,11 @@
           "strategy": "ftf",
           "side": "short",
           "entry": 352.2699890136719,
-          "stop": 357.9767866548263,
-          "target": 340.856393731363,
+          "stop": 357.827730639582,
+          "target": 341.1545057618516,
           "order": "limit",
           "status": "rejected",
-          "room_rr": 1.34,
+          "room_rr": 1.37,
           "block": "W DZ 325.33-344.63 (best)",
           "deeper_entry": null,
           "score": 21,
@@ -56,15 +56,15 @@
           ],
           "rejects": [
             "no best/average weekly/monthly SZ to react from and weekly/monthly trend is not down",
-            "price is coming from the opposing weekly/monthly zone W DZ 325.33-344.63 (best)",
-            "only 1.3R to W DZ 325.33-344.63 (best) (deck needs 2:1 here)"
+            "price is coming from the opposing weekly/monthly zone M DZ 273.75-333.02 (best)",
+            "only 1.4R to W DZ 325.33-344.63 (best) (deck needs 2:1 here)"
           ],
           "notes": [
-            "D zone 352.27-353.85: reversal, base 1, age 9 bars, achievement 2; W trend sideways",
+            "D zone 352.27-353.85: reversal, base 1, age 10 bars, achievement 2; W trend sideways",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up"
           ],
           "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
+          "pattern_time": "2026-12-24 00:00:00"
         }
       ],
       "label": "Apple",
@@ -77,7 +77,7 @@
     {
       "market": "NVDA",
       "type": "stock",
-      "price": 140.809998,
+      "price": 141.830002,
       "flag": "cyan",
       "flag_zones": [
         "M DZ 86.62-108.92 (best) prio A",
@@ -89,8 +89,8 @@
         "W": "sideways",
         "D": "sideways"
       },
-      "ema20_daily": 140.54132,
-      "atr_daily": 8.971847,
+      "ema20_daily": 140.664052,
+      "atr_daily": 8.594573,
       "setups": [
         {
           "market": "NVDA",
@@ -98,14 +98,14 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 123.27999877929688,
-          "stop": 112.86689172047699,
-          "target": 144.10621289693665,
+          "stop": 113.09325649295407,
+          "target": 143.6534833519825,
           "order": "limit",
           "status": "rejected",
-          "room_rr": 3.8,
-          "block": "W SZ 162.85-179.92 (average)",
+          "room_rr": 1.71,
+          "block": "EMA20(D)",
           "deeper_entry": null,
-          "score": 47,
+          "score": 42,
           "tier": "rejected",
           "deck_tf": true,
           "htf_zone": "M DZ 86.62-108.92 (best)",
@@ -114,8 +114,7 @@
             "best-quality weekly/monthly zone",
             "best-quality FTF: price arrives early after the zone formed",
             "best-quality FTF: explosive leg-out with follow-through",
-            "price-action confluence (S/R level, round number)",
-            "room of 3R or more"
+            "price-action confluence (S/R level, round number)"
           ],
           "missing": [
             "zone priority A (0 price-action concepts)",
@@ -126,17 +125,19 @@
             "best-quality FTF: 2-4 base candles",
             "best-quality FTF: EMA20(D) support (zone near it)",
             "best-quality FTF: weekly/monthly zone nearby",
-            "best-quality FTF: continuation-pattern zone"
+            "best-quality FTF: continuation-pattern zone",
+            "room of 3R or more"
           ],
           "rejects": [
-            "anticipated W trend at the zone is down: FTF trade not possible"
+            "anticipated W trend at the zone is down: FTF trade not possible",
+            "only 1.7R to EMA20(D) (deck needs 2:1 here)"
           ],
           "notes": [
-            "D zone 118.25-123.28: reversal, base 1, age 4 bars, achievement 1; W trend sideways",
+            "D zone 118.25-123.28: reversal, base 1, age 5 bars, achievement 1; W trend sideways",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down"
           ],
           "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
+          "pattern_time": "2026-12-24 00:00:00"
         }
       ],
       "label": "NVIDIA",
@@ -149,9 +150,10 @@
     {
       "market": "MSFT",
       "type": "stock",
-      "price": 460.209991,
+      "price": 466.630005,
       "flag": "red",
       "flag_zones": [
+        "W SZ 492.85-509.15 (best) prio A",
         "M SZ 483.62-553.72 (best) prio -"
       ],
       "trend": {
@@ -159,49 +161,9 @@
         "W": "sideways",
         "D": "down"
       },
-      "ema20_daily": 460.347723,
-      "atr_daily": 14.114076,
-      "setups": [
-        {
-          "market": "MSFT",
-          "tf": "D",
-          "strategy": "engulf",
-          "side": "long",
-          "entry": 460.2099914550781,
-          "stop": 447.54296799617316,
-          "target": 483.6199951171875,
-          "order": "stop",
-          "status": "rejected",
-          "room_rr": 1.85,
-          "block": "M SZ 483.62-553.72 (best)",
-          "deeper_entry": 459.56864370317794,
-          "score": 27,
-          "tier": "rejected",
-          "deck_tf": true,
-          "htf_zone": "",
-          "priority": "",
-          "why": [
-            "EMA20(D): extended or taking support",
-            "no strong opposing zone on its own time frame within 2R",
-            "price-action confluence (round number)"
-          ],
-          "missing": [
-            "best-quality weekly/monthly zone",
-            "zone priority A/AA/AAA",
-            "engulf is near the distal line of the zone"
-          ],
-          "rejects": [
-            "first candle has too much wick (not a leg candle)",
-            "engulfing candle has too much wick (not a leg candle)",
-            "formed in a sideways structure",
-            "not formed at the extreme of a pivot",
-            "not formed inside a best/average weekly or monthly DZ"
-          ],
-          "notes": [],
-          "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
-        }
-      ],
+      "ema20_daily": 460.946035,
+      "atr_daily": 13.582357,
+      "setups": [],
       "label": "Microsoft",
       "region": "US",
       "shariah": "Shariah",
@@ -212,7 +174,7 @@
     {
       "market": "AMZN",
       "type": "stock",
-      "price": 273.23999,
+      "price": 274.209991,
       "flag": "mixed",
       "flag_zones": [
         "W SZ 274.48-287.2 (best) prio A",
@@ -223,8 +185,8 @@
         "W": "sideways",
         "D": "down"
       },
-      "ema20_daily": 260.347498,
-      "atr_daily": 7.563623,
+      "ema20_daily": 261.667735,
+      "atr_daily": 7.198365,
       "setups": [],
       "label": "Amazon",
       "region": "US",
@@ -236,7 +198,7 @@
     {
       "market": "AVGO",
       "type": "stock",
-      "price": 399.649994,
+      "price": 398.380005,
       "flag": "cyan",
       "flag_zones": [
         "W DZ 278-332.49 (best) prio A",
@@ -247,8 +209,8 @@
         "W": "down",
         "D": "up"
       },
-      "ema20_daily": 357.54136,
-      "atr_daily": 18.540783,
+      "ema20_daily": 361.430755,
+      "atr_daily": 17.563583,
       "setups": [
         {
           "market": "AVGO",
@@ -256,11 +218,11 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 362.94000244140625,
-          "stop": 336.9455374338314,
-          "target": 414.9289324565559,
+          "stop": 337.53185733950636,
+          "target": 413.75629264520603,
           "order": "limit",
           "status": "rejected",
-          "room_rr": 2.03,
+          "room_rr": 2.08,
           "block": "D SZ 415.81-424.92",
           "deeper_entry": null,
           "score": 68,
@@ -289,14 +251,14 @@
           "rejects": [
             "W trend is down: FTF trade not possible",
             "anticipated W trend at the zone is down: FTF trade not possible",
-            "only 2.0R to D SZ 415.81-424.92 (deck needs 3:1 here)"
+            "only 2.1R to D SZ 415.81-424.92 (deck needs 3:1 here)"
           ],
           "notes": [
-            "D zone 348.07-362.94: continuation, base 3, age 4 bars, achievement 3; W trend down",
+            "D zone 348.07-362.94: continuation, base 3, age 5 bars, achievement 3; W trend down",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down"
           ],
           "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
+          "pattern_time": "2026-12-24 00:00:00"
         }
       ],
       "label": "Broadcom",
@@ -309,7 +271,7 @@
     {
       "market": "GOOGL",
       "type": "stock",
-      "price": 289.420013,
+      "price": 292.910004,
       "flag": "red",
       "flag_zones": [
         "W SZ 274.96-301.68 (best) prio AA",
@@ -320,8 +282,8 @@
         "W": "down",
         "D": "down"
       },
-      "ema20_daily": 282.527376,
-      "atr_daily": 9.386899,
+      "ema20_daily": 283.516198,
+      "atr_daily": 9.009262,
       "setups": [],
       "label": "Alphabet (Class A)",
       "region": "US",
@@ -333,7 +295,7 @@
     {
       "market": "META",
       "type": "stock",
-      "price": 730.219971,
+      "price": 736.890015,
       "flag": "red",
       "flag_zones": [
         "W SZ 709.33-771.27 (best) prio A"
@@ -343,8 +305,8 @@
         "W": "sideways",
         "D": "up"
       },
-      "ema20_daily": 676.130918,
-      "atr_daily": 23.838403,
+      "ema20_daily": 681.917498,
+      "atr_daily": 23.216374,
       "setups": [],
       "label": "Meta Platforms",
       "region": "US",
@@ -356,7 +318,7 @@
     {
       "market": "GOOG",
       "type": "stock",
-      "price": 285.5,
+      "price": 289.200012,
       "flag": "mixed",
       "flag_zones": [
         "W SZ 272.44-298.15 (best) prio AA",
@@ -368,8 +330,8 @@
         "W": "sideways",
         "D": "down"
       },
-      "ema20_daily": 278.844782,
-      "atr_daily": 9.149982,
+      "ema20_daily": 279.830994,
+      "atr_daily": 8.77427,
       "setups": [],
       "label": "Alphabet (Class C)",
       "region": "US",
@@ -381,7 +343,7 @@
     {
       "market": "TSLA",
       "type": "stock",
-      "price": 394.019989,
+      "price": 393.519989,
       "flag": "mixed",
       "flag_zones": [
         "W SZ 410.65-430.5 (best) prio AA",
@@ -393,8 +355,8 @@
         "W": "sideways",
         "D": "down"
       },
-      "ema20_daily": 381.497216,
-      "atr_daily": 17.108206,
+      "ema20_daily": 382.642242,
+      "atr_daily": 16.350477,
       "setups": [],
       "label": "Tesla",
       "region": "US",
@@ -406,18 +368,18 @@
     {
       "market": "LLY",
       "type": "stock",
-      "price": 1329.22998,
-      "flag": "green",
+      "price": 1349.810059,
+      "flag": "red",
       "flag_zones": [
-        "W DZ 1239.1-1273.5 (best) prio AA"
+        "W SZ 1409.5-1437 (best) prio -"
       ],
       "trend": {
         "M": "up",
         "W": "up",
         "D": "sideways"
       },
-      "ema20_daily": 1356.301094,
-      "atr_daily": 33.179688,
+      "ema20_daily": 1355.6829,
+      "atr_daily": 32.372568,
       "setups": [
         {
           "market": "LLY",
@@ -425,12 +387,12 @@
           "strategy": "ftf",
           "side": "short",
           "entry": 1407.68994140625,
-          "stop": 1471.167822602596,
-          "target": 1280.7341790135579,
+          "stop": 1470.6835504663613,
+          "target": 1281.7027232860273,
           "order": "limit",
           "status": "rejected",
-          "room_rr": 1.91,
-          "block": "D DZ 1272.1-1286.4",
+          "room_rr": 1.19,
+          "block": "D DZ 1285.3-1332.8",
           "deeper_entry": null,
           "score": 53,
           "tier": "rejected",
@@ -456,18 +418,17 @@
             "room of 3R or more"
           ],
           "rejects": [
-            "price is coming from the opposing weekly/monthly zone W DZ 1239.1-1273.5 (best)",
             "W trend is up: FTF trade not possible",
             "anticipated W trend at the zone is up: FTF trade not possible",
-            "only 1.9R to D DZ 1272.1-1286.4 (deck needs 3:1 here)"
+            "only 1.2R to D DZ 1285.3-1332.8 (deck needs 3:1 here)"
           ],
           "notes": [
             "2 nearby level-on-level zones merged: entry at the deepest proximal line, stop beyond the lowest zone (upper zone entry would be 1363.3)",
-            "D zone 1363.3-1389.3: continuation, base 2, age 6 bars, achievement 1; W trend up",
+            "D zone 1363.3-1389.3: continuation, base 2, age 7 bars, achievement 1; W trend up",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up"
           ],
           "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
+          "pattern_time": "2026-12-24 00:00:00"
         }
       ],
       "label": "Eli Lilly",
@@ -480,10 +441,9 @@
     {
       "market": "MU",
       "type": "stock",
-      "price": 771.030029,
-      "flag": "mixed",
+      "price": 760.190002,
+      "flag": "green",
       "flag_zones": [
-        "W SZ 877.55-990 (best) prio AA",
         "W DZ 548.13-727.08 (best) prio A"
       ],
       "trend": {
@@ -491,8 +451,8 @@
         "W": "sideways",
         "D": "up"
       },
-      "ema20_daily": 758.889599,
-      "atr_daily": 58.684812,
+      "ema20_daily": 759.013447,
+      "atr_daily": 56.498036,
       "setups": [],
       "label": "Micron Technology",
       "region": "US",
@@ -504,7 +464,7 @@
     {
       "market": "AMD",
       "type": "stock",
-      "price": 487.619995,
+      "price": 481.100006,
       "flag": "green",
       "flag_zones": [
         "W DZ 370.4-476.92 (best) prio AA"
@@ -514,89 +474,17 @@
         "W": "down",
         "D": "up"
       },
-      "ema20_daily": 466.038483,
-      "atr_daily": 34.99548,
+      "ema20_daily": 467.472913,
+      "atr_daily": 33.505803,
       "setups": [
-        {
-          "market": "AMD",
-          "tf": "D",
-          "strategy": "ema_8_20",
-          "side": "long",
-          "entry": 487.6199951171875,
-          "stop": 445.5022602221476,
-          "target": 473.3900146484375,
-          "order": "stop",
-          "status": "rejected",
-          "room_rr": 0.0,
-          "block": "W SZ 473.39-594 (average)",
-          "deeper_entry": 454.7981783642442,
-          "score": 94,
-          "tier": "rejected",
-          "deck_tf": true,
-          "htf_zone": "W DZ 370.4-476.92 (best)",
-          "priority": "AA",
-          "why": [
-            "price is coming from a weekly/monthly zone of the trade side",
-            "that zone is best quality",
-            "pull-back candle and the next candle have opposite colours (as in the deck)",
-            "one of the first 3 pull-backs after the EMA cross",
-            "no strong opposing zone on its own time frame within 2R",
-            "price-action confluence (S/R level, round number)"
-          ],
-          "missing": [],
-          "rejects": [
-            "price is in or coming from the opposing weekly/monthly zone W SZ 473.39-594 (average)"
-          ],
-          "notes": [],
-          "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
-        },
-        {
-          "market": "AMD",
-          "tf": "D",
-          "strategy": "engulf",
-          "side": "long",
-          "entry": 487.6199951171875,
-          "stop": 445.5022602221476,
-          "target": 473.3900146484375,
-          "order": "stop",
-          "status": "rejected",
-          "room_rr": 0.0,
-          "block": "W SZ 473.39-594 (average)",
-          "deeper_entry": 454.7981783642442,
-          "score": 82,
-          "tier": "rejected",
-          "deck_tf": true,
-          "htf_zone": "W DZ 370.4-476.92 (best)",
-          "priority": "AA",
-          "why": [
-            "best-quality weekly/monthly zone",
-            "zone priority AA (1 price-action concept)",
-            "EMA20(D): extended or taking support",
-            "no strong opposing zone on its own time frame within 2R",
-            "price-action confluence (S/R level, round number)"
-          ],
-          "missing": [
-            "engulf is near the distal line of the zone"
-          ],
-          "rejects": [
-            "first candle has too much wick (not a leg candle)",
-            "formed in a sideways structure",
-            "not formed at the extreme of a pivot",
-            "price is inside the opposing higher-time-frame zone W SZ 473.39-594 (average)"
-          ],
-          "notes": [],
-          "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
-        },
         {
           "market": "AMD",
           "tf": "D",
           "strategy": "ftf",
           "side": "long",
           "entry": 454.45001220703125,
-          "stop": 349.40270616306145,
-          "target": 664.5446242949708,
+          "stop": 350.29651180194435,
+          "target": 662.757013017205,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.18,
@@ -633,11 +521,11 @@
           ],
           "notes": [
             "LTF zone is at the extreme of the weekly/monthly zone: stop placed beyond it (deck rule)",
-            "D zone 403.69-454.45: reversal, base 3, age 4 bars, achievement 1; W trend down",
+            "D zone 403.69-454.45: reversal, base 3, age 5 bars, achievement 1; W trend down",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down"
           ],
           "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
+          "pattern_time": "2026-12-24 00:00:00"
         }
       ],
       "label": "Advanced Micro Devices",
@@ -650,18 +538,16 @@
     {
       "market": "V",
       "type": "stock",
-      "price": 440.76001,
-      "flag": "red",
-      "flag_zones": [
-        "W SZ 405.75-442.23 (best) prio -"
-      ],
+      "price": 447.410004,
+      "flag": "none",
+      "flag_zones": [],
       "trend": {
         "M": "up",
         "W": "up",
         "D": "sideways"
       },
-      "ema20_daily": 428.370878,
-      "atr_daily": 7.763749,
+      "ema20_daily": 430.184128,
+      "atr_daily": 7.693481,
       "setups": [],
       "label": "Visa",
       "region": "US",
@@ -673,7 +559,7 @@
     {
       "market": "XOM",
       "type": "stock",
-      "price": 159.179993,
+      "price": 160.160004,
       "flag": "mixed",
       "flag_zones": [
         "W SZ 157.94-166.03 (best) prio A",
@@ -684,55 +570,17 @@
         "W": "up",
         "D": "down"
       },
-      "ema20_daily": 157.602906,
-      "atr_daily": 3.511945,
+      "ema20_daily": 157.846439,
+      "atr_daily": 3.336807,
       "setups": [
-        {
-          "market": "XOM",
-          "tf": "D",
-          "strategy": "engulf",
-          "side": "long",
-          "entry": 159.17999267578125,
-          "stop": 155.53402080624943,
-          "target": 157.94000244140625,
-          "order": "stop",
-          "status": "rejected",
-          "room_rr": 0.0,
-          "block": "W SZ 157.94-166.03 (best)",
-          "deeper_entry": 156.33601468463505,
-          "score": 64,
-          "tier": "rejected",
-          "deck_tf": true,
-          "htf_zone": "M DZ 149.09-163.6 (best)",
-          "priority": "A",
-          "why": [
-            "best-quality weekly/monthly zone",
-            "EMA20(D): extended or taking support",
-            "price-action confluence (S/R level, round number)"
-          ],
-          "missing": [
-            "zone priority A (0 price-action concepts)",
-            "engulf is near the distal line of the zone",
-            "no strong opposing zone on its own time frame within 2R"
-          ],
-          "rejects": [
-            "first candle has too much wick (not a leg candle)",
-            "formed in a sideways structure",
-            "not formed at the extreme of a pivot",
-            "price is inside the opposing higher-time-frame zone W SZ 157.94-166.03 (best)"
-          ],
-          "notes": [],
-          "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
-        },
         {
           "market": "XOM",
           "tf": "D",
           "strategy": "ftf",
           "side": "short",
           "entry": 161.00999450683594,
-          "stop": 168.13716575515693,
-          "target": 146.75565201019396,
+          "stop": 168.03208294905477,
+          "target": 146.96581762239828,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.0,
@@ -769,11 +617,11 @@
           ],
           "notes": [
             "LTF zone is at the extreme of the weekly/monthly zone: stop placed beyond it (deck rule)",
-            "D zone 161.01-164.9: reversal, base 5, age 8 bars, achievement 3; W trend up",
+            "D zone 161.01-164.9: reversal, base 5, age 9 bars, achievement 3; W trend up",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up"
           ],
           "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
+          "pattern_time": "2026-12-24 00:00:00"
         }
       ],
       "label": "Exxon Mobil",
@@ -786,7 +634,7 @@
     {
       "market": "JNJ",
       "type": "stock",
-      "price": 256.170013,
+      "price": 257.76001,
       "flag": "green",
       "flag_zones": [
         "W DZ 245.17-261.6 (best) prio AA"
@@ -796,8 +644,8 @@
         "W": "sideways",
         "D": "down"
       },
-      "ema20_daily": 260.820119,
-      "atr_daily": 5.484526,
+      "ema20_daily": 260.52868,
+      "atr_daily": 5.215631,
       "setups": [],
       "label": "Johnson & Johnson",
       "region": "US",
@@ -809,7 +657,7 @@
     {
       "market": "MA",
       "type": "stock",
-      "price": 673.369995,
+      "price": 685.48999,
       "flag": "none",
       "flag_zones": [],
       "trend": {
@@ -817,8 +665,8 @@
         "W": "up",
         "D": "sideways"
       },
-      "ema20_daily": 658.397931,
-      "atr_daily": 12.147434,
+      "ema20_daily": 660.978127,
+      "atr_daily": 12.145474,
       "setups": [
         {
           "market": "MA",
@@ -826,8 +674,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 658.989990234375,
-          "stop": 640.7215491572329,
-          "target": 695.5268723886593,
+          "stop": 640.7227251242385,
+          "target": 695.5245204546479,
           "order": "limit",
           "status": "open",
           "room_rr": null,
@@ -858,11 +706,12 @@
           ],
           "rejects": [],
           "notes": [
-            "D zone 648.01-658.99: reversal, base 2, age 1 bars, achievement 1; W trend up",
+            "2 nearby level-on-level zones merged: entry at the deepest proximal line, stop beyond the lowest zone (upper zone entry would be 658.99)",
+            "D zone 648.01-658.99: reversal, base 2, age 2 bars, achievement 1; W trend up",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down"
           ],
           "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
+          "pattern_time": "2026-12-24 00:00:00"
         }
       ],
       "label": "Mastercard",
@@ -875,7 +724,7 @@
     {
       "market": "CSCO",
       "type": "stock",
-      "price": 131.089996,
+      "price": 133.229996,
       "flag": "none",
       "flag_zones": [],
       "trend": {
@@ -883,8 +732,8 @@
         "W": "down",
         "D": "up"
       },
-      "ema20_daily": 117.994783,
-      "atr_daily": 4.534243,
+      "ema20_daily": 119.445755,
+      "atr_daily": 4.416083,
       "setups": [
         {
           "market": "CSCO",
@@ -892,8 +741,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 120.88999938964844,
-          "stop": 111.93945787334596,
-          "target": 138.7910824222534,
+          "stop": 112.01035379185139,
+          "target": 138.64929058524254,
           "order": "limit",
           "status": "rejected",
           "room_rr": null,
@@ -928,11 +777,11 @@
             "anticipated W trend at the zone is down: FTF trade not possible"
           ],
           "notes": [
-            "D zone 114.66-120.89: continuation, base 4, age 4 bars, achievement 3; W trend down",
+            "D zone 114.66-120.89: continuation, base 4, age 5 bars, achievement 3; W trend down",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down"
           ],
           "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
+          "pattern_time": "2026-12-24 00:00:00"
         }
       ],
       "label": "Cisco Systems",
@@ -945,19 +794,18 @@
     {
       "market": "ABBV",
       "type": "stock",
-      "price": 290.73999,
+      "price": 292.619995,
       "flag": "cyan",
       "flag_zones": [
-        "W DZ 246.77-264.34 (best) prio AA",
-        "M DZ 241.2-261.59 (best) prio AA"
+        "W DZ 246.77-264.34 (best) prio AA"
       ],
       "trend": {
         "M": "up",
         "W": "up",
         "D": "down"
       },
-      "ema20_daily": 288.048884,
-      "atr_daily": 6.345104,
+      "ema20_daily": 288.484228,
+      "atr_daily": 6.093312,
       "setups": [],
       "label": "AbbVie",
       "region": "US",
@@ -969,7 +817,7 @@
     {
       "market": "PLTR",
       "type": "stock",
-      "price": 207.830002,
+      "price": 208.160004,
       "flag": "cyan",
       "flag_zones": [
         "W DZ 168.29-179.83 (best) prio A"
@@ -979,8 +827,8 @@
         "W": "sideways",
         "D": "sideways"
       },
-      "ema20_daily": 187.657401,
-      "atr_daily": 8.349164,
+      "ema20_daily": 189.61003,
+      "atr_daily": 7.939224,
       "setups": [],
       "label": "Palantir Technologies",
       "region": "US",
@@ -992,7 +840,7 @@
     {
       "market": "PG",
       "type": "stock",
-      "price": 175.130005,
+      "price": 176.490005,
       "flag": "red",
       "flag_zones": [
         "W SZ 173.85-178.24 (best) prio -"
@@ -1002,8 +850,8 @@
         "W": "up",
         "D": "down"
       },
-      "ema20_daily": 172.938061,
-      "atr_daily": 2.629512,
+      "ema20_daily": 173.276341,
+      "atr_daily": 2.538833,
       "setups": [],
       "label": "Procter & Gamble",
       "region": "US",
@@ -1015,7 +863,7 @@
     {
       "market": "CVX",
       "type": "stock",
-      "price": 208.5,
+      "price": 209.729996,
       "flag": "mixed",
       "flag_zones": [
         "M DZ 185.87-209 (best) prio AA",
@@ -1026,8 +874,8 @@
         "W": "up",
         "D": "down"
       },
-      "ema20_daily": 205.834281,
-      "atr_daily": 4.385886,
+      "ema20_daily": 206.205302,
+      "atr_daily": 4.204037,
       "setups": [
         {
           "market": "CVX",
@@ -1035,11 +883,11 @@
           "strategy": "ftf",
           "side": "short",
           "entry": 211.9499969482422,
-          "stop": 216.55152947081248,
-          "target": 202.7469319031016,
+          "stop": 216.44242058910825,
+          "target": 202.96514966651006,
           "order": "limit",
           "status": "rejected",
-          "room_rr": 0.64,
+          "room_rr": 0.66,
           "block": "M DZ 185.87-209 (best)",
           "deeper_entry": null,
           "score": 47,
@@ -1069,14 +917,14 @@
             "price is coming from the opposing weekly/monthly zone M DZ 185.87-209 (best)",
             "W trend is up: FTF trade not possible",
             "anticipated W trend at the zone is up: FTF trade not possible",
-            "only 0.6R to M DZ 185.87-209 (best) (deck needs 2:1 here)"
+            "only 0.7R to M DZ 185.87-209 (best) (deck needs 2:1 here)"
           ],
           "notes": [
-            "D zone 211.95-213.92: continuation, base 2, age 9 bars, achievement 1; W trend up",
+            "D zone 211.95-213.92: continuation, base 2, age 10 bars, achievement 1; W trend up",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up"
           ],
           "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
+          "pattern_time": "2026-12-24 00:00:00"
         }
       ],
       "label": "Chevron",
@@ -1089,7 +937,7 @@
     {
       "market": "KO",
       "type": "stock",
-      "price": 93.589996,
+      "price": 94.07,
       "flag": "mixed",
       "flag_zones": [
         "W DZ 90.58-95.67 (best) prio AAA",
@@ -1100,8 +948,8 @@
         "W": "up",
         "D": "down"
       },
-      "ema20_daily": 94.365196,
-      "atr_daily": 1.520759,
+      "ema20_daily": 94.337082,
+      "atr_daily": 1.454276,
       "setups": [],
       "label": "Coca-Cola",
       "region": "US",
@@ -1113,18 +961,18 @@
     {
       "market": "MRK",
       "type": "stock",
-      "price": 137.880005,
-      "flag": "green",
+      "price": 138.860001,
+      "flag": "red",
       "flag_zones": [
-        "W DZ 120.16-131.07 (best) prio AA"
+        "W SZ 145-154.02 (best) prio AA"
       ],
       "trend": {
         "M": "sideways",
         "W": "sideways",
         "D": "sideways"
       },
-      "ema20_daily": 139.024002,
-      "atr_daily": 3.417578,
+      "ema20_daily": 139.008383,
+      "atr_daily": 3.27418,
       "setups": [],
       "label": "Merck & Co",
       "region": "US",
@@ -1136,7 +984,7 @@
     {
       "market": "HD",
       "type": "stock",
-      "price": 331.410004,
+      "price": 332.399994,
       "flag": "mixed",
       "flag_zones": [
         "M SZ 327.83-358.36 (best) prio AAA",
@@ -1147,8 +995,8 @@
         "W": "up",
         "D": "down"
       },
-      "ema20_daily": 338.713346,
-      "atr_daily": 7.054583,
+      "ema20_daily": 338.112074,
+      "atr_daily": 6.736399,
       "setups": [
         {
           "market": "HD",
@@ -1156,14 +1004,14 @@
           "strategy": "ftf",
           "side": "short",
           "entry": 346.0199890136719,
-          "stop": 362.5927353872452,
-          "target": 312.87449626652517,
+          "stop": 362.40182493199,
+          "target": 313.2563171770356,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.0,
           "block": "W DZ 330.31-348.69 (best)",
           "deeper_entry": null,
-          "score": 68,
+          "score": 63,
           "tier": "rejected",
           "deck_tf": true,
           "htf_zone": "M SZ 327.83-358.36 (best)",
@@ -1171,7 +1019,6 @@
           "why": [
             "best-quality weekly/monthly zone",
             "zone priority AAA (2 price-action concepts)",
-            "best-quality FTF: price arrives early after the zone formed",
             "best-quality FTF: explosive leg-out with follow-through",
             "best-quality FTF: EMA20(D) support (zone near it)",
             "best-quality FTF: weekly/monthly zone nearby",
@@ -1181,6 +1028,7 @@
           "missing": [
             "weekly/monthly trend and ITF trend both in the trade direction",
             "anticipated ITF trend at the zone is still down",
+            "best-quality FTF: price arrives early after the zone formed",
             "best-quality FTF: leg-out broke 2+ pivots",
             "best-quality FTF: no opposing LTF zone ahead",
             "best-quality FTF: 2-4 base candles",
@@ -1194,11 +1042,11 @@
           ],
           "notes": [
             "LTF zone is at the extreme of the weekly/monthly zone: stop placed beyond it (deck rule)",
-            "D zone 346.02-351.48: continuation, base 1, age 7 bars, achievement 1; W trend up",
+            "D zone 346.02-351.48: continuation, base 1, age 8 bars, achievement 1; W trend up",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up"
           ],
           "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
+          "pattern_time": "2026-12-24 00:00:00"
         }
       ],
       "label": "Home Depot",
@@ -1211,7 +1059,7 @@
     {
       "market": "UNH",
       "type": "stock",
-      "price": 346.309998,
+      "price": 350.350006,
       "flag": "red",
       "flag_zones": [
         "W SZ 352.65-370.83 (best) prio AA"
@@ -1221,8 +1069,8 @@
         "W": "sideways",
         "D": "down"
       },
-      "ema20_daily": 352.059086,
-      "atr_daily": 10.626829,
+      "ema20_daily": 351.896317,
+      "atr_daily": 10.413485,
       "setups": [],
       "label": "UnitedHealth Group",
       "region": "US",
@@ -1234,7 +1082,7 @@
     {
       "market": "INTC",
       "type": "stock",
-      "price": 58.0,
+      "price": 57.07,
       "flag": "cyan",
       "flag_zones": [
         "W DZ 42.86-44.5 (best) prio AAA",
@@ -1246,8 +1094,8 @@
         "W": "down",
         "D": "up"
       },
-      "ema20_daily": 57.697423,
-      "atr_daily": 3.934394,
+      "ema20_daily": 57.637668,
+      "atr_daily": 3.771223,
       "setups": [
         {
           "market": "INTC",
@@ -1255,11 +1103,11 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 54.04999923706055,
-          "stop": 48.91936216774336,
-          "target": 64.31127337569492,
+          "stop": 49.01726471745951,
+          "target": 64.11546827626262,
           "order": "limit",
           "status": "rejected",
-          "room_rr": 2.28,
+          "room_rr": 2.33,
           "block": "D SZ 65.76-95.68",
           "deeper_entry": null,
           "score": 58,
@@ -1291,50 +1139,46 @@
             "only 2.3R to D SZ 65.76-95.68 (deck needs 3:1 here)"
           ],
           "notes": [
-            "D zone 51.28-54.05: reversal, base 2, age 4 bars, achievement 1; W trend down",
+            "D zone 51.28-54.05: reversal, base 2, age 5 bars, achievement 1; W trend down",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down"
           ],
           "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
+          "pattern_time": "2026-12-24 00:00:00"
         },
         {
           "market": "INTC",
           "tf": "D",
-          "strategy": "engulf",
-          "side": "long",
-          "entry": 58.0,
-          "stop": 53.392803434056965,
-          "target": 67.21439313188607,
+          "strategy": "ema_8_20",
+          "side": "short",
+          "entry": 57.06999969482422,
+          "stop": 60.27561110784624,
+          "target": 54.04999923706055,
           "order": "stop",
           "status": "rejected",
-          "room_rr": 13.31,
-          "block": "W SZ 119.33-126 (best)",
-          "deeper_entry": null,
-          "score": 33,
+          "room_rr": 0.94,
+          "block": "D DZ 51.28-54.05 (best)",
+          "deeper_entry": 58.20040715091767,
+          "score": 38,
           "tier": "rejected",
           "deck_tf": true,
           "htf_zone": "",
           "priority": "",
           "why": [
-            "EMA20(D): extended or taking support",
-            "price-action confluence (S/R level, round number)",
-            "room of 3R or more"
+            "pull-back candle and the next candle have opposite colours (as in the deck)",
+            "price-action confluence (S/R level, round number)"
           ],
           "missing": [
-            "best-quality weekly/monthly zone",
-            "zone priority A/AA/AAA",
-            "engulf is near the distal line of the zone",
+            "price is coming from a weekly/monthly zone of the trade side",
+            "that zone is best quality",
+            "one of the first 3 pull-backs after the EMA cross",
             "no strong opposing zone on its own time frame within 2R"
           ],
           "rejects": [
-            "first candle has too much wick (not a leg candle)",
-            "formed in a sideways structure",
-            "not formed at the extreme of a pivot",
-            "not formed inside a best/average weekly or monthly DZ"
+            "daily trend is not down (needs LH-LL)"
           ],
           "notes": [],
           "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
+          "pattern_time": "2026-12-24 00:00:00"
         }
       ],
       "label": "Intel",
@@ -1347,7 +1191,7 @@
     {
       "market": "RTX",
       "type": "stock",
-      "price": 209.389999,
+      "price": 211.380005,
       "flag": "red",
       "flag_zones": [
         "W SZ 210-213.5 (best) prio -",
@@ -1358,8 +1202,8 @@
         "W": "up",
         "D": "down"
       },
-      "ema20_daily": 202.345487,
-      "atr_daily": 4.218168,
+      "ema20_daily": 203.205918,
+      "atr_daily": 4.089014,
       "setups": [
         {
           "market": "RTX",
@@ -1367,8 +1211,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 207.27999877929688,
-          "stop": 202.8191051972422,
-          "target": 216.2017859434062,
+          "stop": 202.89659796217134,
+          "target": 216.04680041354794,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.1,
@@ -1398,15 +1242,15 @@
             "room of 3R or more"
           ],
           "rejects": [
-            "price is coming from the opposing weekly/monthly zone M SZ 207.73-226.88 (best)",
+            "price is coming from the opposing weekly/monthly zone W SZ 210-213.5 (best)",
             "only 0.1R to M SZ 207.73-226.88 (best) (deck needs 2:1 here)"
           ],
           "notes": [
-            "D zone 205.35-207.28: continuation, base 1, age 0 bars, achievement 2; W trend up",
+            "D zone 205.35-207.28: continuation, base 1, age 1 bars, achievement 2; W trend up",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down"
           ],
           "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
+          "pattern_time": "2026-12-24 00:00:00"
         }
       ],
       "label": "RTX",
@@ -1419,19 +1263,18 @@
     {
       "market": "AMAT",
       "type": "stock",
-      "price": 302.119995,
-      "flag": "mixed",
+      "price": 297.519989,
+      "flag": "green",
       "flag_zones": [
-        "M DZ 287.49-372.3 (average) prio A",
-        "W SZ 343.1-404.71 (average) prio -"
+        "M DZ 287.49-372.3 (average) prio A"
       ],
       "trend": {
         "M": "sideways",
         "W": "down",
         "D": "sideways"
       },
-      "ema20_daily": 319.673611,
-      "atr_daily": 20.860953,
+      "ema20_daily": 317.563743,
+      "atr_daily": 19.945887,
       "setups": [],
       "label": "Applied Materials",
       "region": "US",
@@ -1443,7 +1286,7 @@
     {
       "market": "LRCX",
       "type": "stock",
-      "price": 181.279999,
+      "price": 179.050003,
       "flag": "green",
       "flag_zones": [
         "M DZ 135.5-159.99 (average) prio -"
@@ -1453,8 +1296,8 @@
         "W": "sideways",
         "D": "down"
       },
-      "ema20_daily": 192.19111,
-      "atr_daily": 13.246235,
+      "ema20_daily": 190.939576,
+      "atr_daily": 12.610075,
       "setups": [],
       "label": "Lam Research",
       "region": "US",
@@ -1466,20 +1309,20 @@
     {
       "market": "ORCL",
       "type": "stock",
-      "price": 117.82,
+      "price": 120.040001,
       "flag": "cyan",
       "flag_zones": [
         "W DZ 92.27-97.18 (best) prio A",
         "W SZ 141.4-146.94 (best) prio A",
-        "M DZ 85.98-88.37 (best) prio A"
+        "W DZ 93.2-95.71 (average) prio A"
       ],
       "trend": {
         "M": "down",
         "W": "down",
         "D": "up"
       },
-      "ema20_daily": 111.556497,
-      "atr_daily": 6.474027,
+      "ema20_daily": 112.36445,
+      "atr_daily": 6.225168,
       "setups": [
         {
           "market": "ORCL",
@@ -1487,11 +1330,11 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 112.58999633789062,
-          "stop": 102.72558425181674,
-          "target": 132.3188205100384,
+          "stop": 102.87489979755054,
+          "target": 132.0201894185708,
           "order": "limit",
           "status": "rejected",
-          "room_rr": 0.93,
+          "room_rr": 0.95,
           "block": "D SZ 121.78-129.85",
           "deeper_entry": null,
           "score": 26,
@@ -1524,11 +1367,11 @@
             "only 0.9R to D SZ 121.78-129.85 (deck needs 3:1 here)"
           ],
           "notes": [
-            "D zone 106.61-112.59: continuation, base 1, age 4 bars, achievement 3; W trend down",
+            "D zone 106.61-112.59: continuation, base 1, age 5 bars, achievement 3; W trend down",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down"
           ],
           "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
+          "pattern_time": "2026-12-24 00:00:00"
         }
       ],
       "label": "Oracle",
@@ -1541,7 +1384,7 @@
     {
       "market": "ARM",
       "type": "stock",
-      "price": 187.600006,
+      "price": 184.789993,
       "flag": "red",
       "flag_zones": [
         "W SZ 205.97-237.88 (average) prio -"
@@ -1549,10 +1392,10 @@
       "trend": {
         "M": "sideways",
         "W": "sideways",
-        "D": "sideways"
+        "D": "up"
       },
-      "ema20_daily": 177.262247,
-      "atr_daily": 13.056109,
+      "ema20_daily": 177.979175,
+      "atr_daily": 12.429244,
       "setups": [
         {
           "market": "ARM",
@@ -1560,8 +1403,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 170.7899932861328,
-          "stop": 140.85633723503247,
-          "target": 230.6573053883335,
+          "stop": 141.23245623066074,
+          "target": 229.90506739707695,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.21,
@@ -1595,11 +1438,11 @@
             "only 0.2R to W SZ 176.98-207.44 (average) (deck needs 2:1 here)"
           ],
           "notes": [
-            "D zone 148.69-170.79: reversal, base 5, age 4 bars, achievement 2; W trend sideways",
+            "D zone 148.69-170.79: reversal, base 5, age 5 bars, achievement 2; W trend sideways",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down"
           ],
           "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
+          "pattern_time": "2026-12-24 00:00:00"
         }
       ],
       "label": "Arm Holdings",
@@ -1612,7 +1455,7 @@
     {
       "market": "VRT",
       "type": "stock",
-      "price": 186.970001,
+      "price": 185.550003,
       "flag": "green",
       "flag_zones": [
         "M DZ 147.82-196.15 (best) prio AA"
@@ -1622,45 +1465,46 @@
         "W": "down",
         "D": "sideways"
       },
-      "ema20_daily": 185.867113,
-      "atr_daily": 12.556225,
+      "ema20_daily": 185.836912,
+      "atr_daily": 11.854995,
       "setups": [
         {
           "market": "VRT",
           "tf": "D",
-          "strategy": "engulf",
-          "side": "long",
-          "entry": 186.97000122070312,
-          "stop": 171.54189466220066,
-          "target": 189.02000427246094,
+          "strategy": "ema_8_20",
+          "side": "short",
+          "entry": 185.5500030517578,
+          "stop": 193.28649094547185,
+          "target": null,
           "order": "stop",
           "status": "rejected",
-          "room_rr": 0.13,
-          "block": "W SZ 189.02-214.49 (average)",
-          "deeper_entry": 177.3679311989541,
-          "score": 82,
+          "room_rr": 0.0,
+          "block": "M DZ 147.82-196.15 (best)",
+          "deeper_entry": null,
+          "score": 33,
           "tier": "rejected",
           "deck_tf": true,
-          "htf_zone": "M DZ 147.82-196.15 (best)",
-          "priority": "AA",
+          "htf_zone": "",
+          "priority": "",
           "why": [
-            "best-quality weekly/monthly zone",
-            "zone priority AA (1 price-action concept)",
-            "EMA20(D): extended or taking support",
-            "no strong opposing zone on its own time frame within 2R",
+            "pull-back candle and the next candle have opposite colours (as in the deck)",
             "price-action confluence (S/R level, round number)"
           ],
           "missing": [
-            "engulf is near the distal line of the zone"
+            "price is coming from a weekly/monthly zone of the trade side",
+            "that zone is best quality",
+            "one of the first 3 pull-backs after the EMA cross",
+            "no strong opposing zone on its own time frame within 2R",
+            "room of 3R or more"
           ],
           "rejects": [
-            "first candle has too much wick (not a leg candle)",
-            "formed in a sideways structure",
-            "not formed at the extreme of a pivot"
+            "daily trend is not down (needs LH-LL)",
+            "price is in or coming from the opposing weekly/monthly zone M DZ 147.82-196.15 (best)",
+            "only 0.0R to M DZ 147.82-196.15 (best) and no workable deeper entry"
           ],
           "notes": [],
           "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
+          "pattern_time": "2026-12-24 00:00:00"
         }
       ],
       "label": "Vertiv Holdings",
@@ -1673,10 +1517,9 @@
     {
       "market": "ANET",
       "type": "stock",
-      "price": 231.830002,
+      "price": 234.539993,
       "flag": "cyan",
       "flag_zones": [
-        "M DZ 135.13-180.35 (best) prio AAA",
         "W DZ 184.59-189.56 (best) prio AA",
         "W DZ 154.51-186.23 (best) prio AA"
       ],
@@ -1685,8 +1528,8 @@
         "W": "down",
         "D": "sideways"
       },
-      "ema20_daily": 204.792435,
-      "atr_daily": 11.234751,
+      "ema20_daily": 207.625536,
+      "atr_daily": 10.773697,
       "setups": [
         {
           "market": "ANET",
@@ -1694,8 +1537,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 204.11000061035156,
-          "stop": 177.84914564428038,
-          "target": 256.6317105424939,
+          "stop": 178.12577788899696,
+          "target": 256.07844605306076,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.0,
@@ -1730,11 +1573,11 @@
             "only 0.0R to M SZ 195.77-212 (best) (deck needs 2:1 here)"
           ],
           "notes": [
-            "D zone 184.59-204.11: reversal, base 5, age 4 bars, achievement 3; W trend down",
+            "D zone 184.59-204.11: reversal, base 5, age 5 bars, achievement 3; W trend down",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down"
           ],
           "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
+          "pattern_time": "2026-12-24 00:00:00"
         }
       ],
       "label": "Arista Networks",
@@ -1747,7 +1590,7 @@
     {
       "market": "ALAB",
       "type": "stock",
-      "price": 211.970001,
+      "price": 207.050003,
       "flag": "green",
       "flag_zones": [
         "W DZ 179.54-209.66 (best) prio AAA",
@@ -1756,82 +1599,52 @@
       "trend": {
         "M": "sideways",
         "W": "sideways",
-        "D": "sideways"
+        "D": "up"
       },
-      "ema20_daily": 210.326661,
-      "atr_daily": 20.546196,
+      "ema20_daily": 210.014598,
+      "atr_daily": 19.600039,
       "setups": [
         {
           "market": "ALAB",
           "tf": "D",
-          "strategy": "ema_8_20",
+          "strategy": "inside_candle",
           "side": "long",
-          "entry": 211.97000122070312,
-          "stop": 191.2769052896709,
-          "target": 217.97000122070312,
+          "entry": 212.35000610351562,
+          "stop": 194.8699787094447,
+          "target": 247.31006089165749,
           "order": "stop",
           "status": "rejected",
-          "room_rr": 0.29,
-          "block": "D SZ 217.97-249.5 (average)",
-          "deeper_entry": 200.17460393334832,
-          "score": 88,
-          "tier": "rejected",
-          "deck_tf": true,
-          "htf_zone": "W DZ 167.14-216.63 (best)",
-          "priority": "AA",
-          "why": [
-            "price is inside a weekly/monthly zone of the trade side",
-            "that zone is best quality",
-            "pull-back candle and the next candle have opposite colours (as in the deck)",
-            "one of the first 3 pull-backs after the EMA cross",
-            "no strong opposing zone on its own time frame within 2R",
-            "price-action confluence (round number)"
-          ],
-          "missing": [],
-          "rejects": [
-            "daily trend is not up (needs HH-HL)"
-          ],
-          "notes": [],
-          "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
-        },
-        {
-          "market": "ALAB",
-          "tf": "D",
-          "strategy": "engulf",
-          "side": "long",
-          "entry": 211.97000122070312,
-          "stop": 191.2769052896709,
-          "target": 253.35619308276756,
-          "order": "stop",
-          "status": "rejected",
-          "room_rr": 2.24,
+          "room_rr": 2.63,
           "block": "W SZ 258.27-300.76 (best)",
           "deeper_entry": null,
-          "score": 67,
+          "score": 72,
           "tier": "rejected",
           "deck_tf": true,
-          "htf_zone": "W DZ 167.14-216.63 (best)",
-          "priority": "AA",
+          "htf_zone": "W DZ 179.54-209.66 (best)",
+          "priority": "AAA",
           "why": [
             "best-quality weekly/monthly zone",
-            "zone priority AA (2 price-action concepts)",
+            "zone priority AAA (2 price-action concepts)",
+            "mother candle body 70-80% of its range",
+            "no long-distance travel before the pattern",
             "EMA20(D): extended or taking support",
             "no strong opposing zone on its own time frame within 2R",
             "price-action confluence (round number)"
           ],
           "missing": [
-            "engulf is near the distal line of the zone",
+            "inside candle shows pressure in the trade direction",
+            "formed after a breakout of, or right at, a pivot level",
             "room of 3R or more"
           ],
           "rejects": [
-            "first candle has too much wick (not a leg candle)",
-            "formed in a sideways structure",
-            "not formed at the extreme of a pivot"
+            "mother candle is not big compared with the recent candles",
+            "formed in a sideways structure"
           ],
-          "notes": [],
+          "notes": [
+            "mother and inside highs are almost equal: entry above both"
+          ],
           "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
+          "pattern_time": "2026-12-24 00:00:00"
         }
       ],
       "label": "Astera Labs",
@@ -1844,18 +1657,19 @@
     {
       "market": "CRWD",
       "type": "stock",
-      "price": 257.070007,
-      "flag": "green",
+      "price": 259.640015,
+      "flag": "cyan",
       "flag_zones": [
-        "W DZ 194.7-229.44 (best) prio AAA"
+        "W DZ 194.7-229.44 (best) prio AAA",
+        "M DZ 154.43-193.75 (average) prio A"
       ],
       "trend": {
         "M": "sideways",
         "W": "down",
         "D": "down"
       },
-      "ema20_daily": 243.37019,
-      "atr_daily": 14.168627,
+      "ema20_daily": 244.919697,
+      "atr_daily": 13.565867,
       "setups": [
         {
           "market": "CRWD",
@@ -1863,8 +1677,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 241.10000610351562,
-          "stop": 213.5488266465374,
-          "target": 296.20236501747206,
+          "stop": 213.91048294110672,
+          "target": 295.47905242833343,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.34,
@@ -1900,50 +1714,11 @@
             "only 0.3R to W SZ 250.43-272.29 (best) (deck needs 2:1 here)"
           ],
           "notes": [
-            "D zone 222.05-241.1: reversal, base 5, age 3 bars, achievement 1; W trend down",
+            "D zone 222.05-241.1: reversal, base 5, age 4 bars, achievement 1; W trend down",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down"
           ],
           "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
-        },
-        {
-          "market": "CRWD",
-          "tf": "D",
-          "strategy": "engulf",
-          "side": "long",
-          "entry": 257.07000732421875,
-          "stop": 242.56568022546736,
-          "target": 250.42999267578125,
-          "order": "stop",
-          "status": "rejected",
-          "room_rr": 0.0,
-          "block": "W SZ 250.43-272.29 (best)",
-          "deeper_entry": 245.18711770890533,
-          "score": 27,
-          "tier": "rejected",
-          "deck_tf": true,
-          "htf_zone": "",
-          "priority": "",
-          "why": [
-            "EMA20(D): extended or taking support",
-            "price-action confluence (S/R level, round number)"
-          ],
-          "missing": [
-            "best-quality weekly/monthly zone",
-            "zone priority A/AA/AAA",
-            "engulf is near the distal line of the zone",
-            "no strong opposing zone on its own time frame within 2R"
-          ],
-          "rejects": [
-            "first candle has too much wick (not a leg candle)",
-            "formed in a sideways structure",
-            "not formed at the extreme of a pivot",
-            "not formed inside a best/average weekly or monthly DZ",
-            "price is inside the opposing higher-time-frame zone W SZ 250.43-272.29 (best)"
-          ],
-          "notes": [],
-          "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
+          "pattern_time": "2026-12-24 00:00:00"
         }
       ],
       "label": "CrowdStrike",
@@ -1956,7 +1731,7 @@
     {
       "market": "INOD",
       "type": "stock",
-      "price": 31.67,
+      "price": 31.700001,
       "flag": "red",
       "flag_zones": [
         "W SZ 35.46-39.5 (average) prio AA"
@@ -1966,48 +1741,9 @@
         "W": "down",
         "D": "sideways"
       },
-      "ema20_daily": 32.201171,
-      "atr_daily": 2.278901,
-      "setups": [
-        {
-          "market": "INOD",
-          "tf": "D",
-          "strategy": "ema_8_20",
-          "side": "short",
-          "entry": 31.670000076293945,
-          "stop": 34.419449126748425,
-          "target": null,
-          "order": "stop",
-          "status": "rejected",
-          "room_rr": 0.0,
-          "block": "M DZ 26.41-39.47 (best)",
-          "deeper_entry": null,
-          "score": 50,
-          "tier": "rejected",
-          "deck_tf": true,
-          "htf_zone": "W SZ 35.46-39.5 (average)",
-          "priority": "AA",
-          "why": [
-            "price is coming from a weekly/monthly zone of the trade side",
-            "one of the first 3 pull-backs after the EMA cross",
-            "price-action confluence (S/R level, round number)"
-          ],
-          "missing": [
-            "that zone is best quality",
-            "pull-back candle and the next candle have opposite colours (as in the deck)",
-            "no strong opposing zone on its own time frame within 2R",
-            "room of 3R or more"
-          ],
-          "rejects": [
-            "daily trend is not down (needs LH-LL)",
-            "price is in or coming from the opposing weekly/monthly zone M DZ 26.41-39.47 (best)",
-            "only 0.0R to M DZ 26.41-39.47 (best) and no workable deeper entry"
-          ],
-          "notes": [],
-          "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
-        }
-      ],
+      "ema20_daily": 32.153441,
+      "atr_daily": 2.163265,
+      "setups": [],
       "label": "Innodata",
       "region": "US",
       "shariah": "Shariah",
@@ -2018,7 +1754,7 @@
     {
       "market": "SNOW",
       "type": "stock",
-      "price": 292.950012,
+      "price": 298.450012,
       "flag": "mixed",
       "flag_zones": [
         "W SZ 278.32-310.19 (best) prio AA",
@@ -2030,8 +1766,8 @@
         "W": "down",
         "D": "down"
       },
-      "ema20_daily": 287.86324,
-      "atr_daily": 15.030995,
+      "ema20_daily": 288.871504,
+      "atr_daily": 14.380209,
       "setups": [],
       "label": "Snowflake",
       "region": "US",
@@ -2043,19 +1779,18 @@
     {
       "market": "GTLB",
       "type": "stock",
-      "price": 52.759998,
-      "flag": "mixed",
+      "price": 53.009998,
+      "flag": "red",
       "flag_zones": [
-        "W SZ 54.09-58.01 (best) prio A",
-        "M DZ 44.22-47.25 (average) prio -"
+        "W SZ 54.09-58.01 (best) prio A"
       ],
       "trend": {
         "M": "sideways",
         "W": "sideways",
         "D": "sideways"
       },
-      "ema20_daily": 50.760264,
-      "atr_daily": 2.774321,
+      "ema20_daily": 50.974524,
+      "atr_daily": 2.655799,
       "setups": [],
       "label": "GitLab",
       "region": "US",
@@ -2067,7 +1802,7 @@
     {
       "market": "DDOG",
       "type": "stock",
-      "price": 195.199997,
+      "price": 196.830002,
       "flag": "none",
       "flag_zones": [],
       "trend": {
@@ -2075,8 +1810,8 @@
         "W": "sideways",
         "D": "sideways"
       },
-      "ema20_daily": 189.13813,
-      "atr_daily": 11.865878,
+      "ema20_daily": 189.87069,
+      "atr_daily": 11.255101,
       "setups": [],
       "label": "Datadog",
       "region": "US",
@@ -2622,8 +2357,8 @@
     {
       "market": "AIRLINK.KA",
       "type": "stock",
-      "price": 95.04,
-      "flag": "green",
+      "price": 95.3,
+      "flag": "cyan",
       "flag_zones": [
         "W DZ 85.45-89.62 (average) prio A"
       ],
@@ -2632,8 +2367,8 @@
         "W": "down",
         "D": "sideways"
       },
-      "ema20_daily": 103.97047,
-      "atr_daily": 2.853094,
+      "ema20_daily": 103.144711,
+      "atr_daily": 2.731445,
       "setups": [],
       "label": "Air Link Communication",
       "region": "PSX",
@@ -2645,7 +2380,7 @@
     {
       "market": "ATRL.KA",
       "type": "stock",
-      "price": 837.34,
+      "price": 826.0,
       "flag": "green",
       "flag_zones": [
         "M DZ 825.56-934 (average) prio AA"
@@ -2655,8 +2390,8 @@
         "W": "up",
         "D": "down"
       },
-      "ema20_daily": 878.969477,
-      "atr_daily": 20.368296,
+      "ema20_daily": 873.924765,
+      "atr_daily": 19.846275,
       "setups": [],
       "label": "Attock Refinery",
       "region": "PSX",
@@ -2668,7 +2403,7 @@
     {
       "market": "CNERGY.KA",
       "type": "stock",
-      "price": 10.72,
+      "price": 10.33,
       "flag": "green",
       "flag_zones": [
         "W DZ 9.48-10.74 (best) prio AAA"
@@ -2678,8 +2413,8 @@
         "W": "down",
         "D": "sideways"
       },
-      "ema20_daily": 11.294655,
-      "atr_daily": 0.342477,
+      "ema20_daily": 11.202783,
+      "atr_daily": 0.351586,
       "setups": [],
       "label": "Cnergyico PK",
       "region": "PSX",
@@ -2691,7 +2426,7 @@
     {
       "market": "DGKC.KA",
       "type": "stock",
-      "price": 191.87,
+      "price": 191.02,
       "flag": "cyan",
       "flag_zones": [
         "M DZ 146.5-175.76 (best) prio AAA",
@@ -2700,10 +2435,10 @@
       "trend": {
         "M": "up",
         "W": "down",
-        "D": "up"
+        "D": "sideways"
       },
-      "ema20_daily": 197.361156,
-      "atr_daily": 4.448106,
+      "ema20_daily": 196.757236,
+      "atr_daily": 4.366813,
       "setups": [],
       "label": "D.G. Khan Cement",
       "region": "PSX",
@@ -2715,7 +2450,7 @@
     {
       "market": "EFERT.KA",
       "type": "stock",
-      "price": 222.53,
+      "price": 224.02,
       "flag": "green",
       "flag_zones": [
         "W DZ 213.6-221.47 (average) prio AA"
@@ -2725,9 +2460,49 @@
         "W": "sideways",
         "D": "up"
       },
-      "ema20_daily": 219.744455,
-      "atr_daily": 3.994345,
-      "setups": [],
+      "ema20_daily": 220.15165,
+      "atr_daily": 4.030463,
+      "setups": [
+        {
+          "market": "EFERT.KA",
+          "tf": "D",
+          "strategy": "engulf",
+          "side": "long",
+          "entry": 224.02,
+          "stop": 217.984768425824,
+          "target": 236.09046314835203,
+          "order": "stop",
+          "status": "rejected",
+          "room_rr": 3.36,
+          "block": "W SZ 244.31-257 (best)",
+          "deeper_entry": null,
+          "score": 71,
+          "tier": "rejected",
+          "deck_tf": true,
+          "htf_zone": "W DZ 213.6-221.47 (average)",
+          "priority": "AA",
+          "why": [
+            "weekly/monthly zone (average)",
+            "zone priority AA (1 price-action concept)",
+            "EMA20(D): extended or taking support",
+            "no strong opposing zone on its own time frame within 2R",
+            "price-action confluence (S/R level, trendline, round number)",
+            "room of 3R or more"
+          ],
+          "missing": [
+            "engulf is near the distal line of the zone"
+          ],
+          "rejects": [
+            "first candle has too much wick (not a leg candle)",
+            "engulfing candle has too much wick (not a leg candle)",
+            "formed in a sideways structure",
+            "not formed at the extreme of a pivot"
+          ],
+          "notes": [],
+          "state": "pending",
+          "pattern_time": "2026-12-24 00:00:00"
+        }
+      ],
       "label": "Engro Fertilizers",
       "region": "PSX",
       "shariah": "Shariah",
@@ -2738,7 +2513,7 @@
     {
       "market": "ENGROH.KA",
       "type": "stock",
-      "price": 296.1,
+      "price": 296.91,
       "flag": "cyan",
       "flag_zones": [
         "M DZ 244-269 (best) prio AA",
@@ -2749,9 +2524,45 @@
         "W": "sideways",
         "D": "sideways"
       },
-      "ema20_daily": 297.802658,
-      "atr_daily": 6.176092,
-      "setups": [],
+      "ema20_daily": 297.717643,
+      "atr_daily": 6.227799,
+      "setups": [
+        {
+          "market": "ENGROH.KA",
+          "tf": "D",
+          "strategy": "ema_8_20",
+          "side": "long",
+          "entry": 296.91,
+          "stop": 289.8861002767841,
+          "target": 299.03,
+          "order": "stop",
+          "status": "rejected",
+          "room_rr": 0.3,
+          "block": "D SZ 299.03-305.98 (average)",
+          "deeper_entry": 292.93406685118936,
+          "score": 38,
+          "tier": "rejected",
+          "deck_tf": true,
+          "htf_zone": "",
+          "priority": "",
+          "why": [
+            "one of the first 3 pull-backs after the EMA cross",
+            "price-action confluence (S/R level, trendline)"
+          ],
+          "missing": [
+            "price is coming from a weekly/monthly zone of the trade side",
+            "that zone is best quality",
+            "pull-back candle and the next candle have opposite colours (as in the deck)",
+            "no strong opposing zone on its own time frame within 2R"
+          ],
+          "rejects": [
+            "daily trend is not up (needs HH-HL)"
+          ],
+          "notes": [],
+          "state": "pending",
+          "pattern_time": "2026-12-24 00:00:00"
+        }
+      ],
       "label": "Engro Holdings",
       "region": "PSX",
       "shariah": "Shariah",
@@ -2762,7 +2573,7 @@
     {
       "market": "FATIMA.KA",
       "type": "stock",
-      "price": 146.95,
+      "price": 146.87,
       "flag": "mixed",
       "flag_zones": [
         "W SZ 144.25-157.4 (best) prio AAA",
@@ -2774,8 +2585,8 @@
         "W": "down",
         "D": "down"
       },
-      "ema20_daily": 148.008217,
-      "atr_daily": 3.523258,
+      "ema20_daily": 147.899816,
+      "atr_daily": 3.470883,
       "setups": [],
       "label": "Fatima Fertilizer",
       "region": "PSX",
@@ -2787,7 +2598,7 @@
     {
       "market": "FCCL.KA",
       "type": "stock",
-      "price": 57.15,
+      "price": 57.36,
       "flag": "red",
       "flag_zones": [
         "M SZ 53.22-61.09 (best) prio A"
@@ -2797,8 +2608,8 @@
         "W": "sideways",
         "D": "down"
       },
-      "ema20_daily": 58.360992,
-      "atr_daily": 1.51758,
+      "ema20_daily": 58.26566,
+      "atr_daily": 1.462039,
       "setups": [],
       "label": "Fauji Cement",
       "region": "PSX",
@@ -2810,17 +2621,53 @@
     {
       "market": "FFC.KA",
       "type": "stock",
-      "price": 575.22,
+      "price": 575.4,
       "flag": "none",
       "flag_zones": [],
       "trend": {
         "M": "down",
         "W": "sideways",
-        "D": "down"
+        "D": "sideways"
       },
-      "ema20_daily": 575.527137,
-      "atr_daily": 5.30858,
-      "setups": [],
+      "ema20_daily": 575.515029,
+      "atr_daily": 5.21511,
+      "setups": [
+        {
+          "market": "FFC.KA",
+          "tf": "D",
+          "strategy": "ema_8_20",
+          "side": "long",
+          "entry": 575.4,
+          "stop": 571.3924448235617,
+          "target": 578.0,
+          "order": "stop",
+          "status": "rejected",
+          "room_rr": 0.65,
+          "block": "D SZ 578-581.45 (best)",
+          "deeper_entry": 573.5949632157078,
+          "score": 50,
+          "tier": "rejected",
+          "deck_tf": true,
+          "htf_zone": "",
+          "priority": "",
+          "why": [
+            "pull-back candle and the next candle have opposite colours (as in the deck)",
+            "one of the first 3 pull-backs after the EMA cross",
+            "price-action confluence (S/R level, trendline, round number)"
+          ],
+          "missing": [
+            "price is coming from a weekly/monthly zone of the trade side",
+            "that zone is best quality",
+            "no strong opposing zone on its own time frame within 2R"
+          ],
+          "rejects": [
+            "daily trend is not up (needs HH-HL)"
+          ],
+          "notes": [],
+          "state": "pending",
+          "pattern_time": "2026-12-24 00:00:00"
+        }
+      ],
       "label": "Fauji Fertilizer",
       "region": "PSX",
       "shariah": "Shariah",
@@ -2831,10 +2678,11 @@
     {
       "market": "FFL.KA",
       "type": "stock",
-      "price": 13.76,
+      "price": 14.06,
       "flag": "mixed",
       "flag_zones": [
         "W SZ 14.45-15.8 (best) prio AAA",
+        "W SZ 14.75-15.45 (best) prio AA",
         "W DZ 12.2-13.55 (best) prio A"
       ],
       "trend": {
@@ -2842,8 +2690,8 @@
         "W": "sideways",
         "D": "sideways"
       },
-      "ema20_daily": 14.3314,
-      "atr_daily": 0.426208,
+      "ema20_daily": 14.305552,
+      "atr_daily": 0.423622,
       "setups": [],
       "label": "Fauji Foods",
       "region": "PSX",
@@ -2855,7 +2703,7 @@
     {
       "market": "GHNI.KA",
       "type": "stock",
-      "price": 1101.03,
+      "price": 1098.38,
       "flag": "red",
       "flag_zones": [
         "W SZ 1153.9-1230 (average) prio -"
@@ -2865,48 +2713,9 @@
         "W": "sideways",
         "D": "down"
       },
-      "ema20_daily": 1135.108202,
-      "atr_daily": 37.00898,
-      "setups": [
-        {
-          "market": "GHNI.KA",
-          "tf": "D",
-          "strategy": "inside_candle",
-          "side": "long",
-          "entry": 1110.0,
-          "stop": 1071.5455099415265,
-          "target": 1153.89,
-          "order": "stop",
-          "status": "rejected",
-          "room_rr": 1.14,
-          "block": "W SZ 1153.9-1230 (average)",
-          "deeper_entry": 1098.9936732943509,
-          "score": 26,
-          "tier": "rejected",
-          "deck_tf": true,
-          "htf_zone": "",
-          "priority": "",
-          "why": [
-            "mother candle body 70-80% of its range",
-            "inside candle shows pressure in the trade direction",
-            "no long-distance travel before the pattern",
-            "price-action confluence (S/R level)"
-          ],
-          "missing": [
-            "best-quality weekly/monthly zone",
-            "zone priority A/AA/AAA",
-            "formed after a breakout of, or right at, a pivot level",
-            "EMA20(D): extended or taking support",
-            "no strong opposing zone on its own time frame within 2R"
-          ],
-          "rejects": [
-            "price is not reacting from a best/average weekly or monthly DZ"
-          ],
-          "notes": [],
-          "state": "pending",
-          "pattern_time": "2026-12-23 00:00:00"
-        }
-      ],
+      "ema20_daily": 1131.610278,
+      "atr_daily": 35.675482,
+      "setups": [],
       "label": "Ghandhara Industries",
       "region": "PSX",
       "shariah": "Shariah",
@@ -2917,8 +2726,8 @@
     {
       "market": "HUBC.KA",
       "type": "stock",
-      "price": 207.75,
-      "flag": "cyan",
+      "price": 207.3,
+      "flag": "green",
       "flag_zones": [
         "M DZ 186.1-202 (average) prio -"
       ],
@@ -2927,8 +2736,8 @@
         "W": "sideways",
         "D": "sideways"
       },
-      "ema20_daily": 208.87464,
-      "atr_daily": 2.794165,
+      "ema20_daily": 208.724675,
+      "atr_daily": 2.808867,
       "setups": [],
       "label": "The Hub Power Company",
       "region": "PSX",
@@ -2940,7 +2749,7 @@
     {
       "market": "LUCK.KA",
       "type": "stock",
-      "price": 405.42,
+      "price": 402.33,
       "flag": "mixed",
       "flag_zones": [
         "W DZ 382.13-391.38 (best) prio A",
@@ -2951,8 +2760,8 @@
         "W": "down",
         "D": "sideways"
       },
-      "ema20_daily": 414.849492,
-      "atr_daily": 7.713159,
+      "ema20_daily": 413.65716,
+      "atr_daily": 7.59079,
       "setups": [],
       "label": "Lucky Cement",
       "region": "PSX",
@@ -2964,7 +2773,7 @@
     {
       "market": "MARI.KA",
       "type": "stock",
-      "price": 675.16,
+      "price": 672.22,
       "flag": "green",
       "flag_zones": [
         "W DZ 622.25-651.98 (best) prio AAA"
@@ -2974,8 +2783,8 @@
         "W": "sideways",
         "D": "down"
       },
-      "ema20_daily": 690.841311,
-      "atr_daily": 12.69684,
+      "ema20_daily": 689.067853,
+      "atr_daily": 12.21778,
       "setups": [],
       "label": "Mari Energies",
       "region": "PSX",
@@ -2987,19 +2796,18 @@
     {
       "market": "MEBL.KA",
       "type": "stock",
-      "price": 538.82,
+      "price": 535.67,
       "flag": "red",
       "flag_zones": [
-        "W SZ 545-570 (best) prio -",
-        "M SZ 554.91-605 (average) prio -"
+        "W SZ 545-570 (best) prio -"
       ],
       "trend": {
         "M": "up",
         "W": "sideways",
         "D": "down"
       },
-      "ema20_daily": 541.093954,
-      "atr_daily": 8.304768,
+      "ema20_daily": 540.577387,
+      "atr_daily": 8.175142,
       "setups": [],
       "label": "Meezan Bank",
       "region": "PSX",
@@ -3011,7 +2819,7 @@
     {
       "market": "MLCF.KA",
       "type": "stock",
-      "price": 97.99,
+      "price": 98.24,
       "flag": "green",
       "flag_zones": [
         "M DZ 85.5-93.5 (best) prio A"
@@ -3019,10 +2827,10 @@
       "trend": {
         "M": "up",
         "W": "sideways",
-        "D": "sideways"
+        "D": "down"
       },
-      "ema20_daily": 101.469112,
-      "atr_daily": 2.683182,
+      "ema20_daily": 101.161578,
+      "atr_daily": 2.629383,
       "setups": [],
       "label": "Maple Leaf Cement Factory",
       "region": "PSX",
@@ -3034,7 +2842,7 @@
     {
       "market": "MTL.KA",
       "type": "stock",
-      "price": 292.12,
+      "price": 295.9,
       "flag": "cyan",
       "flag_zones": [
         "W DZ 276-280.1 (best) prio -"
@@ -3044,8 +2852,8 @@
         "W": "up",
         "D": "sideways"
       },
-      "ema20_daily": 294.575007,
-      "atr_daily": 4.323606,
+      "ema20_daily": 294.701197,
+      "atr_daily": 4.634062,
       "setups": [],
       "label": "Millat Tractors",
       "region": "PSX",
@@ -3057,7 +2865,7 @@
     {
       "market": "NCPL.KA",
       "type": "stock",
-      "price": 40.06,
+      "price": 40.3,
       "flag": "none",
       "flag_zones": [],
       "trend": {
@@ -3065,8 +2873,8 @@
         "W": "down",
         "D": "down"
       },
-      "ema20_daily": 44.975312,
-      "atr_daily": 1.517825,
+      "ema20_daily": 44.530044,
+      "atr_daily": 1.475124,
       "setups": [],
       "label": "Nishat Chunian Power",
       "region": "PSX",
@@ -3078,19 +2886,18 @@
     {
       "market": "NML.KA",
       "type": "stock",
-      "price": 123.35,
-      "flag": "mixed",
+      "price": 120.28,
+      "flag": "green",
       "flag_zones": [
-        "W SZ 128.06-130.9 (best) prio AAA",
         "W DZ 110.2-118.57 (best) prio AA"
       ],
       "trend": {
         "M": "sideways",
         "W": "down",
-        "D": "sideways"
+        "D": "down"
       },
-      "ema20_daily": 126.406323,
-      "atr_daily": 3.465166,
+      "ema20_daily": 125.822864,
+      "atr_daily": 3.524797,
       "setups": [],
       "label": "Nishat Mills",
       "region": "PSX",
@@ -3102,19 +2909,18 @@
     {
       "market": "NRL.KA",
       "type": "stock",
-      "price": 410.45,
-      "flag": "cyan",
+      "price": 400.8,
+      "flag": "green",
       "flag_zones": [
-        "M DZ 356.5-374.16 (best) prio A",
-        "W DZ 357.5-371.03 (average) prio -"
+        "M DZ 356.5-374.16 (best) prio A"
       ],
       "trend": {
         "M": "up",
         "W": "sideways",
         "D": "down"
       },
-      "ema20_daily": 438.110611,
-      "atr_daily": 15.082803,
+      "ema20_daily": 434.55722,
+      "atr_daily": 14.812603,
       "setups": [],
       "label": "National Refinery",
       "region": "PSX",
@@ -3126,7 +2932,7 @@
     {
       "market": "OGDC.KA",
       "type": "stock",
-      "price": 277.09,
+      "price": 279.12,
       "flag": "green",
       "flag_zones": [
         "W DZ 250-270.59 (best) prio AA",
@@ -3138,8 +2944,8 @@
         "W": "down",
         "D": "down"
       },
-      "ema20_daily": 290.28353,
-      "atr_daily": 5.359607,
+      "ema20_daily": 289.220336,
+      "atr_daily": 5.297492,
       "setups": [],
       "label": "Oil & Gas Development Company",
       "region": "PSX",
@@ -3151,7 +2957,7 @@
     {
       "market": "PAEL.KA",
       "type": "stock",
-      "price": 28.55,
+      "price": 28.25,
       "flag": "green",
       "flag_zones": [
         "W DZ 23.7-26.96 (best) prio AA",
@@ -3160,10 +2966,10 @@
       "trend": {
         "M": "sideways",
         "W": "down",
-        "D": "sideways"
+        "D": "down"
       },
-      "ema20_daily": 31.122013,
-      "atr_daily": 0.815201,
+      "ema20_daily": 30.848488,
+      "atr_daily": 0.796972,
       "setups": [],
       "label": "Pak Elektron",
       "region": "PSX",
@@ -3175,19 +2981,18 @@
     {
       "market": "PIBTL.KA",
       "type": "stock",
-      "price": 12.16,
+      "price": 12.15,
       "flag": "cyan",
       "flag_zones": [
-        "W DZ 9.33-10.24 (best) prio AA",
         "W SZ 13.41-14.09 (average) prio AA"
       ],
       "trend": {
         "M": "sideways",
         "W": "down",
-        "D": "down"
+        "D": "sideways"
       },
-      "ema20_daily": 12.55212,
-      "atr_daily": 0.384944,
+      "ema20_daily": 12.513822,
+      "atr_daily": 0.373163,
       "setups": [],
       "label": "Pakistan International Bulk Terminal",
       "region": "PSX",
@@ -3199,7 +3004,7 @@
     {
       "market": "PPL.KA",
       "type": "stock",
-      "price": 199.8,
+      "price": 199.51,
       "flag": "green",
       "flag_zones": [
         "M DZ 186.9-206.64 (best) prio AAA"
@@ -3209,8 +3014,8 @@
         "W": "sideways",
         "D": "down"
       },
-      "ema20_daily": 207.440056,
-      "atr_daily": 4.941847,
+      "ema20_daily": 206.684812,
+      "atr_daily": 4.788143,
       "setups": [],
       "label": "Pakistan Petroleum",
       "region": "PSX",
@@ -3222,7 +3027,7 @@
     {
       "market": "PRL.KA",
       "type": "stock",
-      "price": 73.89,
+      "price": 72.29,
       "flag": "cyan",
       "flag_zones": [
         "W DZ 60-63.75 (average) prio AA"
@@ -3230,10 +3035,10 @@
       "trend": {
         "M": "sideways",
         "W": "up",
-        "D": "sideways"
+        "D": "down"
       },
-      "ema20_daily": 78.467232,
-      "atr_daily": 3.214515,
+      "ema20_daily": 77.878924,
+      "atr_daily": 3.126336,
       "setups": [],
       "label": "Pakistan Refinery",
       "region": "PSX",
@@ -3245,7 +3050,7 @@
     {
       "market": "PSO.KA",
       "type": "stock",
-      "price": 343.13,
+      "price": 342.24,
       "flag": "green",
       "flag_zones": [
         "M DZ 300-401.08 (best) prio AAA"
@@ -3255,8 +3060,8 @@
         "W": "up",
         "D": "down"
       },
-      "ema20_daily": 351.121336,
-      "atr_daily": 4.935309,
+      "ema20_daily": 350.275495,
+      "atr_daily": 4.909215,
       "setups": [],
       "label": "Pakistan State Oil",
       "region": "PSX",
@@ -3268,7 +3073,7 @@
     {
       "market": "SAZEW.KA",
       "type": "stock",
-      "price": 1266.69,
+      "price": 1260.67,
       "flag": "green",
       "flag_zones": [
         "M DZ 1000-1288 (best) prio AAA",
@@ -3279,8 +3084,8 @@
         "W": "down",
         "D": "down"
       },
-      "ema20_daily": 1338.964194,
-      "atr_daily": 40.344479,
+      "ema20_daily": 1331.507604,
+      "atr_daily": 39.248444,
       "setups": [],
       "label": "Sazgar Engineering Works",
       "region": "PSX",
@@ -3292,16 +3097,16 @@
     {
       "market": "SRVI.KA",
       "type": "stock",
-      "price": 163.19,
+      "price": 162.86,
       "flag": "none",
       "flag_zones": [],
       "trend": {
         "M": "up",
         "W": "sideways",
-        "D": "sideways"
+        "D": "down"
       },
-      "ema20_daily": 169.012268,
-      "atr_daily": 5.648084,
+      "ema20_daily": 168.426338,
+      "atr_daily": 5.383221,
       "setups": [],
       "label": "The Searle Company",
       "region": "PSX",
@@ -3313,7 +3118,7 @@
     {
       "market": "SNGP.KA",
       "type": "stock",
-      "price": 80.03,
+      "price": 79.66,
       "flag": "cyan",
       "flag_zones": [
         "W SZ 87.23-88 (best) prio AA",
@@ -3324,8 +3129,8 @@
         "W": "sideways",
         "D": "down"
       },
-      "ema20_daily": 85.231357,
-      "atr_daily": 1.792675,
+      "ema20_daily": 84.700751,
+      "atr_daily": 1.736055,
       "setups": [],
       "label": "Sui Northern Gas Pipelines",
       "region": "PSX",
@@ -3337,7 +3142,7 @@
     {
       "market": "SYS.KA",
       "type": "stock",
-      "price": 114.22,
+      "price": 114.04,
       "flag": "green",
       "flag_zones": [
         "W DZ 107.9-111.55 (best) prio A"
@@ -3347,8 +3152,8 @@
         "W": "sideways",
         "D": "down"
       },
-      "ema20_daily": 115.932773,
-      "atr_daily": 2.937433,
+      "ema20_daily": 115.752509,
+      "atr_daily": 2.904759,
       "setups": [],
       "label": "Systems Limited",
       "region": "PSX",

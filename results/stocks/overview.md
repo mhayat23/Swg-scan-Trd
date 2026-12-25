@@ -1,4 +1,4 @@
-# Stocks zone scanner - 25 Dec 2026, 01:58 Dubai time
+# Stocks zone scanner - 25 Dec 2026, 07:18 Dubai time
 
 Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long · ▼ short · score 0-100 (not a win rate, nothing here is backtested). Shorts are shown for US stocks only.
 
@@ -6,34 +6,34 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 
 | Stock | Flag | Best setup | Order | Stop | Target | Room (R) | Other setups |
 |---|---|---|---|---|---|---|---|
-| **MA** Mastercard _(Shariah)_ | none | ⚪ B **47** ▲ Follow the Footprints | Buy limit 658.99 | 640.72 | 695.53 | - | - |
+| **MA** Mastercard _(Shariah)_ | none | ⚪ B **47** ▲ Follow the Footprints | Buy limit 658.99 | 640.72 | 695.52 | - | - |
 | **AAPL** Apple _(Shariah)_ | green | · | | | | | |
 | **ABBV** AbbVie _(Shariah)_ | cyan | · | | | | | |
 | **ALAB** Astera Labs _(Shariah)_ | green | · | | | | | |
-| **AMAT** Applied Materials _(Shariah)_ | mixed | · | | | | | |
+| **AMAT** Applied Materials _(Shariah)_ | green | · | | | | | |
 | **AMD** Advanced Micro Devices _(Shariah)_ | green | · | | | | | |
 | **AMZN** Amazon _(Shariah)_ | mixed | · | | | | | |
 | **ANET** Arista Networks _(Shariah)_ | cyan | · | | | | | |
 | **ARM** Arm Holdings _(Shariah)_ | red | · | | | | | |
 | **AVGO** Broadcom _(Shariah)_ | cyan | · | | | | | |
-| **CRWD** CrowdStrike _(Shariah)_ | green | · | | | | | |
+| **CRWD** CrowdStrike _(Shariah)_ | cyan | · | | | | | |
 | **CSCO** Cisco Systems _(Shariah)_ | none | · | | | | | |
 | **CVX** Chevron _(Shariah)_ | mixed | · | | | | | |
 | **DDOG** Datadog _(Non-Shariah)_ | none | · | | | | | |
 | **GOOG** Alphabet (Class C) _(Shariah)_ | mixed | · | | | | | |
 | **GOOGL** Alphabet (Class A) _(Shariah)_ | red | · | | | | | |
-| **GTLB** GitLab _(Disputed)_ | mixed | · | | | | | |
+| **GTLB** GitLab _(Disputed)_ | red | · | | | | | |
 | **HD** Home Depot _(Shariah)_ | mixed | · | | | | | |
 | **INOD** Innodata _(Shariah)_ | red | · | | | | | |
 | **INTC** Intel _(Shariah)_ | cyan | · | | | | | |
 | **JNJ** Johnson & Johnson _(Shariah)_ | green | · | | | | | |
 | **KO** Coca-Cola _(Shariah)_ | mixed | · | | | | | |
-| **LLY** Eli Lilly _(Shariah)_ | green | · | | | | | |
+| **LLY** Eli Lilly _(Shariah)_ | red | · | | | | | |
 | **LRCX** Lam Research _(Shariah)_ | green | · | | | | | |
 | **META** Meta Platforms _(Shariah)_ | red | · | | | | | |
-| **MRK** Merck & Co _(Shariah)_ | green | · | | | | | |
+| **MRK** Merck & Co _(Shariah)_ | red | · | | | | | |
 | **MSFT** Microsoft _(Shariah)_ | red | · | | | | | |
-| **MU** Micron Technology _(Shariah)_ | mixed | · | | | | | |
+| **MU** Micron Technology _(Shariah)_ | green | · | | | | | |
 | **NVDA** NVIDIA _(Shariah)_ | cyan | · | | | | | |
 | **ORCL** Oracle _(Shariah)_ | cyan | · | | | | | |
 | **PG** Procter & Gamble _(Shariah)_ | red | · | | | | | |
@@ -42,7 +42,7 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 | **SNOW** Snowflake _(Disputed)_ | mixed | · | | | | | |
 | **TSLA** Tesla _(Shariah)_ | mixed | · | | | | | |
 | **UNH** UnitedHealth Group _(Shariah)_ | red | · | | | | | |
-| **V** Visa _(Shariah)_ | red | · | | | | | |
+| **V** Visa _(Shariah)_ | none | · | | | | | |
 | **VRT** Vertiv Holdings _(Shariah)_ | green | · | | | | | |
 | **XOM** Exxon Mobil _(Shariah)_ | mixed | · | | | | | |
 
@@ -69,7 +69,7 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 
 | Stock | Flag | Best setup | Order | Stop | Target | Room (R) | Other setups |
 |---|---|---|---|---|---|---|---|
-| **AIRLINK.KA** Air Link Communication _(Shariah)_ | green | · | | | | | |
+| **AIRLINK.KA** Air Link Communication _(Shariah)_ | cyan | · | | | | | |
 | **ATRL.KA** Attock Refinery _(Shariah)_ | green | · | | | | | |
 | **CNERGY.KA** Cnergyico PK _(Shariah)_ | green | · | | | | | |
 | **DGKC.KA** D.G. Khan Cement _(Shariah)_ | cyan | · | | | | | |
@@ -80,15 +80,15 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 | **FFC.KA** Fauji Fertilizer _(Shariah)_ | none | · | | | | | |
 | **FFL.KA** Fauji Foods _(Shariah)_ | mixed | · | | | | | |
 | **GHNI.KA** Ghandhara Industries _(Shariah)_ | red | · | | | | | |
-| **HUBC.KA** The Hub Power Company _(Shariah)_ | cyan | · | | | | | |
+| **HUBC.KA** The Hub Power Company _(Shariah)_ | green | · | | | | | |
 | **LUCK.KA** Lucky Cement _(Shariah)_ | mixed | · | | | | | |
 | **MARI.KA** Mari Energies _(Shariah)_ | green | · | | | | | |
 | **MEBL.KA** Meezan Bank _(Shariah)_ | red | · | | | | | |
 | **MLCF.KA** Maple Leaf Cement Factory _(Shariah)_ | green | · | | | | | |
 | **MTL.KA** Millat Tractors _(Shariah)_ | cyan | · | | | | | |
 | **NCPL.KA** Nishat Chunian Power _(Shariah)_ | none | · | | | | | |
-| **NML.KA** Nishat Mills _(Shariah)_ | mixed | · | | | | | |
-| **NRL.KA** National Refinery _(Shariah)_ | cyan | · | | | | | |
+| **NML.KA** Nishat Mills _(Shariah)_ | green | · | | | | | |
+| **NRL.KA** National Refinery _(Shariah)_ | green | · | | | | | |
 | **OGDC.KA** Oil & Gas Development Company _(Shariah)_ | green | · | | | | | |
 | **PAEL.KA** Pak Elektron _(Shariah)_ | green | · | | | | | |
 | **PIBTL.KA** Pakistan International Bulk Terminal _(Shariah)_ | cyan | · | | | | | |
