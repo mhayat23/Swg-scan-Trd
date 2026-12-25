@@ -1,4 +1,4 @@
-# All setups - 25 Dec 2026, 06:06 Dubai time
+# All setups - 25 Dec 2026, 06:56 Dubai time
 
 ## Flags
 
@@ -14,9 +14,9 @@
 | XAUUSD | 3644.8 | cyan | W DZ 3250.5-3371.2 (best) prio AA; M DZ 2949.7-3342.3 (best) prio A | down / down / sideways | 3704.5 |
 | XAGUSD | 42.645 | green | W DZ 36.96-39.054 (best) prio AA | down / down / down | 43.77 |
 | WTI | 80.53 | mixed | M DZ 74.24-90.34 (best) prio AA; W SZ 82.82-88.09 (average) prio - | sideways / sideways / down | 81.888 |
-| SP500 | 7432.9 | red | W SZ 7580.1-7770.4 (best) prio - | sideways / sideways / down | 7264 |
-| UK100 | 10946 | cyan | M DZ 10128-10497 (average) prio A | up / down / up | 10755 |
-| JP225 | 60419 | red | W SZ 59290-62158 (best) prio AA; W SZ 62450-64831 (best) prio A | sideways / down / down | 59866 |
+| SP500 | 7434.8 | red | W SZ 7580.1-7770.4 (best) prio - | sideways / sideways / down | 7264 |
+| UK100 | 10946 | cyan | M DZ 10128-10497 (average) prio A | up / down / up | 10772 |
+| JP225 | 60464 | red | W SZ 59290-62158 (best) prio AA; W SZ 62450-64831 (best) prio A | sideways / down / sideways | 59937 |
 | BTCUSD | 49525 | cyan | M DZ 38505-42558 (best) prio -; W SZ 59942-65610 (average) prio AA; W DZ 35002-37460 (average) prio A | sideways / sideways / sideways | 48487 |
 | ETHUSD | 1569.1 | none | - | sideways / sideways / up | 1518.2 |
 | BNBUSD | 464.8 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / up | 463.62 |
@@ -39,11 +39,11 @@ _None right now._
 
 ## Rejected by the deck's rules
 
-51 candidate setups failed at least one hard rule. Most common reasons:
+48 candidate setups failed at least one hard rule. Most common reasons:
 
-- 16 x no best/average weekly/monthly DZ to react from and weekly/monthly trend is not up
-- 15 x D trend is down: FTF trade not possible
-- 15 x anticipated D trend at the zone is down: FTF trade not possible
+- 13 x no best/average weekly/monthly DZ to react from and weekly/monthly trend is not up
+- 11 x D trend is down: FTF trade not possible
+- 11 x anticipated D trend at the zone is down: FTF trade not possible
 - 10 x formed in a sideways structure
 - 10 x not formed at the extreme of a pivot
 - 9 x first candle has too much wick (not a leg candle)
