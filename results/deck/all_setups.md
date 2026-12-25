@@ -1,4 +1,4 @@
-# All setups - 25 Dec 2026, 18:50 Dubai time
+# All setups - 25 Dec 2026, 19:47 Dubai time
 
 ## Flags
 
@@ -8,8 +8,8 @@
 | GBPUSD | 1.2792 | green | M DZ 1.2101-1.2895 (best) prio AA | sideways / down / down | 1.2877 |
 | USDJPY | 161.8 | none | - | down / up / up | 161.14 |
 | USDCHF | 0.8611 | cyan | W DZ 0.82846-0.83958 (best) prio AA; W SZ 0.88026-0.88505 (best) prio AA | up / up / up | 0.85918 |
-| AUDUSD | 0.65257 | green | M DZ 0.64238-0.66177 (best) prio - | sideways / sideways / down | 0.65297 |
-| USDCAD | 1.4341 | mixed | W DZ 1.4171-1.434 (best) prio AA; M SZ 1.4375-1.4793 (best) prio - | up / up / sideways | 1.4354 |
+| AUDUSD | 0.65257 | green | M DZ 0.64238-0.66177 (best) prio - | sideways / down / down | 0.65297 |
+| USDCAD | 1.4341 | mixed | W DZ 1.4171-1.434 (best) prio AA; M SZ 1.4375-1.4793 (best) prio - | up / up / sideways | 1.4353 |
 | NZDUSD | 0.5399 | cyan | W SZ 0.54684-0.5506 (average) prio AA | down / down / down | 0.53909 |
 | XAUUSD | 3644.8 | cyan | W DZ 3250.5-3371.2 (best) prio AA; M DZ 2949.7-3342.3 (best) prio A | down / down / sideways | 3704.5 |
 | XAGUSD | 42.645 | green | W DZ 36.96-39.054 (best) prio AA | down / down / down | 43.77 |
@@ -17,10 +17,10 @@
 | SP500 | 7434.8 | red | W SZ 7580.1-7770.4 (best) prio - | sideways / sideways / down | 7264 |
 | UK100 | 10946 | cyan | M DZ 10128-10497 (average) prio A | up / down / up | 10772 |
 | JP225 | 60280 | red | W SZ 59290-62158 (best) prio AA; W SZ 62450-64831 (best) prio A | sideways / down / sideways | 59937 |
-| BTCUSD | 49747 | cyan | M DZ 38505-42558 (best) prio -; W SZ 59942-65610 (average) prio AA; W DZ 35002-37460 (average) prio A | sideways / sideways / sideways | 48487 |
-| ETHUSD | 1587.8 | none | - | sideways / sideways / up | 1518.2 |
-| BNBUSD | 468.8 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / up | 463.62 |
-| ZECUSD | 808.6 | cyan | W DZ 451.75-548.21 (best) prio AA; M DZ 250.12-568.99 (best) prio AA; W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 729.46 |
+| BTCUSD | 49458 | cyan | M DZ 38505-42558 (best) prio -; W SZ 59942-65610 (average) prio AA; W DZ 35002-37460 (average) prio A | sideways / sideways / sideways | 48487 |
+| ETHUSD | 1574.3 | none | - | sideways / sideways / up | 1518.2 |
+| BNBUSD | 465.7 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / up | 463.62 |
+| ZECUSD | 800.6 | cyan | W DZ 451.75-548.21 (best) prio AA; M DZ 250.12-568.99 (best) prio AA; W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 729.46 |
 
 ## Tier A+
 
@@ -41,7 +41,7 @@ _None right now._
 
 ## Rejected by the deck's rules
 
-28 candidate setups failed at least one hard rule. Most common reasons:
+29 candidate setups failed at least one hard rule. Most common reasons:
 
 - 7 x D trend is down: FTF trade not possible
 - 7 x anticipated D trend at the zone is down: FTF trade not possible
