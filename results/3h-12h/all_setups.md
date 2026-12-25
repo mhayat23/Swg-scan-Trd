@@ -1,4 +1,4 @@
-# All setups - 25 Dec 2026, 23:45 Dubai time
+# All setups - 26 Dec 2026, 00:43 Dubai time
 
 ## Flags
 
@@ -17,10 +17,10 @@
 | SP500 | 7434.8 | red | W SZ 7580.1-7770.4 (best) prio - | sideways / sideways / down | 7264 |
 | UK100 | 10946 | cyan | M DZ 10128-10497 (average) prio A | up / down / up | 10772 |
 | JP225 | 60280 | red | W SZ 59290-62158 (best) prio AA; W SZ 62450-64831 (best) prio A | sideways / down / sideways | 59937 |
-| BTCUSD | 49459 | cyan | M DZ 38505-42558 (best) prio -; W SZ 59942-65610 (average) prio AA; W DZ 35002-37460 (average) prio A | sideways / sideways / sideways | 48487 |
-| ETHUSD | 1575.6 | none | - | sideways / sideways / up | 1518.2 |
-| BNBUSD | 466.1 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / up | 463.62 |
-| ZECUSD | 802.9 | cyan | W DZ 451.75-548.21 (best) prio AA; M DZ 250.12-568.99 (best) prio AA; W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 729.46 |
+| BTCUSD | 49424 | cyan | M DZ 38505-42558 (best) prio -; W SZ 59942-65610 (average) prio AA; W DZ 35002-37460 (average) prio A | sideways / sideways / sideways | 48487 |
+| ETHUSD | 1575.9 | none | - | sideways / sideways / up | 1518.2 |
+| BNBUSD | 465.2 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / up | 463.62 |
+| ZECUSD | 802.6 | cyan | W DZ 451.75-548.21 (best) prio AA; M DZ 250.12-568.99 (best) prio AA; W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 729.46 |
 
 ## Tier A+
 
