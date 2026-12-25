@@ -1,4 +1,4 @@
-# Stocks zone scanner - 25 Dec 2026, 07:18 Dubai time
+# Stocks zone scanner - 25 Dec 2026, 12:42 Dubai time
 
 Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long · ▼ short · score 0-100 (not a win rate, nothing here is backtested). Shorts are shown for US stocks only.
 
@@ -6,13 +6,13 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 
 | Stock | Flag | Best setup | Order | Stop | Target | Room (R) | Other setups |
 |---|---|---|---|---|---|---|---|
-| **MA** Mastercard _(Shariah)_ | none | ⚪ B **47** ▲ Follow the Footprints | Buy limit 658.99 | 640.72 | 695.52 | - | - |
+| **MA** Mastercard _(Disputed)_ | none | ⚪ B **47** ▲ Follow the Footprints | Buy limit 658.99 | 640.72 | 695.52 | - | - |
 | **AAPL** Apple _(Shariah)_ | green | · | | | | | |
-| **ABBV** AbbVie _(Shariah)_ | cyan | · | | | | | |
+| **ABBV** AbbVie _(Disputed)_ | cyan | · | | | | | |
 | **ALAB** Astera Labs _(Shariah)_ | green | · | | | | | |
 | **AMAT** Applied Materials _(Shariah)_ | green | · | | | | | |
 | **AMD** Advanced Micro Devices _(Shariah)_ | green | · | | | | | |
-| **AMZN** Amazon _(Shariah)_ | mixed | · | | | | | |
+| **AMZN** Amazon _(Non-Shariah)_ | mixed | · | | | | | |
 | **ANET** Arista Networks _(Shariah)_ | cyan | · | | | | | |
 | **ARM** Arm Holdings _(Shariah)_ | red | · | | | | | |
 | **AVGO** Broadcom _(Shariah)_ | cyan | · | | | | | |
@@ -20,8 +20,8 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 | **CSCO** Cisco Systems _(Shariah)_ | none | · | | | | | |
 | **CVX** Chevron _(Shariah)_ | mixed | · | | | | | |
 | **DDOG** Datadog _(Non-Shariah)_ | none | · | | | | | |
-| **GOOG** Alphabet (Class C) _(Shariah)_ | mixed | · | | | | | |
-| **GOOGL** Alphabet (Class A) _(Shariah)_ | red | · | | | | | |
+| **GOOG** Alphabet (Class C) _(Non-Shariah)_ | mixed | · | | | | | |
+| **GOOGL** Alphabet (Class A) _(Non-Shariah)_ | red | · | | | | | |
 | **GTLB** GitLab _(Disputed)_ | red | · | | | | | |
 | **HD** Home Depot _(Shariah)_ | mixed | · | | | | | |
 | **INOD** Innodata _(Shariah)_ | red | · | | | | | |
@@ -30,19 +30,19 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 | **KO** Coca-Cola _(Shariah)_ | mixed | · | | | | | |
 | **LLY** Eli Lilly _(Shariah)_ | red | · | | | | | |
 | **LRCX** Lam Research _(Shariah)_ | green | · | | | | | |
-| **META** Meta Platforms _(Shariah)_ | red | · | | | | | |
+| **META** Meta Platforms _(Non-Shariah)_ | red | · | | | | | |
 | **MRK** Merck & Co _(Shariah)_ | red | · | | | | | |
-| **MSFT** Microsoft _(Shariah)_ | red | · | | | | | |
+| **MSFT** Microsoft _(Non-Shariah)_ | red | · | | | | | |
 | **MU** Micron Technology _(Shariah)_ | green | · | | | | | |
 | **NVDA** NVIDIA _(Shariah)_ | cyan | · | | | | | |
-| **ORCL** Oracle _(Shariah)_ | cyan | · | | | | | |
+| **ORCL** Oracle _(Disputed)_ | cyan | · | | | | | |
 | **PG** Procter & Gamble _(Shariah)_ | red | · | | | | | |
 | **PLTR** Palantir Technologies _(Non-Shariah)_ | cyan | · | | | | | |
-| **RTX** RTX _(Shariah)_ | red | · | | | | | |
+| **RTX** RTX _(Non-Shariah)_ | red | · | | | | | |
 | **SNOW** Snowflake _(Disputed)_ | mixed | · | | | | | |
 | **TSLA** Tesla _(Shariah)_ | mixed | · | | | | | |
-| **UNH** UnitedHealth Group _(Shariah)_ | red | · | | | | | |
-| **V** Visa _(Shariah)_ | none | · | | | | | |
+| **UNH** UnitedHealth Group _(Non-Shariah)_ | red | · | | | | | |
+| **V** Visa _(Disputed)_ | none | · | | | | | |
 | **VRT** Vertiv Holdings _(Shariah)_ | green | · | | | | | |
 | **XOM** Exxon Mobil _(Shariah)_ | mixed | · | | | | | |
 
@@ -50,8 +50,8 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 
 | Stock | Flag | Best setup | Order | Stop | Target | Room (R) | Other setups |
 |---|---|---|---|---|---|---|---|
-| **PARKIN.AE** Parkin _(Shariah)_ | green | 🟢 A+ **82** ▲ Follow the Footprints | Buy limit 6.64 | 6.5327 | 6.8545 | - | - |
-| **AIRARABIA.AE** Air Arabia _(Shariah)_ | green | · | | | | | |
+| **PARKIN.AE** Parkin _(Shariah)_ | green | 🔵 A **66** ▲ Follow the Footprints | Buy limit 6.64 | 6.5077 | 6.9046 | - | - |
+| **AIRARABIA.AE** Air Arabia _(Shariah)_ | red | · | | | | | |
 | **AMLAK.AE** Amlak Finance _(Shariah)_ | cyan | · | | | | | |
 | **DEWA.AE** Dubai Electricity and Water Authority _(Shariah)_ | red | · | | | | | |
 | **DEYAAR.AE** Deyaar Development _(Shariah)_ | red | · | | | | | |
@@ -104,6 +104,6 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 
 | Stock | Strategy | Side | Tier | Order | Stop | Target |
 |---|---|---|---|---|---|---|
-| PARKIN.AE | Follow the Footprints | long | A+ 82 | Buy limit 6.64 | 6.5327 | 6.8545 |
+| PARKIN.AE | Follow the Footprints | long | A 66 | Buy limit 6.64 | 6.5077 | 6.9046 |
 
 _Technical screen only, not investment advice._

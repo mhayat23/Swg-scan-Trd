@@ -1,4 +1,4 @@
-# All setups - 25 Dec 2026, 07:18 Dubai time
+# All setups - 25 Dec 2026, 12:42 Dubai time
 
 ## Flags
 
@@ -43,20 +43,20 @@
 | SNOW | 298.45 | mixed | W SZ 278.32-310.19 (best) prio AA; W DZ 246.01-293.28 (best) prio AA; W SZ 276.29-307.98 (average) prio - | sideways / down / down | 288.87 |
 | GTLB | 53.01 | red | W SZ 54.09-58.01 (best) prio A | sideways / sideways / sideways | 50.975 |
 | DDOG | 196.83 | none | - | up / sideways / sideways | 189.87 |
-| EMAAR.AE | 14.5 | none | - | down / sideways / sideways | 13.923 |
-| DIB.AE | 10.06 | none | - | down / down / up | 9.5505 |
-| DEWA.AE | 2.95 | red | M SZ 3-3.14 (best) prio - | sideways / down / sideways | 2.9352 |
-| DU.AE | 15.22 | none | - | up / sideways / up | 14.717 |
-| AIRARABIA.AE | 5.24 | green | M DZ 4.35-5.09 (average) prio - | down / sideways / up | 5.2474 |
-| EMAARDEV.AE | 14.66 | none | - | sideways / down / down | 14.597 |
-| SALIK.AE | 6.1 | red | W SZ 6.2-6.44 (best) prio AAA | down / down / up | 5.9109 |
-| TALABAT.AE | 1.15 | red | M SZ 1.15-1.34 (best) prio A; M SZ 1.12-1.33 (best) prio - | up / up / sideways | 1.1659 |
-| PARKIN.AE | 6.88 | green | W DZ 6.58-6.7 (average) prio A | sideways / up / up | 6.6965 |
-| ETIHADENERGY.AE | 2.34 | none | - | sideways / down / sideways | 2.5276 |
-| EMPOWER.AE | 1.69 | green | M DZ 1.49-1.64 (best) prio A | down / sideways / down | 1.6544 |
-| UPP.AE | 0.713 | red | M SZ 0.7-0.795 (best) prio AA | sideways / down / up | 0.67568 |
-| DEYAAR.AE | 0.911 | red | M SZ 0.805-0.965 (best) prio AA | down / sideways / up | 0.86045 |
-| AMLAK.AE | 1.355 | cyan | W DZ 1.18-1.215 (best) prio A | down / down / down | 1.3385 |
+| EMAAR.AE | 14.58 | none | - | down / sideways / sideways | 13.985 |
+| DIB.AE | 10.34 | none | - | down / down / up | 9.6257 |
+| DEWA.AE | 2.96 | red | M SZ 3-3.14 (best) prio - | sideways / down / sideways | 2.9375 |
+| DU.AE | 15.28 | none | - | up / sideways / sideways | 14.771 |
+| AIRARABIA.AE | 5.29 | red | W SZ 5.45-5.6 (best) prio - | down / sideways / sideways | 5.2515 |
+| EMAARDEV.AE | 14.7 | none | - | sideways / down / down | 14.607 |
+| SALIK.AE | 6.04 | red | W SZ 6.2-6.44 (best) prio AAA | down / down / up | 5.9232 |
+| TALABAT.AE | 1.15 | red | M SZ 1.15-1.34 (best) prio A; M SZ 1.12-1.33 (best) prio - | up / up / sideways | 1.1644 |
+| PARKIN.AE | 6.74 | green | W DZ 6.58-6.7 (average) prio A | sideways / up / up | 6.7007 |
+| ETIHADENERGY.AE | 2.28 | none | - | sideways / down / sideways | 2.504 |
+| EMPOWER.AE | 1.665 | green | M DZ 1.49-1.64 (best) prio A | down / sideways / down | 1.6554 |
+| UPP.AE | 0.711 | red | M SZ 0.7-0.795 (best) prio AA | sideways / down / up | 0.67904 |
+| DEYAAR.AE | 0.925 | red | M SZ 0.805-0.965 (best) prio AA | down / sideways / up | 0.8666 |
+| AMLAK.AE | 1.365 | cyan | W DZ 1.18-1.215 (best) prio A | down / down / down | 1.341 |
 | AIRLINK.KA | 95.3 | cyan | W DZ 85.45-89.62 (average) prio A | down / down / sideways | 103.14 |
 | ATRL.KA | 826 | green | M DZ 825.56-934 (average) prio AA | up / up / down | 873.92 |
 | CNERGY.KA | 10.33 | green | W DZ 9.48-10.74 (best) prio AAA | up / down / sideways | 11.203 |
@@ -90,13 +90,13 @@
 
 ## Tier A+
 
-| Market | TF | Strategy | Score | Action | Stop | Target (2R) | Room (R) | Weekly/monthly zone | Why it scores | Notes |
-|---|---|---|---|---|---|---|---|---|---|---|
-| PARKIN.AE | D (deck) | Follow the Footprints | 82 | BUY LIMIT 6.64 | 6.5327 | 6.8545 | - | W DZ 6.58-6.7 (average) prio A | weekly/monthly zone (average); weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up; best-quality FTF: price arrives early after the zone formed | 2 nearby level-on-level zones merged: entry at the deepest proximal line, stop beyond the lowest zone (upper zone entry would be 6.75); D zone 6.7-6.75: continuation, base 2, age 3 bars, achievement 2; W trend up |
+_None right now._
 
 ## Tier A
 
-_None right now._
+| Market | TF | Strategy | Score | Action | Stop | Target (2R) | Room (R) | Weekly/monthly zone | Why it scores | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|
+| PARKIN.AE | D (deck) | Follow the Footprints | 66 | BUY LIMIT 6.64 | 6.5077 | 6.9046 | - | W DZ 6.58-6.7 (average) prio A | weekly/monthly zone (average); weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up; best-quality FTF: price arrives early after the zone formed | LTF zone is at the extreme of the weekly/monthly zone: stop placed beyond it (deck rule); D zone 6.6-6.64: reversal, base 1, age 7 bars, achievement 2; W trend up |
 
 ## Tier B (passes the rules, fewer enhancers)
 
@@ -115,14 +115,13 @@ _None right now._
 - 3 x daily trend is not up (needs HH-HL)
 - 3 x no best/average weekly/monthly DZ to react from and weekly/monthly trend is not up
 - 2 x formed in a sideways structure
-- 2 x first candle has too much wick (not a leg candle)
+- 2 x not formed at the extreme of a pivot
 
 Near misses (exactly one rule failed):
 
 | Market | TF | Strategy | Side | Failed rule |
 |---|---|---|---|---|
 | FFC.KA | D | EMA 8/20 | long | daily trend is not up (needs HH-HL) |
-| EMAARDEV.AE | D | EMA 8/20 | long | daily trend is not up (needs HH-HL) |
 | ENGROH.KA | D | EMA 8/20 | long | daily trend is not up (needs HH-HL) |
 | INTC | D | EMA 8/20 | short | daily trend is not down (needs LH-LL) |
 
