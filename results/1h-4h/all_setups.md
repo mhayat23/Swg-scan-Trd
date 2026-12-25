@@ -1,4 +1,4 @@
-# All setups - 25 Dec 2026, 20:48 Dubai time
+# All setups - 25 Dec 2026, 21:42 Dubai time
 
 ## Flags
 
@@ -17,10 +17,10 @@
 | SP500 | 7434.8 | red | W SZ 7580.1-7770.4 (best) prio - | sideways / sideways / down | 7264 |
 | UK100 | 10946 | cyan | M DZ 10128-10497 (average) prio A | up / down / up | 10772 |
 | JP225 | 60280 | red | W SZ 59290-62158 (best) prio AA; W SZ 62450-64831 (best) prio A | sideways / down / sideways | 59937 |
-| BTCUSD | 49449 | cyan | M DZ 38505-42558 (best) prio -; W SZ 59942-65610 (average) prio AA; W DZ 35002-37460 (average) prio A | sideways / sideways / sideways | 48487 |
-| ETHUSD | 1573.8 | none | - | sideways / sideways / up | 1518.2 |
-| BNBUSD | 465.5 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / up | 463.62 |
-| ZECUSD | 796.3 | cyan | W DZ 451.75-548.21 (best) prio AA; M DZ 250.12-568.99 (best) prio AA; W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 729.46 |
+| BTCUSD | 49518 | cyan | M DZ 38505-42558 (best) prio -; W SZ 59942-65610 (average) prio AA; W DZ 35002-37460 (average) prio A | sideways / sideways / sideways | 48487 |
+| ETHUSD | 1577.8 | none | - | sideways / sideways / up | 1518.2 |
+| BNBUSD | 466.8 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / up | 463.62 |
+| ZECUSD | 804.6 | cyan | W DZ 451.75-548.21 (best) prio AA; M DZ 250.12-568.99 (best) prio AA; W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 729.46 |
 
 ## Tier A+
 
@@ -41,16 +41,16 @@ _None right now._
 
 ## Rejected by the deck's rules
 
-35 candidate setups failed at least one hard rule. Most common reasons:
+38 candidate setups failed at least one hard rule. Most common reasons:
 
 - 11 x D trend is down: FTF trade not possible
 - 11 x anticipated D trend at the zone is down: FTF trade not possible
 - 10 x no best/average weekly/monthly DZ to react from and weekly/monthly trend is not up
+- 7 x first candle has too much wick (not a leg candle)
+- 5 x formed in a sideways structure
 - 5 x not formed at the extreme of a pivot
-- 4 x first candle has too much wick (not a leg candle)
-- 4 x not formed inside a best/average weekly or monthly SZ
-- 3 x only 0.0R to D SZ 446.55-468.8 (low) (deck needs 2:1 here)
-- 3 x price is not reacting from a best/average weekly or monthly DZ
+- 4 x engulfing candle has too much wick (not a leg candle)
+- 4 x not formed inside a best/average weekly or monthly DZ
 
 Near misses (exactly one rule failed):
 
