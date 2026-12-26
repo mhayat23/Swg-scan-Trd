@@ -1,4 +1,4 @@
-# All setups - 26 Dec 2026, 10:58 Dubai time
+# All setups - 26 Dec 2026, 11:58 Dubai time
 
 ## Flags
 
@@ -17,10 +17,10 @@
 | SP500 | 7434.8 | red | W SZ 7580.1-7770.4 (best) prio A | sideways / sideways / down | 7264 |
 | UK100 | 10946 | green | W DZ 10473-10792 (best) prio AAA | up / sideways / up | 10772 |
 | JP225 | 60280 | red | W SZ 59290-62158 (best) prio AA; W SZ 62450-64831 (best) prio A | sideways / down / sideways | 59967 |
-| BTCUSD | 48952 | cyan | M DZ 38505-42558 (best) prio -; W SZ 59942-65610 (average) prio AA; W DZ 35002-37460 (average) prio A | sideways / sideways / sideways | 48619 |
-| ETHUSD | 1559.8 | none | - | sideways / sideways / up | 1524.8 |
-| BNBUSD | 462.7 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / up | 464.03 |
-| ZECUSD | 795.1 | cyan | W DZ 451.75-548.21 (best) prio AA; M DZ 250.12-568.99 (best) prio AA; W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 737.25 |
+| BTCUSD | 48930 | cyan | M DZ 38505-42558 (best) prio -; W SZ 59942-65610 (average) prio AA; W DZ 35002-37460 (average) prio A | sideways / sideways / sideways | 48619 |
+| ETHUSD | 1557.7 | none | - | sideways / sideways / up | 1524.8 |
+| BNBUSD | 463 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / up | 464.03 |
+| ZECUSD | 799.4 | cyan | W DZ 451.75-548.21 (best) prio AA; M DZ 250.12-568.99 (best) prio AA; W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 737.25 |
 
 ## Tier A+
 
@@ -48,8 +48,8 @@ _None right now._
 - 10 x anticipated D trend at the zone is down: FTF trade not possible
 - 9 x no best/average weekly/monthly DZ to react from and weekly/monthly trend is not up
 - 8 x first candle has too much wick (not a leg candle)
+- 7 x not formed at the extreme of a pivot
 - 7 x not formed inside a best/average weekly or monthly SZ
-- 6 x not formed at the extreme of a pivot
 - 4 x engulfing candle has too much wick (not a leg candle)
 - 3 x only 0.0R to M DZ 74.24-90.34 (best) and no workable deeper entry
 
@@ -64,7 +64,7 @@ Near misses (exactly one rule failed):
 | ETHUSD | 1h | Follow the Footprints | long | no best/average weekly/monthly DZ to react from and weekly/monthly trend is not up |
 | XAUUSD | D | Follow the Footprints | short | only 2.1R to D DZ 3422.2-3451.8 (deck needs 3:1 here) |
 | USDCHF | 1h | Rectangle Breakout | short | price is not reacting from a best/average weekly or monthly SZ |
-| ZECUSD | 1h | Follow the Footprints | short | only 1.3R to 1h DZ 742.6-765.8 (deck needs 3:1 here) |
+| ZECUSD | 1h | Follow the Footprints | short | only 1.4R to 1h DZ 742.6-765.8 (deck needs 3:1 here) |
 | ZECUSD | 2h | Follow the Footprints | short | only 2.2R to 2h DZ 719.4-726.6 (deck needs 3:1 here) |
 
 _Technical screen only, not investment advice._
