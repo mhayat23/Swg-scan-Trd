@@ -1,4 +1,4 @@
-# Stocks zone scanner - 25 Dec 2026, 12:42 Dubai time
+# Stocks zone scanner - 26 Dec 2026, 07:14 Dubai time
 
 Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long · ▼ short · score 0-100 (not a win rate, nothing here is backtested). Shorts are shown for US stocks only.
 
@@ -6,13 +6,13 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 
 | Stock | Flag | Best setup | Order | Stop | Target | Room (R) | Other setups |
 |---|---|---|---|---|---|---|---|
-| **MA** Mastercard _(Disputed)_ | none | ⚪ B **47** ▲ Follow the Footprints | Buy limit 658.99 | 640.72 | 695.52 | - | - |
+| **MA** Mastercard _(Disputed)_ | cyan | 🟢 A+ **74** ▲ Follow the Footprints | Buy limit 658.99 | 640.72 | 695.52 | - | - |
 | **AAPL** Apple _(Shariah)_ | green | · | | | | | |
 | **ABBV** AbbVie _(Disputed)_ | cyan | · | | | | | |
 | **ALAB** Astera Labs _(Shariah)_ | green | · | | | | | |
 | **AMAT** Applied Materials _(Shariah)_ | green | · | | | | | |
 | **AMD** Advanced Micro Devices _(Shariah)_ | green | · | | | | | |
-| **AMZN** Amazon _(Non-Shariah)_ | mixed | · | | | | | |
+| **AMZN** Amazon _(Non-Shariah)_ | green | · | | | | | |
 | **ANET** Arista Networks _(Shariah)_ | cyan | · | | | | | |
 | **ARM** Arm Holdings _(Shariah)_ | red | · | | | | | |
 | **AVGO** Broadcom _(Shariah)_ | cyan | · | | | | | |
@@ -22,7 +22,7 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 | **DDOG** Datadog _(Non-Shariah)_ | none | · | | | | | |
 | **GOOG** Alphabet (Class C) _(Non-Shariah)_ | mixed | · | | | | | |
 | **GOOGL** Alphabet (Class A) _(Non-Shariah)_ | red | · | | | | | |
-| **GTLB** GitLab _(Disputed)_ | red | · | | | | | |
+| **GTLB** GitLab _(Disputed)_ | cyan | · | | | | | |
 | **HD** Home Depot _(Shariah)_ | mixed | · | | | | | |
 | **INOD** Innodata _(Shariah)_ | red | · | | | | | |
 | **INTC** Intel _(Shariah)_ | cyan | · | | | | | |
@@ -38,11 +38,11 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 | **ORCL** Oracle _(Disputed)_ | cyan | · | | | | | |
 | **PG** Procter & Gamble _(Shariah)_ | red | · | | | | | |
 | **PLTR** Palantir Technologies _(Non-Shariah)_ | cyan | · | | | | | |
-| **RTX** RTX _(Non-Shariah)_ | red | · | | | | | |
+| **RTX** RTX _(Non-Shariah)_ | mixed | · | | | | | |
 | **SNOW** Snowflake _(Disputed)_ | mixed | · | | | | | |
 | **TSLA** Tesla _(Shariah)_ | mixed | · | | | | | |
 | **UNH** UnitedHealth Group _(Non-Shariah)_ | red | · | | | | | |
-| **V** Visa _(Disputed)_ | none | · | | | | | |
+| **V** Visa _(Disputed)_ | green | · | | | | | |
 | **VRT** Vertiv Holdings _(Shariah)_ | green | · | | | | | |
 | **XOM** Exxon Mobil _(Shariah)_ | mixed | · | | | | | |
 
@@ -50,17 +50,17 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 
 | Stock | Flag | Best setup | Order | Stop | Target | Room (R) | Other setups |
 |---|---|---|---|---|---|---|---|
-| **PARKIN.AE** Parkin _(Shariah)_ | green | 🔵 A **66** ▲ Follow the Footprints | Buy limit 6.64 | 6.5077 | 6.9046 | - | - |
-| **AIRARABIA.AE** Air Arabia _(Shariah)_ | red | · | | | | | |
+| **PARKIN.AE** Parkin _(Shariah)_ | green | 🔵 A **61** ▲ Follow the Footprints | Buy limit 6.64 | 6.509 | 6.902 | - | - |
+| **AIRARABIA.AE** Air Arabia _(Shariah)_ | green | · | | | | | |
 | **AMLAK.AE** Amlak Finance _(Shariah)_ | cyan | · | | | | | |
 | **DEWA.AE** Dubai Electricity and Water Authority _(Shariah)_ | red | · | | | | | |
 | **DEYAAR.AE** Deyaar Development _(Shariah)_ | red | · | | | | | |
-| **DIB.AE** Dubai Islamic Bank _(Shariah)_ | none | · | | | | | |
-| **DU.AE** Emirates Integrated Telecommunications (du) _(Shariah)_ | none | · | | | | | |
+| **DIB.AE** Dubai Islamic Bank _(Shariah)_ | green | · | | | | | |
+| **DU.AE** Emirates Integrated Telecommunications (du) _(Shariah)_ | cyan | · | | | | | |
 | **EMAAR.AE** Emaar Properties _(Shariah)_ | none | · | | | | | |
 | **EMAARDEV.AE** Emaar Development _(Shariah)_ | none | · | | | | | |
 | **EMPOWER.AE** Emirates Central Cooling Systems (Empower) _(Shariah)_ | green | · | | | | | |
-| **ETIHADENERGY.AE** Etihad Energy Holding _(Shariah)_ | none | · | | | | | |
+| **ETIHADENERGY.AE** Etihad Energy Holding _(Shariah)_ | cyan | · | | | | | |
 | **SALIK.AE** Salik _(Shariah)_ | red | · | | | | | |
 | **TALABAT.AE** Talabat Holding _(Shariah)_ | red | · | | | | | |
 | **UPP.AE** Union Properties _(Shariah)_ | red | · | | | | | |
@@ -87,7 +87,7 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 | **MLCF.KA** Maple Leaf Cement Factory _(Shariah)_ | green | · | | | | | |
 | **MTL.KA** Millat Tractors _(Shariah)_ | cyan | · | | | | | |
 | **NCPL.KA** Nishat Chunian Power _(Shariah)_ | none | · | | | | | |
-| **NML.KA** Nishat Mills _(Shariah)_ | green | · | | | | | |
+| **NML.KA** Nishat Mills _(Shariah)_ | cyan | · | | | | | |
 | **NRL.KA** National Refinery _(Shariah)_ | green | · | | | | | |
 | **OGDC.KA** Oil & Gas Development Company _(Shariah)_ | green | · | | | | | |
 | **PAEL.KA** Pak Elektron _(Shariah)_ | green | · | | | | | |
@@ -98,12 +98,13 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 | **SAZEW.KA** Sazgar Engineering Works _(Shariah)_ | green | · | | | | | |
 | **SNGP.KA** Sui Northern Gas Pipelines _(Shariah)_ | cyan | · | | | | | |
 | **SRVI.KA** The Searle Company _(Shariah)_ | none | · | | | | | |
-| **SYS.KA** Systems Limited _(Shariah)_ | green | · | | | | | |
+| **SYS.KA** Systems Limited _(Shariah)_ | mixed | · | | | | | |
 
 ## Shortlist (at most 2 per side)
 
 | Stock | Strategy | Side | Tier | Order | Stop | Target |
 |---|---|---|---|---|---|---|
-| PARKIN.AE | Follow the Footprints | long | A 66 | Buy limit 6.64 | 6.5077 | 6.9046 |
+| MA | Follow the Footprints | long | A+ 74 | Buy limit 658.99 | 640.72 | 695.52 |
+| PARKIN.AE | Follow the Footprints | long | A 61 | Buy limit 6.64 | 6.509 | 6.902 |
 
 _Technical screen only, not investment advice._
