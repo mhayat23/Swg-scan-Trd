@@ -1,4 +1,4 @@
-# High-probability setups - 26 Dec 2026, 22:46 Dubai time
+# High-probability setups - 26 Dec 2026, 23:41 Dubai time
 
 Only setups that passed every hard rule from the course deck are listed. **Score** (0-100) adds up the deck's probability enhancers; A+ is 70 and above, A is 50-69. The score orders setups, it is **not** a win rate and has not been backtested. Entry: STOP = order beyond a level, LIMIT = resting order at a zone. Target is 2R; Room is the reward-to-risk to the nearest opposing zone or EMA 20 (D). TF marked (deck) is one of the course deck's own entry time frames for that market; it is a label only and does not change the score.
 
