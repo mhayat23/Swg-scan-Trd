@@ -1,4 +1,4 @@
-# All setups - 27 Dec 2026, 09:47 Dubai time
+# All setups - 27 Dec 2026, 10:57 Dubai time
 
 ## Flags
 
@@ -8,7 +8,7 @@
 | GBPUSD | 1.2796 | green | M DZ 1.2101-1.2895 (best) prio AA | sideways / down / sideways | 1.2862 |
 | USDJPY | 161.8 | none | - | down / up / up | 161.21 |
 | USDCHF | 0.8611 | cyan | W DZ 0.82846-0.83958 (best) prio AAA; W SZ 0.88026-0.88505 (best) prio AA | up / up / up | 0.85936 |
-| AUDUSD | 0.65257 | green | M DZ 0.64238-0.66177 (best) prio - | sideways / sideways / down | 0.6529 |
+| AUDUSD | 0.65257 | green | M DZ 0.64238-0.66177 (best) prio - | sideways / down / down | 0.6529 |
 | USDCAD | 1.4341 | mixed | W DZ 1.4171-1.434 (best) prio AA; M SZ 1.4375-1.4793 (best) prio - | up / up / up | 1.4351 |
 | NZDUSD | 0.5399 | cyan | W SZ 0.54684-0.5506 (average) prio AA | down / down / down | 0.53924 |
 | XAUUSD | 3644.8 | cyan | W DZ 3250.5-3371.2 (best) prio AA; M DZ 2949.7-3342.3 (best) prio A | down / down / sideways | 3704.5 |
@@ -17,10 +17,10 @@
 | SP500 | 7434.8 | red | W SZ 7580.1-7770.4 (best) prio A | sideways / sideways / down | 7264 |
 | UK100 | 10946 | green | W DZ 10473-10792 (best) prio AAA | up / sideways / up | 10772 |
 | JP225 | 60280 | red | W SZ 59290-62158 (best) prio AA; W SZ 62450-64831 (best) prio A | sideways / down / sideways | 59967 |
-| BTCUSD | 49157 | cyan | M DZ 38505-42558 (best) prio -; W SZ 59942-65610 (average) prio AA; W DZ 35002-37460 (average) prio A | sideways / sideways / sideways | 48685 |
-| ETHUSD | 1576.8 | none | - | sideways / sideways / up | 1529.9 |
-| BNBUSD | 467.6 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / up | 464.33 |
-| ZECUSD | 807.2 | cyan | W DZ 451.75-548.21 (best) prio AA; M DZ 250.12-568.99 (best) prio AA; W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 743.67 |
+| BTCUSD | 49212 | cyan | M DZ 38505-42558 (best) prio -; W SZ 59942-65610 (average) prio AA; W DZ 35002-37460 (average) prio A | sideways / sideways / sideways | 48685 |
+| ETHUSD | 1577.5 | none | - | sideways / sideways / up | 1529.9 |
+| BNBUSD | 468 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / up | 464.33 |
+| ZECUSD | 807.6 | cyan | W DZ 451.75-548.21 (best) prio AA; M DZ 250.12-568.99 (best) prio AA; W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 743.67 |
 
 ## Tier A+
 
@@ -44,16 +44,16 @@ _None right now._
 
 ## Rejected by the deck's rules
 
-68 candidate setups failed at least one hard rule. Most common reasons:
+67 candidate setups failed at least one hard rule. Most common reasons:
 
 - 21 x D trend is down: FTF trade not possible
 - 21 x anticipated D trend at the zone is down: FTF trade not possible
 - 19 x no best/average weekly/monthly DZ to react from and weekly/monthly trend is not up
 - 11 x anticipated D trend at the zone is up: FTF trade not possible
-- 10 x first candle has too much wick (not a leg candle)
-- 10 x not formed at the extreme of a pivot
-- 9 x formed in a sideways structure
 - 9 x D trend is up: FTF trade not possible
+- 7 x first candle has too much wick (not a leg candle)
+- 7 x not formed at the extreme of a pivot
+- 7 x not formed inside a best/average weekly or monthly SZ
 
 Near misses (exactly one rule failed):
 
@@ -65,6 +65,6 @@ Near misses (exactly one rule failed):
 | BTCUSD | D | EMA 8/20 | short | daily trend is not down (needs LH-LL) |
 | XAUUSD | D | Follow the Footprints | short | only 2.1R to D DZ 3422.2-3451.8 (deck needs 3:1 here) |
 | USDCHF | 1h | Rectangle Breakout | short | price is not reacting from a best/average weekly or monthly SZ |
-| XAUUSD | 8h | Follow the Footprints | short | only 1.4R to D DZ 3578.8-3692.8 (best) (deck needs 2:1 here) |
+| XAUUSD | 8h | Follow the Footprints | short | only 1.4R to D DZ 3578.8-3692.3 (best) (deck needs 2:1 here) |
 
 _Technical screen only, not investment advice._
