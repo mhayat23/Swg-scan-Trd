@@ -1,4 +1,4 @@
-# All setups - 28 Dec 2026, 00:40 Dubai time
+# All setups - 28 Dec 2026, 01:38 Dubai time
 
 ## Flags
 
@@ -17,10 +17,10 @@
 | SP500 | 7434.8 | red | W SZ 7580.1-7770.4 (best) prio A | sideways / sideways / down | 7264 |
 | UK100 | 10946 | green | W DZ 10473-10792 (best) prio AAA | up / sideways / up | 10772 |
 | JP225 | 60280 | red | W SZ 59290-62158 (best) prio AA; W SZ 62450-64831 (best) prio A | sideways / down / sideways | 59967 |
-| BTCUSD | 50164 | cyan | M DZ 38505-42558 (best) prio -; W SZ 59942-65610 (average) prio AA; W DZ 35002-37460 (average) prio A | sideways / sideways / sideways | 48685 |
-| ETHUSD | 1606.7 | none | - | sideways / sideways / up | 1529.9 |
-| BNBUSD | 471.7 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / up | 464.33 |
-| ZECUSD | 825 | cyan | W DZ 451.75-548.21 (best) prio AA; M DZ 250.12-568.99 (best) prio AA; W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 743.67 |
+| BTCUSD | 49741 | cyan | M DZ 38505-42558 (best) prio -; W SZ 59942-65610 (average) prio AA; W DZ 35002-37460 (average) prio A | sideways / sideways / sideways | 48685 |
+| ETHUSD | 1589 | none | - | sideways / sideways / up | 1529.9 |
+| BNBUSD | 468.4 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / up | 464.33 |
+| ZECUSD | 804.7 | cyan | W DZ 451.75-548.21 (best) prio AA; M DZ 250.12-568.99 (best) prio AA; W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 743.67 |
 
 ## Tier A+
 
@@ -44,12 +44,12 @@ _None right now._
 
 - 10 x D trend is down: FTF trade not possible
 - 10 x anticipated D trend at the zone is down: FTF trade not possible
-- 9 x no best/average weekly/monthly DZ to react from and weekly/monthly trend is not up
-- 4 x D trend is up: FTF trade not possible
-- 4 x anticipated D trend at the zone is up: FTF trade not possible
-- 4 x first candle has too much wick (not a leg candle)
-- 4 x engulfing candle has too much wick (not a leg candle)
-- 4 x not formed inside a best/average weekly or monthly SZ
+- 8 x no best/average weekly/monthly DZ to react from and weekly/monthly trend is not up
+- 5 x D trend is up: FTF trade not possible
+- 5 x anticipated D trend at the zone is up: FTF trade not possible
+- 3 x only 0.0R to M DZ 74.24-90.34 (best) and no workable deeper entry
+- 3 x only 0.0R to D SZ 446.55-468.8 (low) (deck needs 2:1 here)
+- 3 x first candle has too much wick (not a leg candle)
 
 Near misses (exactly one rule failed):
 
