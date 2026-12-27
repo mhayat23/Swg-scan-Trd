@@ -1,4 +1,4 @@
-# All setups - 28 Dec 2026, 01:38 Dubai time
+# All setups - 28 Dec 2026, 02:41 Dubai time
 
 ## Flags
 
@@ -17,10 +17,10 @@
 | SP500 | 7434.8 | red | W SZ 7580.1-7770.4 (best) prio A | sideways / sideways / down | 7264 |
 | UK100 | 10946 | green | W DZ 10473-10792 (best) prio AAA | up / sideways / up | 10772 |
 | JP225 | 60280 | red | W SZ 59290-62158 (best) prio AA; W SZ 62450-64831 (best) prio A | sideways / down / sideways | 59967 |
-| BTCUSD | 49741 | cyan | M DZ 38505-42558 (best) prio -; W SZ 59942-65610 (average) prio AA; W DZ 35002-37460 (average) prio A | sideways / sideways / sideways | 48685 |
-| ETHUSD | 1589 | none | - | sideways / sideways / up | 1529.9 |
-| BNBUSD | 468.4 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / up | 464.33 |
-| ZECUSD | 804.7 | cyan | W DZ 451.75-548.21 (best) prio AA; M DZ 250.12-568.99 (best) prio AA; W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 743.67 |
+| BTCUSD | 49632 | cyan | M DZ 38505-42558 (best) prio -; W SZ 59942-65610 (average) prio AA; W DZ 35002-37460 (average) prio A | sideways / sideways / sideways | 48685 |
+| ETHUSD | 1584.6 | none | - | sideways / sideways / up | 1529.9 |
+| BNBUSD | 467.2 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / up | 464.33 |
+| ZECUSD | 803 | cyan | W DZ 451.75-548.21 (best) prio AA; M DZ 250.12-568.99 (best) prio AA; W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 743.67 |
 
 ## Tier A+
 
@@ -43,16 +43,16 @@ _None right now._
 
 ## Rejected by the deck's rules
 
-74 candidate setups failed at least one hard rule. Most common reasons:
+75 candidate setups failed at least one hard rule. Most common reasons:
 
 - 21 x D trend is down: FTF trade not possible
 - 21 x anticipated D trend at the zone is down: FTF trade not possible
 - 19 x no best/average weekly/monthly DZ to react from and weekly/monthly trend is not up
+- 13 x not formed inside a best/average weekly or monthly SZ
+- 12 x formed in a sideways structure
 - 12 x anticipated D trend at the zone is up: FTF trade not possible
-- 11 x not formed inside a best/average weekly or monthly SZ
-- 10 x formed in a sideways structure
 - 10 x D trend is up: FTF trade not possible
-- 7 x first candle has too much wick (not a leg candle)
+- 9 x first candle has too much wick (not a leg candle)
 
 Near misses (exactly one rule failed):
 
