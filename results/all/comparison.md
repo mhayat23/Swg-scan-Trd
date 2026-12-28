@@ -1,4 +1,4 @@
-# Time-frame comparison - 28 Dec 2026, 23:52 Dubai time
+# Time-frame comparison - 29 Dec 2026, 00:46 Dubai time
 
 Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long · ▼ short · number = score 0-100 · ⚡ entry already reached · · = nothing valid right now · ◆ = the deck's own entry time frame for that market (forex and crypto 2h, 4h, D; commodities and indices 1h, 2h, D). Counts are setups, not results: the score is not a win rate and nothing here is backtested.
 
@@ -44,7 +44,7 @@ Best setup per market, counted by time frame.
 | Market | TF | Strategy | Side | Tier | Order |
 |---|---|---|---|---|---|
 | UK100 | 1h | FTF | long | A+ 79 | Buy limit 10794, stop 10756, target 10870, room 3.45R |
-| BTCUSD | 2h | FTF | long | A 53 | Buy limit 47111, stop 46439, target 48454, room 3.19R |
+| BTCUSD | 2h | FTF | long | A 53 | Buy limit 47111, stop 46452, target 48428, room 3.25R |
 | NZDUSD | D | FTF | short | A 61 | Sell limit 0.54136, stop 0.54667, target 0.53075, room -R |
 
 _Technical screen only, not investment advice._
