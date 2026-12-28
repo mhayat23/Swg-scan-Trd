@@ -1,4 +1,4 @@
-# All setups - 28 Dec 2026, 14:06 Dubai time
+# All setups - 28 Dec 2026, 14:59 Dubai time
 
 ## Flags
 
@@ -8,12 +8,12 @@
 | GBPUSD | 1.2763 | green | M DZ 1.2101-1.2895 (best) prio AA | sideways / down / sideways | 1.2862 |
 | USDJPY | 162.88 | none | - | down / up / up | 161.21 |
 | USDCHF | 0.86477 | cyan | W DZ 0.82846-0.83958 (best) prio AAA; W SZ 0.88026-0.88505 (best) prio AA | up / up / up | 0.85936 |
-| AUDUSD | 0.64952 | green | M DZ 0.64238-0.66177 (best) prio - | sideways / sideways / down | 0.6529 |
+| AUDUSD | 0.64952 | green | M DZ 0.64238-0.66177 (best) prio - | sideways / down / down | 0.6529 |
 | USDCAD | 1.4363 | mixed | W DZ 1.4171-1.434 (best) prio AA; M SZ 1.4375-1.4793 (best) prio - | up / up / up | 1.4351 |
 | NZDUSD | 0.53743 | cyan | W SZ 0.54684-0.5506 (average) prio AA | down / down / down | 0.53924 |
-| XAUUSD | 3617.5 | cyan | W DZ 3250.5-3371.2 (best) prio AA; M DZ 2949.7-3342.3 (best) prio A | down / down / sideways | 3704.5 |
-| XAGUSD | 41.99 | green | W DZ 36.96-39.054 (best) prio AA | down / down / down | 43.77 |
-| WTI | 81.18 | mixed | M DZ 74.24-90.34 (best) prio AA; W SZ 82.82-88.09 (average) prio - | sideways / sideways / down | 81.888 |
+| XAUUSD | 3617.1 | cyan | W DZ 3250.5-3371.2 (best) prio AA; M DZ 2949.7-3342.3 (best) prio A | down / down / sideways | 3704.5 |
+| XAGUSD | 42.005 | green | W DZ 36.96-39.054 (best) prio AA | down / down / down | 43.77 |
+| WTI | 81.22 | mixed | M DZ 74.24-90.34 (best) prio AA; W SZ 82.82-88.09 (average) prio - | sideways / sideways / down | 81.888 |
 | SP500 | 7434.8 | red | W SZ 7580.1-7770.4 (best) prio A | sideways / sideways / down | 7264 |
 | UK100 | 10946 | green | W DZ 10473-10792 (best) prio AAA | up / sideways / up | 10772 |
 | JP225 | 60010 | red | W SZ 59290-62158 (best) prio AA; W SZ 62450-64831 (best) prio A | sideways / down / sideways | 59967 |
@@ -43,7 +43,7 @@
 
 ## Rejected by the deck's rules
 
-42 candidate setups failed at least one hard rule. Most common reasons:
+43 candidate setups failed at least one hard rule. Most common reasons:
 
 - 9 x D trend is up: FTF trade not possible
 - 9 x anticipated D trend at the zone is up: FTF trade not possible
