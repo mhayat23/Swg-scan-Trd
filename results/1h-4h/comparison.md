@@ -1,4 +1,4 @@
-# Zone swing scanner: 1h, 2h, 4h and Daily - 29 Dec 2026, 10:19 Dubai time
+# Zone swing scanner: 1h, 2h, 4h and Daily - 29 Dec 2026, 12:04 Dubai time
 
 Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long · ▼ short · number = score 0-100 · ⚡ entry already reached · · = nothing valid right now · ◆ = the deck's own entry time frame for that market (forex and crypto 2h, 4h, D; commodities and indices 1h, 2h, D). Counts are setups, not results: the score is not a win rate and nothing here is backtested.
 
@@ -17,7 +17,7 @@ Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69)
 | **SP500** | · ◆ | · ◆ | · | · ◆ |
 | **UK100** | 🟢 A+ **79** ▲ FTF ◆ | · ◆ | 🟢 A+ **79** ▲ FTF | · ◆ |
 | **JP225** | · ◆ | · ◆ | · | · ◆ |
-| **BTCUSD** | ⚪ B **37** ▲ FTF | 🔵 A **53** ▲ FTF ◆ | 🔵 A **58** ▲ FTF ◆ | · ◆ |
+| **BTCUSD** | · | · ◆ | · ◆ | · ◆ |
 | **ETHUSD** | · | · ◆ | · ◆ | · ◆ |
 | **BNBUSD** | · | · ◆ | · ◆ | · ◆ |
 | **ZECUSD** | · | · ◆ | · ◆ | · ◆ |
@@ -28,9 +28,9 @@ Best setup per market, counted by time frame.
 
 | TF | A+ | A | B | All | Avg score |
 |---|---|---|---|---|---|
-| 1h | 1 | 0 | 2 | 3 | 51 |
-| 2h | 0 | 1 | 0 | 1 | 53 |
-| 4h | 1 | 1 | 0 | 2 | 68 |
+| 1h | 1 | 0 | 1 | 2 | 58 |
+| 2h | 0 | 0 | 0 | 0 | 0 |
+| 4h | 1 | 0 | 0 | 1 | 79 |
 | D | 0 | 1 | 1 | 2 | 52 |
 
 ## Shortlist (at most 2 per side)
@@ -38,7 +38,6 @@ Best setup per market, counted by time frame.
 | Market | TF | Strategy | Side | Tier | Order |
 |---|---|---|---|---|---|
 | UK100 | 1h | FTF | long | A+ 79 | Buy limit 10794, stop 10761, target 10861, room 3.91R |
-| BTCUSD | 4h | FTF | long | A 58 | Buy limit 47111, stop 46490, target 48352, room 3.73R |
 | NZDUSD | D | FTF | short | A 61 | Sell limit 0.54136, stop 0.54609, target 0.5319, room -R |
 
 _Technical screen only, not investment advice._
