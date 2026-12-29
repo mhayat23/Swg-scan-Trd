@@ -9,14 +9,14 @@ from test_rules import Z, mk_ctx, ohlc_from_close
 
 
 def test_wider_moves_the_stop_away_from_the_entry_on_both_sides():
-    p = Params(stop_extra_atr=0.5)
-    assert _wider("long", 99.0, 2.0, p) == pytest.approx(98.0)
-    assert _wider("short", 101.0, 2.0, p) == pytest.approx(102.0)
+    p = Params(stop_extra_atr=0.3)
+    assert _wider("long", 99.0, 2.0, p) == pytest.approx(98.4)
+    assert _wider("short", 101.0, 2.0, p) == pytest.approx(101.6)
     assert _wider("long", 99.0, 2.0, Params(stop_extra_atr=0.0)) == 99.0
 
 
 def test_default_is_half_an_atr_and_a_breakout_stop_gets_it():
-    assert Params().stop_extra_atr == 0.5
+    assert Params().stop_extra_atr == 0.3
     df = ohlc_from_close(np.linspace(95, 100, 60))
     raw = {"entry": 100.5, "stop": 99.8, "volume_checked": False}
     a = float(atr(df).iloc[-1])
@@ -26,8 +26,8 @@ def test_default_is_half_an_atr_and_a_breakout_stop_gets_it():
                      p=Params(breakout_stop_beyond_zone=False, stop_extra_atr=extra))
         return _breakout_common(ctx, df, "D", "long", raw, "rectangle_breakout", lambda card: None)
 
-    bare, wide = stop(0.0), stop(0.5)
-    assert bare.stop == pytest.approx(99.8) and wide.stop == pytest.approx(99.8 - 0.5 * a)
+    bare, wide = stop(0.0), stop(0.3)
+    assert bare.stop == pytest.approx(99.8) and wide.stop == pytest.approx(99.8 - 0.3 * a)
     assert wide.stop < bare.stop
     # the 2R target is measured from the wider stop, so it moves further away too
     if bare.target and wide.target:

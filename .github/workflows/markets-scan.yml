@@ -2,7 +2,7 @@ name: markets-scan
 
 on:
   schedule:
-    - cron: "7 * * * *"      # every hour at :07, after the hourly candle has closed
+    - cron: "2 * * * *"      # every hour at :02 (Dubai is UTC+4, so this is also 2 minutes past each Dubai hour), right after the hourly candle closes
   workflow_dispatch:
 
 permissions:

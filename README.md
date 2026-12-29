@@ -153,7 +153,7 @@ Change the stock list in `stocks.csv` (columns `ticker,name,market,yahoo,shariah
 
 ## Stop distance
 
-Every stop is placed the pattern's own stop (candle low/high or beyond the zone) **plus 0.5 ATR** of the trade time frame, so it sits
+Every stop is placed the pattern's own stop (candle low/high or beyond the zone) **plus 0.3 ATR** of the trade time frame, so it sits
 further from the entry. The 2R target is measured from the wider stop, so targets are also further away and a few setups
 that needed the nearer target no longer pass the room-to-the-next-zone rule. Change `stop_extra_atr` in
 `src/zoneswing/params.py` (0 = the bare pattern stop, 1.0 = a full ATR of extra room).
