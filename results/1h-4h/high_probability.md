@@ -1,4 +1,4 @@
-# High-probability setups - 30 Dec 2026, 01:32 Dubai time
+# High-probability setups - 30 Dec 2026, 02:28 Dubai time
 
 Only setups that passed every hard rule from the course deck are listed. **Score** (0-100) adds up the deck's probability enhancers; A+ is 70 and above, A is 50-69. The score orders setups, it is **not** a win rate and has not been backtested. Entry: STOP = order beyond a level, LIMIT = resting order at a zone. Target is 2R; Room is the reward-to-risk to the nearest opposing zone or EMA 20 (D). TF marked (deck) is one of the course deck's own entry time frames for that market; it is a label only and does not change the score.
 
@@ -7,7 +7,9 @@ Only setups that passed every hard rule from the course deck are listed. **Score
 | Market | TF | Strategy | Score | Action | Stop | Target (2R) | Room (R) | Weekly/monthly zone | Why it scores | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
 | UK100 | 1h (deck) | Follow the Footprints | 79 | BUY LIMIT 10794 | 10762 | 10859 | 4.03 | W DZ 10473-10792 (best) prio AAA | best-quality weekly/monthly zone; zone priority AAA (2 price-action concepts); weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up | 1h zone 10770-10794: continuation, base 5, age 24 bars, achievement 3; D trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
-| NZDUSD | D (deck) | Follow the Footprints | 61 | SELL LIMIT 0.54136 | 0.54609 | 0.5319 | - | W SZ 0.54684-0.5506 (average) prio AA | weekly/monthly zone (average); zone priority AA (1 price-action concept); weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down | D zone 0.54136-0.5449: reversal, base 1, age 15 bars, achievement 3; W trend down; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up |
+| USDJPY | D (deck) | Follow the Footprints | 53 | BUY LIMIT 161.93 | 161.44 | 162.92 | 3.52 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | D zone 161.72-161.93: continuation, base 1, age 1 bars, achievement 3; W trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
+| NZDUSD | D (deck) | EMA 8/20 | 56 | SELL STOP 0.53631 | 0.54045 | 0.52803 | - | - | one of the first 3 pull-backs after the EMA cross; no strong opposing zone on its own time frame within 2R; price-action confluence (S/R level, trendline); room of 3R or more | - |
+| XAUUSD | 1h (deck) | Follow the Footprints | 53 | SELL LIMIT 3623.9 | 3642.6 | 3586.5 | 9.21 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down; best-quality FTF: price arrives early after the zone formed; best-quality FTF: explosive leg-out with follow-through | 1h zone 3623.9-3637.7: reversal, base 4, age 11 bars, achievement 1; D trend down; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up |
 
 ## A+  highest probability
 
@@ -20,7 +22,9 @@ Only setups that passed every hard rule from the course deck are listed. **Score
 
 | Market | TF | Strategy | Score | Action | Stop | Target (2R) | Room (R) | Weekly/monthly zone | Why it scores | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| NZDUSD | D (deck) | Follow the Footprints | 61 | SELL LIMIT 0.54136 | 0.54609 | 0.5319 | - | W SZ 0.54684-0.5506 (average) prio AA | weekly/monthly zone (average); zone priority AA (1 price-action concept); weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down | D zone 0.54136-0.5449: reversal, base 1, age 15 bars, achievement 3; W trend down; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up |
+| NZDUSD | D (deck) | EMA 8/20 | 56 | SELL STOP 0.53631 | 0.54045 | 0.52803 | - | - | one of the first 3 pull-backs after the EMA cross; no strong opposing zone on its own time frame within 2R; price-action confluence (S/R level, trendline); room of 3R or more | - |
+| USDJPY | D (deck) | Follow the Footprints | 53 | BUY LIMIT 161.93 | 161.44 | 162.92 | 3.52 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | D zone 161.72-161.93: continuation, base 1, age 1 bars, achievement 3; W trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
+| XAUUSD | 1h (deck) | Follow the Footprints | 53 | SELL LIMIT 3623.9 | 3642.6 | 3586.5 | 9.21 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down; best-quality FTF: price arrives early after the zone formed; best-quality FTF: explosive leg-out with follow-through | 1h zone 3623.9-3637.7: reversal, base 4, age 11 bars, achievement 1; D trend down; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up |
 
 ## Watchlist (deck flags)
 
