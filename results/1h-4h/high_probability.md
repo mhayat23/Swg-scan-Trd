@@ -1,4 +1,4 @@
-# High-probability setups - 29 Dec 2026, 08:56 Dubai time
+# High-probability setups - 29 Dec 2026, 10:19 Dubai time
 
 Only setups that passed every hard rule from the course deck are listed. **Score** (0-100) adds up the deck's probability enhancers; A+ is 70 and above, A is 50-69. The score orders setups, it is **not** a win rate and has not been backtested. Entry: STOP = order beyond a level, LIMIT = resting order at a zone. Target is 2R; Room is the reward-to-risk to the nearest opposing zone or EMA 20 (D). TF marked (deck) is one of the course deck's own entry time frames for that market; it is a label only and does not change the score.
 
@@ -23,7 +23,7 @@ Only setups that passed every hard rule from the course deck are listed. **Score
 |---|---|---|---|---|---|---|---|---|---|---|
 | NZDUSD | D (deck) | Follow the Footprints | 61 | SELL LIMIT 0.54136 | 0.54609 | 0.5319 | - | W SZ 0.54684-0.5506 (average) prio AA | weekly/monthly zone (average); zone priority AA (1 price-action concept); weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down | D zone 0.54136-0.5449: reversal, base 1, age 15 bars, achievement 3; W trend down; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up |
 | BTCUSD | 4h (deck) | Follow the Footprints | 58 | BUY LIMIT 47111 | 46490 | 48352 | 3.73 | M DZ 38505-42558 (best) | best-quality weekly/monthly zone; anticipated ITF trend at the zone is still up; best-quality FTF: leg-out broke 2+ pivots; best-quality FTF: 2-4 base candles | 4h zone 46799-47111: continuation, base 2, age 29 bars, achievement 2; D trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
-| BTCUSD | 2h (deck) | Follow the Footprints | 53 | BUY LIMIT 47111 | 46561 | 48212 | 3.89 | M DZ 38505-42558 (best) | best-quality weekly/monthly zone; anticipated ITF trend at the zone is still up; best-quality FTF: leg-out broke 2+ pivots; best-quality FTF: explosive leg-out with follow-through | 2h zone 46772-47111: reversal, base 5, age 59 bars, achievement 2; D trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
+| BTCUSD | 2h (deck) | Follow the Footprints | 53 | BUY LIMIT 47111 | 46567 | 48199 | 3.94 | M DZ 38505-42558 (best) | best-quality weekly/monthly zone; anticipated ITF trend at the zone is still up; best-quality FTF: leg-out broke 2+ pivots; best-quality FTF: explosive leg-out with follow-through | 2h zone 46772-47111: reversal, base 5, age 60 bars, achievement 2; D trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
 
 ## Watchlist (deck flags)
 
