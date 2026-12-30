@@ -1,32 +1,30 @@
-# All setups - 30 Dec 2026, 12:49 Dubai time
+# All setups - 30 Dec 2026, 13:43 Dubai time
 
 ## Flags
 
 | Market | Price | Flag | Weekly/monthly zones | Trend M / W / D | EMA20 (D) |
 |---|---|---|---|---|---|
-| EURUSD | 1.063 | green | M DZ 1.0182-1.0546 (best) prio - | down / sideways / sideways | 1.0738 |
-| GBPUSD | 1.272 | green | W DZ 1.2561-1.2635 (best) prio AA; M DZ 1.2101-1.2895 (best) prio AA | sideways / down / sideways | 1.2842 |
-| USDJPY | 162.46 | none | - | down / up / up | 161.48 |
-| USDCHF | 0.86754 | cyan | W SZ 0.88026-0.88505 (best) prio AA | up / up / up | 0.86069 |
-| AUDUSD | 0.64863 | green | M DZ 0.64238-0.66177 (best) prio - | sideways / sideways / down | 0.65246 |
-| USDCAD | 1.442 | mixed | W DZ 1.4171-1.434 (best) prio AA; M SZ 1.4375-1.4793 (best) prio - | up / up / up | 1.4357 |
-| NZDUSD | 0.53628 | cyan | W SZ 0.54684-0.5506 (average) prio AA | down / down / down | 0.53885 |
-| XAUUSD | 3573 | cyan | W DZ 3250.5-3371.2 (best) prio AA; M DZ 2949.7-3342.3 (best) prio A | down / down / down | 3682 |
-| XAGUSD | 41.59 | green | W DZ 36.96-39.054 (best) prio AA | down / down / down | 43.4 |
-| WTI | 78.11 | mixed | M DZ 74.24-90.34 (best) prio AA; W SZ 82.82-88.09 (average) prio - | sideways / sideways / down | 81.437 |
+| EURUSD | 1.0612 | green | M DZ 1.0182-1.0546 (best) prio - | down / sideways / sideways | 1.0738 |
+| GBPUSD | 1.2712 | green | W DZ 1.2561-1.2635 (best) prio AA; M DZ 1.2101-1.2895 (best) prio AA | sideways / down / sideways | 1.2842 |
+| USDJPY | 162.49 | none | - | down / up / up | 161.48 |
+| USDCHF | 0.86768 | cyan | W SZ 0.88026-0.88505 (best) prio AA | up / up / up | 0.86069 |
+| AUDUSD | 0.64855 | green | M DZ 0.64238-0.66177 (best) prio - | sideways / sideways / down | 0.65246 |
+| USDCAD | 1.4426 | mixed | W DZ 1.4171-1.434 (best) prio AA; M SZ 1.4375-1.4793 (best) prio - | up / up / up | 1.4357 |
+| NZDUSD | 0.53545 | cyan | W SZ 0.54684-0.5506 (average) prio AA | down / down / down | 0.53885 |
+| XAUUSD | 3563.9 | cyan | W DZ 3250.5-3371.2 (best) prio AA; M DZ 2949.7-3342.3 (best) prio A | down / down / down | 3682 |
+| XAGUSD | 41.405 | green | W DZ 36.96-39.054 (best) prio AA | down / down / down | 43.4 |
+| WTI | 78.14 | mixed | M DZ 74.24-90.34 (best) prio AA; W SZ 82.82-88.09 (average) prio - | sideways / sideways / down | 81.437 |
 | SP500 | 7393.4 | red | W SZ 7580.1-7770.4 (best) prio A | sideways / sideways / sideways | 7289.6 |
-| UK100 | 10946 | green | W DZ 10473-10792 (best) prio AAA | up / sideways / up | 10789 |
+| UK100 | 10976 | green | W DZ 10473-10792 (best) prio AAA | up / sideways / up | 10789 |
 | JP225 | 61010 | red | W SZ 59290-62158 (best) prio AA; W SZ 62450-64831 (best) prio A | sideways / down / sideways | 60040 |
-| BTCUSD | 48569 | cyan | M DZ 38505-42558 (best) prio -; W SZ 59942-65610 (average) prio AA; W DZ 35002-37460 (average) prio A | sideways / sideways / up | 48691 |
-| ETHUSD | 1573 | none | - | sideways / sideways / up | 1538 |
-| BNBUSD | 459.6 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / up | 463.51 |
-| ZECUSD | 947.6 | cyan | W DZ 451.75-548.21 (best) prio AA; M DZ 250.12-568.99 (best) prio AA; W SZ 1130.8-1398.1 (best) prio - | up / down / down | 765.75 |
+| BTCUSD | 48779 | cyan | M DZ 38505-42558 (best) prio -; W SZ 59942-65610 (average) prio AA; W DZ 35002-37460 (average) prio A | sideways / sideways / up | 48691 |
+| ETHUSD | 1577.5 | none | - | sideways / sideways / up | 1538 |
+| BNBUSD | 461.2 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / up | 463.51 |
+| ZECUSD | 958.6 | cyan | M DZ 250.12-568.99 (best) prio AA; W SZ 1130.8-1398.1 (best) prio -; M SZ 1251.4-1449.8 (average) prio - | up / down / down | 765.75 |
 
 ## Tier A+
 
-| Market | TF | Strategy | Score | Action | Stop | Target (2R) | Room (R) | Weekly/monthly zone | Why it scores | Notes |
-|---|---|---|---|---|---|---|---|---|---|---|
-| UK100 | 1h (deck) | Follow the Footprints | 79 | BUY LIMIT 10794 | 10762 | 10859 | 4.03 | W DZ 10473-10792 (best) prio AAA | best-quality weekly/monthly zone; zone priority AAA (2 price-action concepts); weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up | 1h zone 10770-10794: continuation, base 5, age 24 bars, achievement 3; D trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
+_None right now._
 
 ## Tier A
 
@@ -39,7 +37,7 @@
 
 | Market | TF | Strategy | Score | Action | Stop | Target (2R) | Room (R) | Weekly/monthly zone | Why it scores | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| XAUUSD | 1h (deck) | Follow the Footprints | 47 | SELL LIMIT 3623.9 | 3642.5 | 3586.7 | 3.23 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down; best-quality FTF: price arrives early after the zone formed; best-quality FTF: explosive leg-out with follow-through | 1h zone 3623.9-3637.7: reversal, base 4, age 20 bars, achievement 1; D trend down; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up |
+| XAUUSD | 1h (deck) | Follow the Footprints | 47 | SELL LIMIT 3623.9 | 3642.6 | 3586.5 | 3.21 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down; best-quality FTF: price arrives early after the zone formed; best-quality FTF: explosive leg-out with follow-through | 1h zone 3623.9-3637.7: reversal, base 4, age 21 bars, achievement 1; D trend down; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up |
 | NZDUSD | 2h (deck) | Follow the Footprints | 42 | SELL LIMIT 0.5399 | 0.54026 | 0.53917 | 7.1 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | 2h zone 0.5399-0.5399: reversal, base 5, age 27 bars, achievement 2; D trend down; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up |
 
 ## Rejected by the deck's rules
