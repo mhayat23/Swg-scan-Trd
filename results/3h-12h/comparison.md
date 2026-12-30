@@ -1,4 +1,4 @@
-# Zone swing scanner: 3h, 6h, 8h, 12h and Daily - 30 Dec 2026, 06:44 Dubai time
+# Zone swing scanner: 3h, 6h, 8h, 12h and Daily - 30 Dec 2026, 07:46 Dubai time
 
 Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long · ▼ short · number = score 0-100 · ⚡ entry already reached · · = nothing valid right now · ◆ = the deck's own entry time frame for that market (forex and crypto 2h, 4h, D; commodities and indices 1h, 2h, D). Counts are setups, not results: the score is not a win rate and nothing here is backtested.
 
@@ -38,6 +38,6 @@ Best setup per market, counted by time frame.
 
 | Market | TF | Strategy | Side | Tier | Order |
 |---|---|---|---|---|---|
-| USDJPY | 3h | FTF | long | A 58 | Buy limit 161.9, stop 161.64, target 162.42, room 6.77R |
+| USDJPY | 3h | FTF | long | A 58 | Buy limit 161.9, stop 161.64, target 162.43, room 6.7R |
 
 _Technical screen only, not investment advice._
