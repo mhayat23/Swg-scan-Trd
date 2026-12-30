@@ -1,21 +1,21 @@
-# Time-frame comparison - 30 Dec 2026, 15:36 Dubai time
+# Time-frame comparison - 30 Dec 2026, 16:42 Dubai time
 
 Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long · ▼ short · number = score 0-100 · ⚡ entry already reached · · = nothing valid right now · ◆ = the deck's own entry time frame for that market (forex and crypto 2h, 4h, D; commodities and indices 1h, 2h, D). Counts are setups, not results: the score is not a win rate and nothing here is backtested.
 
 | Market | 1h | 2h | 4h | D | 3h | 6h | 8h | 12h |
 |---|---|---|---|---|---|---|---|---|
 | **EURUSD** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
-| **GBPUSD** | 🔵 A **67** ▲ Engulf | · ◆ | · ◆ | · ◆ | · | · | · | · |
+| **GBPUSD** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
 | **USDJPY** | ⚪ B **37** ▲ FTF | · ◆ | · ◆ | 🔵 A **53** ▲ FTF ◆ | 🔵 A **58** ▲ FTF | 🔵 A **58** ▲ FTF | · | 🔵 A **58** ▲ FTF |
 | **USDCHF** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
 | **AUDUSD** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
 | **USDCAD** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
 | **NZDUSD** | · | ⚪ B **42** ▼ FTF ◆ | · ◆ | 🔵 A **56** ▼ EMA 8/20 ⚡ ◆ | · | · | · | · |
-| **XAUUSD** | ⚪ B **47** ▼ FTF ◆ | · ◆ | · | · ◆ | · | · | · | · |
+| **XAUUSD** | · ◆ | · ◆ | · | · ◆ | · | · | · | · |
 | **XAGUSD** | · ◆ | · ◆ | · | · ◆ | · | · | · | · |
 | **WTI** | · ◆ | · ◆ | · | · ◆ | · | · | · | · |
 | **SP500** | · ◆ | · ◆ | · | · ◆ | · | · | · | · |
-| **UK100** | 🟢 A+ **79** ▲ FTF ◆ | · ◆ | 🟢 A+ **79** ▲ FTF | · ◆ | · | · | · | · |
+| **UK100** | · ◆ | · ◆ | 🟢 A+ **79** ▲ FTF | · ◆ | · | · | · | · |
 | **JP225** | · ◆ | · ◆ | · | · ◆ | · | · | · | · |
 | **BTCUSD** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
 | **ETHUSD** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
@@ -30,7 +30,7 @@ Best setup per market, counted by time frame.
 
 | TF | A+ | A | B | All | Avg score |
 |---|---|---|---|---|---|
-| 1h | 1 | 1 | 2 | 4 | 58 |
+| 1h | 0 | 0 | 1 | 1 | 37 |
 | 2h | 0 | 0 | 1 | 1 | 42 |
 | 4h | 1 | 0 | 0 | 1 | 79 |
 | D | 0 | 2 | 0 | 2 | 54 |
@@ -43,7 +43,7 @@ Best setup per market, counted by time frame.
 
 | Market | TF | Strategy | Side | Tier | Order |
 |---|---|---|---|---|---|
-| UK100 | 1h | FTF | long | A+ 79 | Buy limit 10794, stop 10761, target 10860, room 3.99R |
-| GBPUSD | 1h | Engulf | long | A 67 | Buy stop 1.2713, stop 1.27, target 1.2739, room 4.59R |
+| UK100 | 4h | FTF | long | A+ 79 | Buy limit 10801, stop 10750, target 10901, room 2.48R |
+| USDJPY | 3h | FTF | long | A 58 | Buy limit 161.9, stop 161.62, target 162.45, room 6.4R |
 
 _Technical screen only, not investment advice._

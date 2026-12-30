@@ -1,4 +1,4 @@
-# High-probability setups - 30 Dec 2026, 15:36 Dubai time
+# High-probability setups - 30 Dec 2026, 16:42 Dubai time
 
 Only setups that passed every hard rule from the course deck are listed. **Score** (0-100) adds up the deck's probability enhancers; A+ is 70 and above, A is 50-69. The score orders setups, it is **not** a win rate and has not been backtested. Entry: STOP = order beyond a level, LIMIT = resting order at a zone. Target is 2R; Room is the reward-to-risk to the nearest opposing zone or EMA 20 (D). TF marked (deck) is one of the course deck's own entry time frames for that market; it is a label only and does not change the score.
 
@@ -6,21 +6,19 @@ Only setups that passed every hard rule from the course deck are listed. **Score
 
 | Market | TF | Strategy | Score | Action | Stop | Target (2R) | Room (R) | Weekly/monthly zone | Why it scores | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| UK100 | 1h (deck) | Follow the Footprints | 79 | BUY LIMIT 10794 | 10761 | 10860 | 3.99 | W DZ 10473-10792 (best) prio AAA | best-quality weekly/monthly zone; zone priority AAA (2 price-action concepts); weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up | 1h zone 10770-10794: continuation, base 5, age 27 bars, achievement 3; D trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
-| GBPUSD | 1h | Engulf | 67 | BUY STOP 1.2713 | 1.27 | 1.2739 | 4.59 | M DZ 1.2101-1.2895 (best) prio AA | best-quality weekly/monthly zone; zone priority AA (1 price-action concept); EMA20(D): extended or taking support; no strong opposing zone on its own time frame within 2R | - |
+| UK100 | 4h | Follow the Footprints | 79 | BUY LIMIT 10801 | 10750 | 10901 | 2.48 | W DZ 10473-10792 (best) prio AAA | best-quality weekly/monthly zone; zone priority AAA (2 price-action concepts); weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up | 4h zone 10770-10801: continuation, base 2, age 8 bars, achievement 1; D trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
+| USDJPY | 3h | Follow the Footprints | 58 | BUY LIMIT 161.9 | 161.62 | 162.45 | 6.4 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | 3h zone 161.72-161.9: reversal, base 4, age 18 bars, achievement 3; D trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
 
 ## A+  highest probability
 
 | Market | TF | Strategy | Score | Action | Stop | Target (2R) | Room (R) | Weekly/monthly zone | Why it scores | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| UK100 | 1h (deck) | Follow the Footprints | 79 | BUY LIMIT 10794 | 10761 | 10860 | 3.99 | W DZ 10473-10792 (best) prio AAA | best-quality weekly/monthly zone; zone priority AAA (2 price-action concepts); weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up | 1h zone 10770-10794: continuation, base 5, age 27 bars, achievement 3; D trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
 | UK100 | 4h | Follow the Footprints | 79 | BUY LIMIT 10801 | 10750 | 10901 | 2.48 | W DZ 10473-10792 (best) prio AAA | best-quality weekly/monthly zone; zone priority AAA (2 price-action concepts); weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up | 4h zone 10770-10801: continuation, base 2, age 8 bars, achievement 1; D trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
 
 ## A  good
 
 | Market | TF | Strategy | Score | Action | Stop | Target (2R) | Room (R) | Weekly/monthly zone | Why it scores | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| GBPUSD | 1h | Engulf | 67 | BUY STOP 1.2713 | 1.27 | 1.2739 | 4.59 | M DZ 1.2101-1.2895 (best) prio AA | best-quality weekly/monthly zone; zone priority AA (1 price-action concept); EMA20(D): extended or taking support; no strong opposing zone on its own time frame within 2R | - |
 | USDJPY | 3h | Follow the Footprints | 58 | BUY LIMIT 161.9 | 161.62 | 162.45 | 6.4 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | 3h zone 161.72-161.9: reversal, base 4, age 18 bars, achievement 3; D trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
 | USDJPY | 6h | Follow the Footprints | 58 | BUY LIMIT 161.87 | 161.59 | 162.42 | 6.5 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | 6h zone 161.72-161.87: continuation, base 1, age 9 bars, achievement 2; D trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
 | USDJPY | 12h | Follow the Footprints | 58 | BUY LIMIT 161.95 | 161.53 | 162.81 | 4.01 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | 12h zone 161.72-161.95: continuation, base 2, age 4 bars, achievement 3; D trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
@@ -29,8 +27,8 @@ Only setups that passed every hard rule from the course deck are listed. **Score
 
 ## Watchlist (deck flags)
 
-- **green** (reacting from a best/average weekly or monthly demand zone): EURUSD, GBPUSD, AUDUSD, XAGUSD, WTI, UK100
+- **green** (reacting from a best/average weekly or monthly demand zone): EURUSD, GBPUSD, AUDUSD, XAUUSD, XAGUSD, WTI, UK100
 - **red** (reacting from a best/average weekly or monthly supply zone): SP500, JP225
-- **cyan** (approaching such a zone: set an alert): USDCHF, NZDUSD, XAUUSD, BTCUSD, BNBUSD, ZECUSD
+- **cyan** (approaching such a zone: set an alert): USDCHF, NZDUSD, BTCUSD, BNBUSD, ZECUSD
 
 _Technical screen only, not investment advice._
