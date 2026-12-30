@@ -1,4 +1,4 @@
-# High-probability setups - 31 Dec 2026, 00:36 Dubai time
+# High-probability setups - 31 Dec 2026, 01:32 Dubai time
 
 Only setups that passed every hard rule from the course deck are listed. **Score** (0-100) adds up the deck's probability enhancers; A+ is 70 and above, A is 50-69. The score orders setups, it is **not** a win rate and has not been backtested. Entry: STOP = order beyond a level, LIMIT = resting order at a zone. Target is 2R; Room is the reward-to-risk to the nearest opposing zone or EMA 20 (D). TF marked (deck) is one of the course deck's own entry time frames for that market; it is a label only and does not change the score.
 
@@ -6,11 +6,14 @@ Only setups that passed every hard rule from the course deck are listed. **Score
 
 | Market | TF | Strategy | Score | Action | Stop | Target (2R) | Room (R) | Weekly/monthly zone | Why it scores | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
+| WTI | 1h (deck) | Engulf | 75 | BUY STOP 77.1 | 76.027 | 79.246 | 5.33 | M DZ 74.24-90.34 (best) prio AA | best-quality weekly/monthly zone; zone priority AA (1 price-action concept); engulf is near the distal line of the zone; no strong opposing zone on its own time frame within 2R | - |
 | USDJPY | D (deck) | Follow the Footprints | 53 | BUY LIMIT 161.93 | 161.44 | 162.92 | 3.52 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | D zone 161.72-161.93: continuation, base 1, age 1 bars, achievement 3; W trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
 
 ## A+  highest probability
 
-_None right now._
+| Market | TF | Strategy | Score | Action | Stop | Target (2R) | Room (R) | Weekly/monthly zone | Why it scores | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|
+| WTI | 1h (deck) | Engulf | 75 | BUY STOP 77.1 | 76.027 | 79.246 | 5.33 | M DZ 74.24-90.34 (best) prio AA | best-quality weekly/monthly zone; zone priority AA (1 price-action concept); engulf is near the distal line of the zone; no strong opposing zone on its own time frame within 2R | - |
 
 ## A  good
 
