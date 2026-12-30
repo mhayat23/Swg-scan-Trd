@@ -1,4 +1,4 @@
-# Zone swing scanner: 3h, 6h, 8h, 12h and Daily - 31 Dec 2026, 01:32 Dubai time
+# Zone swing scanner: 3h, 6h, 8h, 12h and Daily - 31 Dec 2026, 02:32 Dubai time
 
 Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long · ▼ short · number = score 0-100 · ⚡ entry already reached · · = nothing valid right now · ◆ = the deck's own entry time frame for that market (forex and crypto 2h, 4h, D; commodities and indices 1h, 2h, D). Counts are setups, not results: the score is not a win rate and nothing here is backtested.
 
@@ -10,7 +10,7 @@ Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69)
 | **USDCHF** | · | · | · | · | · ◆ |
 | **AUDUSD** | · | · | · | · | · ◆ |
 | **USDCAD** | · | · | · | · | · ◆ |
-| **NZDUSD** | · | · | · | · | 🔵 A **56** ▼ EMA 8/20 ⚡ ◆ |
+| **NZDUSD** | · | · | · | · | 🔵 A **56** ▼ EMA 8/20 ◆ |
 | **XAUUSD** | · | · | · | · | · ◆ |
 | **XAGUSD** | · | · | · | · | · ◆ |
 | **WTI** | · | · | · | · | · ◆ |
@@ -38,6 +38,7 @@ Best setup per market, counted by time frame.
 
 | Market | TF | Strategy | Side | Tier | Order |
 |---|---|---|---|---|---|
-| USDJPY | 12h | FTF | long | A 58 | Buy limit 161.95, stop 161.53, target 162.81, room 4.01R |
+| USDJPY | 12h | FTF | long | A 58 | Buy limit 161.95, stop 161.53, target 162.81, room 4.04R |
+| NZDUSD | D | EMA 8/20 | short | A 56 | Sell stop 0.5349, stop 0.54031, target 0.52409, room -R |
 
 _Technical screen only, not investment advice._
