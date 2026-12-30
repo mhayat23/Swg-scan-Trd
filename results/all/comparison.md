@@ -1,4 +1,4 @@
-# Time-frame comparison - 30 Dec 2026, 18:44 Dubai time
+# Time-frame comparison - 30 Dec 2026, 19:41 Dubai time
 
 Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long · ▼ short · number = score 0-100 · ⚡ entry already reached · · = nothing valid right now · ◆ = the deck's own entry time frame for that market (forex and crypto 2h, 4h, D; commodities and indices 1h, 2h, D). Counts are setups, not results: the score is not a win rate and nothing here is backtested.
 
@@ -6,9 +6,9 @@ Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69)
 |---|---|---|---|---|---|---|---|---|
 | **EURUSD** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
 | **GBPUSD** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
-| **USDJPY** | ⚪ B **37** ▲ FTF | · ◆ | · ◆ | 🔵 A **53** ▲ FTF ◆ | 🔵 A **53** ▲ FTF | 🔵 A **58** ▲ FTF | · | 🔵 A **58** ▲ FTF |
+| **USDJPY** | ⚪ B **32** ▲ FTF | · ◆ | · ◆ | 🔵 A **53** ▲ FTF ◆ | 🔵 A **53** ▲ FTF | 🔵 A **58** ▲ FTF | · | 🔵 A **58** ▲ FTF |
 | **USDCHF** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
-| **AUDUSD** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
+| **AUDUSD** | ⚪ B **45** ▲ Trendline | · ◆ | · ◆ | · ◆ | · | · | · | · |
 | **USDCAD** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
 | **NZDUSD** | · | ⚪ B **42** ▼ FTF ◆ | · ◆ | 🔵 A **56** ▼ EMA 8/20 ⚡ ◆ | · | · | · | · |
 | **XAUUSD** | ⚪ B **42** ▼ FTF ◆ | · ◆ | · | · ◆ | · | · | · | · |
@@ -30,7 +30,7 @@ Best setup per market, counted by time frame.
 
 | TF | A+ | A | B | All | Avg score |
 |---|---|---|---|---|---|
-| 1h | 0 | 0 | 2 | 2 | 40 |
+| 1h | 0 | 0 | 3 | 3 | 40 |
 | 2h | 0 | 0 | 1 | 1 | 42 |
 | 4h | 1 | 0 | 0 | 1 | 79 |
 | D | 0 | 2 | 0 | 2 | 54 |
