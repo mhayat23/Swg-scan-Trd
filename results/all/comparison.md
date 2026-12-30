@@ -1,4 +1,4 @@
-# Time-frame comparison - 30 Dec 2026, 16:42 Dubai time
+# Time-frame comparison - 30 Dec 2026, 17:52 Dubai time
 
 Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long · ▼ short · number = score 0-100 · ⚡ entry already reached · · = nothing valid right now · ◆ = the deck's own entry time frame for that market (forex and crypto 2h, 4h, D; commodities and indices 1h, 2h, D). Counts are setups, not results: the score is not a win rate and nothing here is backtested.
 
@@ -6,7 +6,7 @@ Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69)
 |---|---|---|---|---|---|---|---|---|
 | **EURUSD** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
 | **GBPUSD** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
-| **USDJPY** | ⚪ B **37** ▲ FTF | · ◆ | · ◆ | 🔵 A **53** ▲ FTF ◆ | 🔵 A **58** ▲ FTF | 🔵 A **58** ▲ FTF | · | 🔵 A **58** ▲ FTF |
+| **USDJPY** | ⚪ B **37** ▲ FTF | · ◆ | · ◆ | 🔵 A **53** ▲ FTF ◆ | 🔵 A **53** ▲ FTF | 🔵 A **58** ▲ FTF | · | 🔵 A **58** ▲ FTF |
 | **USDCHF** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
 | **AUDUSD** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
 | **USDCAD** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
@@ -34,7 +34,7 @@ Best setup per market, counted by time frame.
 | 2h | 0 | 0 | 1 | 1 | 42 |
 | 4h | 1 | 0 | 0 | 1 | 79 |
 | D | 0 | 2 | 0 | 2 | 54 |
-| 3h | 0 | 1 | 0 | 1 | 58 |
+| 3h | 0 | 1 | 0 | 1 | 53 |
 | 6h | 0 | 1 | 0 | 1 | 58 |
 | 8h | 0 | 0 | 0 | 0 | 0 |
 | 12h | 0 | 1 | 0 | 1 | 58 |
@@ -44,6 +44,6 @@ Best setup per market, counted by time frame.
 | Market | TF | Strategy | Side | Tier | Order |
 |---|---|---|---|---|---|
 | UK100 | 4h | FTF | long | A+ 79 | Buy limit 10801, stop 10750, target 10901, room 2.48R |
-| USDJPY | 3h | FTF | long | A 58 | Buy limit 161.9, stop 161.62, target 162.45, room 6.4R |
+| USDJPY | 6h | FTF | long | A 58 | Buy limit 161.87, stop 161.59, target 162.42, room 6.5R |
 
 _Technical screen only, not investment advice._
