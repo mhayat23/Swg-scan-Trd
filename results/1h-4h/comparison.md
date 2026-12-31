@@ -1,4 +1,4 @@
-# Zone swing scanner: 1h, 2h, 4h and Daily - 1 Jan 2027, 00:31 Dubai time
+# Zone swing scanner: 1h, 2h, 4h and Daily - 1 Jan 2027, 01:30 Dubai time
 
 Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long · ▼ short · number = score 0-100 · ⚡ entry already reached · · = nothing valid right now · ◆ = the deck's own entry time frame for that market (forex and crypto 2h, 4h, D; commodities and indices 1h, 2h, D). Counts are setups, not results: the score is not a win rate and nothing here is backtested.
 
@@ -10,7 +10,7 @@ Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69)
 | **USDCHF** | · | · ◆ | · ◆ | · ◆ |
 | **AUDUSD** | · | · ◆ | · ◆ | · ◆ |
 | **USDCAD** | · | · ◆ | · ◆ | · ◆ |
-| **NZDUSD** | ⚪ B **42** ▼ FTF | ⚪ B **42** ▼ FTF ◆ | ⚪ B **42** ▼ FTF ◆ | 🔵 A **56** ▼ EMA 8/20 ⚡ ◆ |
+| **NZDUSD** | · | ⚪ B **42** ▼ FTF ◆ | ⚪ B **42** ▼ FTF ◆ | 🔵 A **56** ▼ EMA 8/20 ⚡ ◆ |
 | **XAUUSD** | ⚪ B **42** ▼ FTF ◆ | · ◆ | · | · ◆ |
 | **XAGUSD** | · ◆ | · ◆ | · | · ◆ |
 | **WTI** | · ◆ | · ◆ | · | · ◆ |
@@ -28,7 +28,7 @@ Best setup per market, counted by time frame.
 
 | TF | A+ | A | B | All | Avg score |
 |---|---|---|---|---|---|
-| 1h | 0 | 0 | 2 | 2 | 42 |
+| 1h | 0 | 0 | 1 | 1 | 42 |
 | 2h | 0 | 0 | 1 | 1 | 42 |
 | 4h | 1 | 0 | 2 | 3 | 51 |
 | D | 1 | 2 | 0 | 3 | 66 |
