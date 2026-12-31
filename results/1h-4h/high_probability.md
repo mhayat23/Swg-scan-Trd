@@ -1,4 +1,4 @@
-# High-probability setups - 31 Dec 2026, 18:45 Dubai time
+# High-probability setups - 31 Dec 2026, 19:41 Dubai time
 
 Only setups that passed every hard rule from the course deck are listed. **Score** (0-100) adds up the deck's probability enhancers; A+ is 70 and above, A is 50-69. The score orders setups, it is **not** a win rate and has not been backtested. Entry: STOP = order beyond a level, LIMIT = resting order at a zone. Target is 2R; Room is the reward-to-risk to the nearest opposing zone or EMA 20 (D). TF marked (deck) is one of the course deck's own entry time frames for that market; it is a label only and does not change the score.
 
@@ -22,11 +22,12 @@ Only setups that passed every hard rule from the course deck are listed. **Score
 |---|---|---|---|---|---|---|---|---|---|---|
 | NZDUSD | D (deck) | EMA 8/20 | 56 | SELL STOP 0.5349 **TRIGGERED** | 0.54031 | 0.52409 | - | - | one of the first 3 pull-backs after the EMA cross; no strong opposing zone on its own time frame within 2R; price-action confluence (S/R level, round number); room of 3R or more | entry level already reached at 2026-12-31 02:00 Dubai |
 | USDJPY | D (deck) | Follow the Footprints | 53 | BUY LIMIT 161.93 | 161.44 | 162.93 | 3.51 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | D zone 161.72-161.93: continuation, base 1, age 2 bars, achievement 3; W trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
+| AUDUSD | 1h | Trendline Breakout | 50 | BUY LIMIT 0.64856 (deeper; pattern entry 0.64956 has <2R room) | 0.64802 | 0.64965 | 0.05 | M DZ 0.64238-0.66177 (best) | best-quality weekly/monthly zone; trendline tested 4+ times; trendline drawn through recent pivots; no long-distance travel before the breakout | volume not checked (no volume data) |
 
 ## Watchlist (deck flags)
 
-- **green** (reacting from a best/average weekly or monthly demand zone): EURUSD, GBPUSD, AUDUSD, XAGUSD, UK100
+- **green** (reacting from a best/average weekly or monthly demand zone): EURUSD, GBPUSD, AUDUSD, UK100
 - **red** (reacting from a best/average weekly or monthly supply zone): USDCHF, JP225, ZECUSD
-- **cyan** (approaching such a zone: set an alert): NZDUSD, XAUUSD, SP500, BTCUSD, BNBUSD
+- **cyan** (approaching such a zone: set an alert): NZDUSD, XAUUSD, XAGUSD, SP500, BTCUSD, BNBUSD
 
 _Technical screen only, not investment advice._
