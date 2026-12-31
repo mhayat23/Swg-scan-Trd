@@ -1,4 +1,4 @@
-# Zone swing scanner: 3h, 6h, 8h, 12h and Daily - 31 Dec 2026, 10:54 Dubai time
+# Zone swing scanner: 3h, 6h, 8h, 12h and Daily - 31 Dec 2026, 12:02 Dubai time
 
 Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long · ▼ short · number = score 0-100 · ⚡ entry already reached · · = nothing valid right now · ◆ = the deck's own entry time frame for that market (forex and crypto 2h, 4h, D; commodities and indices 1h, 2h, D). Counts are setups, not results: the score is not a win rate and nothing here is backtested.
 
@@ -7,13 +7,13 @@ Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69)
 | **EURUSD** | · | · | · | · | · ◆ |
 | **GBPUSD** | · | · | · | · | · ◆ |
 | **USDJPY** | · | · | · | 🔵 A **58** ▲ FTF | 🔵 A **53** ▲ FTF ◆ |
-| **USDCHF** | 🔵 A **53** ▲ FTF | · | · | · | · ◆ |
+| **USDCHF** | · | · | · | · | · ◆ |
 | **AUDUSD** | · | · | · | · | · ◆ |
 | **USDCAD** | · | · | · | · | · ◆ |
 | **NZDUSD** | · | · | · | · | 🔵 A **56** ▼ EMA 8/20 ⚡ ◆ |
 | **XAUUSD** | · | · | · | · | · ◆ |
 | **XAGUSD** | · | · | · | · | · ◆ |
-| **WTI** | 🔵 A **65** ▲ Trendline ⚡ | · | · | · | · ◆ |
+| **WTI** | · | · | · | · | · ◆ |
 | **SP500** | · | · | · | · | · ◆ |
 | **UK100** | · | · | · | · | · ◆ |
 | **JP225** | · | · | · | · | · ◆ |
@@ -28,7 +28,7 @@ Best setup per market, counted by time frame.
 
 | TF | A+ | A | B | All | Avg score |
 |---|---|---|---|---|---|
-| 3h | 0 | 2 | 0 | 2 | 59 |
+| 3h | 0 | 0 | 0 | 0 | 0 |
 | 6h | 0 | 0 | 0 | 0 | 0 |
 | 8h | 0 | 0 | 0 | 0 | 0 |
 | 12h | 0 | 1 | 0 | 1 | 58 |
