@@ -1,4 +1,4 @@
-# High-probability setups - 31 Dec 2026, 03:28 Dubai time
+# High-probability setups - 31 Dec 2026, 04:38 Dubai time
 
 Only setups that passed every hard rule from the course deck are listed. **Score** (0-100) adds up the deck's probability enhancers; A+ is 70 and above, A is 50-69. The score orders setups, it is **not** a win rate and has not been backtested. Entry: STOP = order beyond a level, LIMIT = resting order at a zone. Target is 2R; Room is the reward-to-risk to the nearest opposing zone or EMA 20 (D). TF marked (deck) is one of the course deck's own entry time frames for that market; it is a label only and does not change the score.
 
@@ -6,11 +6,14 @@ Only setups that passed every hard rule from the course deck are listed. **Score
 
 | Market | TF | Strategy | Score | Action | Stop | Target (2R) | Room (R) | Weekly/monthly zone | Why it scores | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
+| ETHUSD | D (deck) | EMA 8/20 | 88 | BUY LIMIT 1535.2 (deeper; pattern entry 1594.4 has <2R room) | 1497.1 | 1611.3 | 0.17 | M DZ 1385.7-1821 (best) prio AA | price is inside a weekly/monthly zone of the trade side; that zone is best quality; pull-back candle and the next candle have opposite colours (as in the deck); one of the first 3 pull-backs after the EMA cross | - |
 | USDJPY | 12h | Follow the Footprints | 58 | BUY LIMIT 161.95 | 161.53 | 162.81 | 4.04 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | 12h zone 161.72-161.95: continuation, base 2, age 5 bars, achievement 3; D trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
 
 ## A+  highest probability
 
-_None right now._
+| Market | TF | Strategy | Score | Action | Stop | Target (2R) | Room (R) | Weekly/monthly zone | Why it scores | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|
+| ETHUSD | D (deck) | EMA 8/20 | 88 | BUY LIMIT 1535.2 (deeper; pattern entry 1594.4 has <2R room) | 1497.1 | 1611.3 | 0.17 | M DZ 1385.7-1821 (best) prio AA | price is inside a weekly/monthly zone of the trade side; that zone is best quality; pull-back candle and the next candle have opposite colours (as in the deck); one of the first 3 pull-backs after the EMA cross | - |
 
 ## A  good
 
