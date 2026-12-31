@@ -1,4 +1,4 @@
-# Stocks zone scanner - 30 Dec 2026, 07:20 Dubai time
+# Stocks zone scanner - 31 Dec 2026, 07:21 Dubai time
 
 Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long · ▼ short · score 0-100 (not a win rate, nothing here is backtested). Shorts are shown for US stocks only.
 
@@ -6,15 +6,13 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 
 | Stock | Flag | Best setup | Order | Stop | Target | Room (R) | Other setups |
 |---|---|---|---|---|---|---|---|
-| **UNH** UnitedHealth Group _(Non-Shariah)_ | red | 🟢 A+ **100** ▼ EMA 8/20 | Sell stop 353.85 | 358.95 | 343.65 | 7.34 | - |
-| **KO** Coca-Cola _(Shariah)_ | mixed | 🟢 A+ **85** ▲ Trendline Breakout | Buy limit 94.274 (deeper entry) | 93.551 | 95.72 | 0.89 | - |
-| **MA** Mastercard _(Disputed)_ | green | 🟢 A+ **79** ▲ Follow the Footprints | Buy limit 658.99 | 643.58 | 689.82 | - | - |
+| **UNH** UnitedHealth Group _(Non-Shariah)_ | red | 🟢 A+ **83** ▼ EMA 8/20 | Sell stop 349.5 | 358.87 | 330.76 | 3.53 | - |
 | **AAPL** Apple _(Shariah)_ | green | · | | | | | |
-| **ABBV** AbbVie _(Disputed)_ | none | · | | | | | |
+| **ABBV** AbbVie _(Disputed)_ | cyan | · | | | | | |
 | **ALAB** Astera Labs _(Shariah)_ | green | · | | | | | |
 | **AMAT** Applied Materials _(Shariah)_ | green | · | | | | | |
 | **AMD** Advanced Micro Devices _(Shariah)_ | green | · | | | | | |
-| **AMZN** Amazon _(Non-Shariah)_ | cyan | · | | | | | |
+| **AMZN** Amazon _(Non-Shariah)_ | green | · | | | | | |
 | **ANET** Arista Networks _(Shariah)_ | cyan | · | | | | | |
 | **ARM** Arm Holdings _(Shariah)_ | green | · | | | | | |
 | **AVGO** Broadcom _(Shariah)_ | cyan | · | | | | | |
@@ -25,12 +23,14 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 | **GOOG** Alphabet (Class C) _(Non-Shariah)_ | mixed | · | | | | | |
 | **GOOGL** Alphabet (Class A) _(Non-Shariah)_ | red | · | | | | | |
 | **GTLB** GitLab _(Disputed)_ | cyan | · | | | | | |
-| **HD** Home Depot _(Shariah)_ | mixed | · | | | | | |
+| **HD** Home Depot _(Shariah)_ | red | · | | | | | |
 | **INOD** Innodata _(Shariah)_ | cyan | · | | | | | |
 | **INTC** Intel _(Shariah)_ | cyan | · | | | | | |
 | **JNJ** Johnson & Johnson _(Shariah)_ | green | · | | | | | |
-| **LLY** Eli Lilly _(Shariah)_ | red | · | | | | | |
+| **KO** Coca-Cola _(Shariah)_ | mixed | · | | | | | |
+| **LLY** Eli Lilly _(Shariah)_ | cyan | · | | | | | |
 | **LRCX** Lam Research _(Shariah)_ | green | · | | | | | |
+| **MA** Mastercard _(Disputed)_ | green | · | | | | | |
 | **META** Meta Platforms _(Non-Shariah)_ | red | · | | | | | |
 | **MRK** Merck & Co _(Shariah)_ | cyan | · | | | | | |
 | **MSFT** Microsoft _(Non-Shariah)_ | red | · | | | | | |
@@ -50,7 +50,7 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 
 | Stock | Flag | Best setup | Order | Stop | Target | Room (R) | Other setups |
 |---|---|---|---|---|---|---|---|
-| **PARKIN.AE** Parkin _(Shariah)_ | green | 🔵 A **61** ▲ Follow the Footprints | Buy limit 6.64 | 6.531 | 6.8581 | - | - |
+| **PARKIN.AE** Parkin _(Shariah)_ | green | 🔵 A **61** ▲ Follow the Footprints | Buy limit 6.64 | 6.531 | 6.8579 | - | - |
 | **AIRARABIA.AE** Air Arabia _(Shariah)_ | green | · | | | | | |
 | **AMLAK.AE** Amlak Finance _(Shariah)_ | cyan | · | | | | | |
 | **DEWA.AE** Dubai Electricity and Water Authority _(Shariah)_ | red | · | | | | | |
@@ -60,7 +60,7 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 | **EMAAR.AE** Emaar Properties _(Shariah)_ | none | · | | | | | |
 | **EMAARDEV.AE** Emaar Development _(Shariah)_ | none | · | | | | | |
 | **EMPOWER.AE** Emirates Central Cooling Systems (Empower) _(Shariah)_ | green | · | | | | | |
-| **ETIHADENERGY.AE** Etihad Energy Holding _(Shariah)_ | cyan | · | | | | | |
+| **ETIHADENERGY.AE** Etihad Energy Holding _(Shariah)_ | red | · | | | | | |
 | **SALIK.AE** Salik _(Shariah)_ | red | · | | | | | |
 | **TALABAT.AE** Talabat Holding _(Shariah)_ | red | · | | | | | |
 | **UPP.AE** Union Properties _(Shariah)_ | red | · | | | | | |
@@ -69,8 +69,8 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 
 | Stock | Flag | Best setup | Order | Stop | Target | Room (R) | Other setups |
 |---|---|---|---|---|---|---|---|
-| **AIRLINK.KA** Air Link Communication _(Shariah)_ | cyan | · | | | | | |
-| **ATRL.KA** Attock Refinery _(Shariah)_ | cyan | · | | | | | |
+| **AIRLINK.KA** Air Link Communication _(Shariah)_ | green | · | | | | | |
+| **ATRL.KA** Attock Refinery _(Shariah)_ | green | · | | | | | |
 | **CNERGY.KA** Cnergyico PK _(Shariah)_ | green | · | | | | | |
 | **DGKC.KA** D.G. Khan Cement _(Shariah)_ | cyan | · | | | | | |
 | **EFERT.KA** Engro Fertilizers _(Shariah)_ | green | · | | | | | |
@@ -81,13 +81,13 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 | **FFL.KA** Fauji Foods _(Shariah)_ | green | · | | | | | |
 | **GHNI.KA** Ghandhara Industries _(Shariah)_ | red | · | | | | | |
 | **HUBC.KA** The Hub Power Company _(Shariah)_ | cyan | · | | | | | |
-| **LUCK.KA** Lucky Cement _(Shariah)_ | mixed | · | | | | | |
+| **LUCK.KA** Lucky Cement _(Shariah)_ | red | · | | | | | |
 | **MARI.KA** Mari Energies _(Shariah)_ | green | · | | | | | |
 | **MEBL.KA** Meezan Bank _(Shariah)_ | red | · | | | | | |
-| **MLCF.KA** Maple Leaf Cement Factory _(Shariah)_ | green | · | | | | | |
+| **MLCF.KA** Maple Leaf Cement Factory _(Shariah)_ | cyan | · | | | | | |
 | **MTL.KA** Millat Tractors _(Shariah)_ | cyan | · | | | | | |
 | **NCPL.KA** Nishat Chunian Power _(Shariah)_ | none | · | | | | | |
-| **NML.KA** Nishat Mills _(Shariah)_ | cyan | · | | | | | |
+| **NML.KA** Nishat Mills _(Shariah)_ | red | · | | | | | |
 | **NRL.KA** National Refinery _(Shariah)_ | green | · | | | | | |
 | **OGDC.KA** Oil & Gas Development Company _(Shariah)_ | green | · | | | | | |
 | **PAEL.KA** Pak Elektron _(Shariah)_ | green | · | | | | | |
@@ -104,8 +104,7 @@ Best valid setup per stock. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long
 
 | Stock | Strategy | Side | Tier | Order | Stop | Target |
 |---|---|---|---|---|---|---|
-| KO | Trendline Breakout | long | A+ 85 | Buy limit 94.274 (deeper entry) | 93.551 | 95.72 |
-| MA | Follow the Footprints | long | A+ 79 | Buy limit 658.99 | 643.58 | 689.82 |
-| UNH | EMA 8/20 | short | A+ 100 | Sell stop 353.85 | 358.95 | 343.65 |
+| PARKIN.AE | Follow the Footprints | long | A 61 | Buy limit 6.64 | 6.531 | 6.8579 |
+| UNH | EMA 8/20 | short | A+ 83 | Sell stop 349.5 | 358.87 | 330.76 |
 
 _Technical screen only, not investment advice._
