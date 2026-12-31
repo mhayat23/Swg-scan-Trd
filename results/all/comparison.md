@@ -1,11 +1,11 @@
-# Time-frame comparison - 31 Dec 2026, 15:40 Dubai time
+# Time-frame comparison - 31 Dec 2026, 16:45 Dubai time
 
 Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long · ▼ short · number = score 0-100 · ⚡ entry already reached · · = nothing valid right now · ◆ = the deck's own entry time frame for that market (forex and crypto 2h, 4h, D; commodities and indices 1h, 2h, D). Counts are setups, not results: the score is not a win rate and nothing here is backtested.
 
 | Market | 1h | 2h | 4h | D | 3h | 6h | 8h | 12h |
 |---|---|---|---|---|---|---|---|---|
-| **EURUSD** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
-| **GBPUSD** | · | 🔵 A **55** ▲ Engulf ◆ | · ◆ | · ◆ | · | · | · | · |
+| **EURUSD** | · | 🔵 A **52** ▲ Inside ◆ | · ◆ | · ◆ | · | · | · | · |
+| **GBPUSD** | · | 🔵 A **59** ▲ Inside ◆ | · ◆ | · ◆ | · | · | · | · |
 | **USDJPY** | ⚪ B **32** ▲ FTF | · ◆ | · ◆ | 🔵 A **53** ▲ FTF ◆ | · | · | · | 🔵 A **53** ▲ FTF |
 | **USDCHF** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
 | **AUDUSD** | · | · ◆ | ⚪ B **37** ▲ Inside ⚡ ◆ | · ◆ | · | · | · | · |
@@ -31,7 +31,7 @@ Best setup per market, counted by time frame.
 | TF | A+ | A | B | All | Avg score |
 |---|---|---|---|---|---|
 | 1h | 0 | 0 | 3 | 3 | 39 |
-| 2h | 0 | 1 | 1 | 2 | 48 |
+| 2h | 0 | 2 | 1 | 3 | 51 |
 | 4h | 1 | 0 | 2 | 3 | 53 |
 | D | 1 | 2 | 0 | 3 | 66 |
 | 3h | 0 | 0 | 1 | 1 | 47 |
