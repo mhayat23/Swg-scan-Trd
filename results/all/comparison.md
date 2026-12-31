@@ -1,4 +1,4 @@
-# Time-frame comparison - 31 Dec 2026, 19:41 Dubai time
+# Time-frame comparison - 31 Dec 2026, 20:41 Dubai time
 
 Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long · ▼ short · number = score 0-100 · ⚡ entry already reached · · = nothing valid right now · ◆ = the deck's own entry time frame for that market (forex and crypto 2h, 4h, D; commodities and indices 1h, 2h, D). Counts are setups, not results: the score is not a win rate and nothing here is backtested.
 
@@ -6,14 +6,14 @@ Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69)
 |---|---|---|---|---|---|---|---|---|
 | **EURUSD** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
 | **GBPUSD** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
-| **USDJPY** | ⚪ B **32** ▲ FTF | · ◆ | ⚪ B **32** ▲ FTF ◆ | 🔵 A **53** ▲ FTF ◆ | · | · | · | 🔵 A **53** ▲ FTF |
+| **USDJPY** | ⚪ B **32** ▲ FTF | · ◆ | ⚪ B **32** ▲ FTF ◆ | 🔵 A **53** ▲ FTF ◆ | 🔵 A **53** ▲ FTF | 🔵 A **53** ▲ FTF | · | 🔵 A **53** ▲ FTF |
 | **USDCHF** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
-| **AUDUSD** | 🔵 A **50** ▲ Trendline | · ◆ | · ◆ | · ◆ | · | · | · | · |
+| **AUDUSD** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
 | **USDCAD** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
 | **NZDUSD** | ⚪ B **42** ▼ FTF | ⚪ B **42** ▼ FTF ◆ | ⚪ B **42** ▼ FTF ◆ | 🔵 A **56** ▼ EMA 8/20 ⚡ ◆ | ⚪ B **47** ▼ FTF | · | · | · |
 | **XAUUSD** | ⚪ B **42** ▼ FTF ◆ | · ◆ | · | · ◆ | · | · | · | · |
 | **XAGUSD** | · ◆ | · ◆ | · | · ◆ | · | · | · | · |
-| **WTI** | · ◆ | · ◆ | · | · ◆ | · | 🟢 A+ **72** ▲ Trendline | · | · |
+| **WTI** | · ◆ | · ◆ | · | · ◆ | · | · | · | · |
 | **SP500** | · ◆ | · ◆ | · | · ◆ | · | · | · | · |
 | **UK100** | · ◆ | · ◆ | 🟢 A+ **79** ▲ FTF | · ◆ | · | · | · | · |
 | **JP225** | · ◆ | · ◆ | · | · ◆ | · | · | · | · |
@@ -30,12 +30,12 @@ Best setup per market, counted by time frame.
 
 | TF | A+ | A | B | All | Avg score |
 |---|---|---|---|---|---|
-| 1h | 0 | 1 | 3 | 4 | 42 |
+| 1h | 0 | 0 | 3 | 3 | 39 |
 | 2h | 0 | 0 | 1 | 1 | 42 |
 | 4h | 1 | 0 | 2 | 3 | 51 |
 | D | 1 | 2 | 0 | 3 | 66 |
-| 3h | 0 | 0 | 1 | 1 | 47 |
-| 6h | 1 | 0 | 0 | 1 | 72 |
+| 3h | 0 | 1 | 1 | 2 | 50 |
+| 6h | 0 | 1 | 0 | 1 | 53 |
 | 8h | 0 | 0 | 0 | 0 | 0 |
 | 12h | 0 | 1 | 0 | 1 | 53 |
 
