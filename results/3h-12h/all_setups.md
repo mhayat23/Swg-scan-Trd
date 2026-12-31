@@ -1,4 +1,4 @@
-# All setups - 31 Dec 2026, 12:02 Dubai time
+# All setups - 31 Dec 2026, 12:52 Dubai time
 
 ## Flags
 
@@ -11,9 +11,9 @@
 | AUDUSD | 0.64893 | green | M DZ 0.64238-0.66177 (best) prio - | sideways / sideways / down | 0.65197 |
 | USDCAD | 1.4427 | mixed | W DZ 1.4171-1.434 (best) prio AA; M SZ 1.4375-1.4793 (best) prio - | up / up / up | 1.4363 |
 | NZDUSD | 0.53359 | cyan | W SZ 0.54684-0.5506 (average) prio AA | down / down / down | 0.53847 |
-| XAUUSD | 3581.4 | cyan | W DZ 3250.5-3371.2 (best) prio AA; M DZ 2949.7-3342.3 (best) prio A | down / down / down | 3668.2 |
-| XAGUSD | 42.505 | green | W DZ 36.96-39.054 (best) prio AA | down / down / down | 43.138 |
-| WTI | 79.72 | mixed | M DZ 74.24-90.34 (best) prio AA; W SZ 82.82-88.09 (average) prio - | sideways / sideways / down | 81.055 |
+| XAUUSD | 3575.3 | cyan | W DZ 3250.5-3371.2 (best) prio AA; M DZ 2949.7-3342.3 (best) prio A | down / down / down | 3668.2 |
+| XAGUSD | 42.475 | green | W DZ 36.96-39.054 (best) prio AA | down / down / down | 43.138 |
+| WTI | 79.76 | mixed | M DZ 74.24-90.34 (best) prio AA; W SZ 82.82-88.09 (average) prio - | sideways / sideways / down | 81.055 |
 | SP500 | 7331.5 | cyan | W SZ 7580.1-7770.4 (best) prio A | sideways / sideways / sideways | 7293.6 |
 | UK100 | 10955 | green | W DZ 10473-10792 (best) prio AAA | up / sideways / up | 10804 |
 | JP225 | 61010 | red | W SZ 59290-62158 (best) prio AA; W SZ 62450-64831 (best) prio A | sideways / down / up | 60137 |
