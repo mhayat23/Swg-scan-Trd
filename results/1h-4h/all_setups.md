@@ -1,78 +1,77 @@
-# All setups - 31 Dec 2026, 17:53 Dubai time
+# All setups - 31 Dec 2026, 18:45 Dubai time
 
 ## Flags
 
 | Market | Price | Flag | Weekly/monthly zones | Trend M / W / D | EMA20 (D) |
 |---|---|---|---|---|---|
-| EURUSD | 1.059 | green | M DZ 1.0182-1.0546 (best) prio - | down / sideways / sideways | 1.0725 |
-| GBPUSD | 1.2715 | green | W DZ 1.2561-1.2635 (best) prio AA; M DZ 1.2101-1.2895 (best) prio AA | sideways / down / sideways | 1.2828 |
-| USDJPY | 162.56 | none | - | down / up / up | 161.57 |
-| USDCHF | 0.86992 | red | W SZ 0.88026-0.88505 (best) prio AA | up / up / up | 0.86137 |
-| AUDUSD | 0.64885 | green | M DZ 0.64238-0.66177 (best) prio - | sideways / down / down | 0.65197 |
-| USDCAD | 1.4426 | mixed | W DZ 1.4171-1.434 (best) prio AA; M SZ 1.4375-1.4793 (best) prio - | up / up / up | 1.4363 |
-| NZDUSD | 0.53424 | cyan | W SZ 0.54684-0.5506 (average) prio AA | down / down / down | 0.53847 |
-| XAUUSD | 3563.8 | cyan | W DZ 3250.5-3371.2 (best) prio AA; M DZ 2949.7-3342.3 (best) prio A | down / down / down | 3668.2 |
-| XAGUSD | 42.295 | green | W DZ 36.96-39.054 (best) prio AA | down / down / down | 43.138 |
-| WTI | 80.73 | mixed | M DZ 74.24-90.34 (best) prio AA; W SZ 82.82-88.09 (average) prio - | sideways / sideways / down | 81.055 |
+| EURUSD | 1.0581 | green | M DZ 1.0182-1.0546 (best) prio - | down / sideways / sideways | 1.0725 |
+| GBPUSD | 1.2699 | green | W DZ 1.2561-1.2635 (best) prio AA; M DZ 1.2101-1.2895 (best) prio AA | sideways / down / sideways | 1.2828 |
+| USDJPY | 162.7 | none | - | down / up / up | 161.57 |
+| USDCHF | 0.87151 | red | W SZ 0.88026-0.88505 (best) prio AA | up / up / up | 0.86137 |
+| AUDUSD | 0.64851 | green | M DZ 0.64238-0.66177 (best) prio - | sideways / down / down | 0.65197 |
+| USDCAD | 1.4437 | mixed | W DZ 1.4171-1.434 (best) prio AA; M SZ 1.4375-1.4793 (best) prio - | up / up / up | 1.4363 |
+| NZDUSD | 0.53379 | cyan | W SZ 0.54684-0.5506 (average) prio AA | down / down / down | 0.53847 |
+| XAUUSD | 3579.5 | cyan | W DZ 3250.5-3371.2 (best) prio AA; M DZ 2949.7-3342.3 (best) prio A | down / down / down | 3668.2 |
+| XAGUSD | 42.695 | green | W DZ 36.96-39.054 (best) prio AA | down / down / down | 43.138 |
+| WTI | 80.38 | mixed | M DZ 74.24-90.34 (best) prio AA; W SZ 82.82-88.09 (average) prio - | sideways / sideways / down | 81.055 |
 | SP500 | 7331.5 | cyan | W SZ 7580.1-7770.4 (best) prio A | sideways / sideways / sideways | 7293.6 |
 | UK100 | 10954 | green | W DZ 10473-10792 (best) prio AAA | up / sideways / up | 10804 |
 | JP225 | 61010 | red | W SZ 59290-62158 (best) prio AA; W SZ 62450-64831 (best) prio A | sideways / down / up | 60137 |
-| BTCUSD | 50941 | cyan | M DZ 38505-42558 (best) prio -; W SZ 59942-65610 (average) prio AA | sideways / sideways / up | 48810 |
-| ETHUSD | 1637.4 | none | - | sideways / sideways / up | 1543.3 |
-| BNBUSD | 474.9 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / up | 463.53 |
-| ZECUSD | 1057.6 | red | W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 785.6 |
+| BTCUSD | 50899 | cyan | M DZ 38505-42558 (best) prio -; W SZ 59942-65610 (average) prio AA | sideways / sideways / up | 48810 |
+| ETHUSD | 1638.9 | none | - | sideways / sideways / up | 1543.3 |
+| BNBUSD | 473.4 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / up | 463.53 |
+| ZECUSD | 1063.8 | red | W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 785.6 |
 
 ## Tier A+
 
 | Market | TF | Strategy | Score | Action | Stop | Target (2R) | Room (R) | Weekly/monthly zone | Why it scores | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
 | ETHUSD | D (deck) | EMA 8/20 | 88 | BUY LIMIT 1535.2 (deeper; pattern entry 1594.4 has <2R room) | 1497.1 | 1611.3 | 0.17 | M DZ 1385.7-1821 (best) prio AA | price is inside a weekly/monthly zone of the trade side; that zone is best quality; pull-back candle and the next candle have opposite colours (as in the deck); one of the first 3 pull-backs after the EMA cross | - |
-| UK100 | 4h | Follow the Footprints | 79 | BUY LIMIT 10801 | 10751 | 10899 | 2.53 | W DZ 10473-10792 (best) prio AAA | best-quality weekly/monthly zone; zone priority AAA (2 price-action concepts); weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up | 4h zone 10770-10801: continuation, base 2, age 11 bars, achievement 1; D trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
+| UK100 | 4h | Follow the Footprints | 79 | BUY LIMIT 10801 | 10752 | 10898 | 2.57 | W DZ 10473-10792 (best) prio AAA | best-quality weekly/monthly zone; zone priority AAA (2 price-action concepts); weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up | 4h zone 10770-10801: continuation, base 2, age 12 bars, achievement 1; D trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
 
 ## Tier A
 
 | Market | TF | Strategy | Score | Action | Stop | Target (2R) | Room (R) | Weekly/monthly zone | Why it scores | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| GBPUSD | 2h (deck) | Inside Candle | 59 | BUY STOP 1.2722 | 1.2698 | 1.2771 | 2.09 | W DZ 1.2561-1.2635 (best) prio AA | best-quality weekly/monthly zone; zone priority AA (1 price-action concept); mother candle body 70-80% of its range; no long-distance travel before the pattern | - |
 | NZDUSD | D (deck) | EMA 8/20 | 56 | SELL STOP 0.5349 **TRIGGERED** | 0.54031 | 0.52409 | - | - | one of the first 3 pull-backs after the EMA cross; no strong opposing zone on its own time frame within 2R; price-action confluence (S/R level, round number); room of 3R or more | entry level already reached at 2026-12-31 02:00 Dubai |
 | USDJPY | D (deck) | Follow the Footprints | 53 | BUY LIMIT 161.93 | 161.44 | 162.93 | 3.51 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | D zone 161.72-161.93: continuation, base 1, age 2 bars, achievement 3; W trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
-| EURUSD | 2h (deck) | Inside Candle | 52 | BUY STOP 1.0608 | 1.0583 | 1.0658 | 4.67 | M DZ 1.0182-1.0546 (best) | best-quality weekly/monthly zone; mother candle body 70-80% of its range; no long-distance travel before the pattern; EMA20(D): extended or taking support | - |
 
 ## Tier B (passes the rules, fewer enhancers)
 
 | Market | TF | Strategy | Score | Action | Stop | Target (2R) | Room (R) | Weekly/monthly zone | Why it scores | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| NZDUSD | 1h | Follow the Footprints | 42 | SELL LIMIT 0.53804 | 0.53906 | 0.536 | 5.9 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | 1h zone 0.53804-0.53876: reversal, base 2, age 48 bars, achievement 2; D trend down; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up |
-| NZDUSD | 2h (deck) | Follow the Footprints | 42 | SELL LIMIT 0.53703 | 0.53833 | 0.53443 | 3.3 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | 2h zone 0.53703-0.53789: reversal, base 2, age 14 bars, achievement 2; D trend down; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up |
-| NZDUSD | 4h (deck) | Follow the Footprints | 42 | SELL LIMIT 0.53729 | 0.53845 | 0.53497 | 3.92 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | 2 nearby level-on-level zones merged: entry at the deepest proximal line, stop beyond the lowest zone (upper zone entry would be 0.53729); 4h zone 0.53729-0.53789: continuation, base 1, age 6 bars, achievement 2; D trend down |
-| XAUUSD | 1h (deck) | Follow the Footprints | 42 | SELL LIMIT 3623.9 | 3643.6 | 3584.4 | 4.18 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down; best-quality FTF: price arrives early after the zone formed; best-quality FTF: explosive leg-out with follow-through | 1h zone 3623.9-3637.7: reversal, base 4, age 48 bars, achievement 1; D trend down; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up |
-| AUDUSD | 4h (deck) | Inside Candle | 37 | BUY LIMIT 0.64816 (deeper; pattern entry 0.64981 has <2R room) **TRIGGERED** | 0.64741 | 0.64965 | 0 | M DZ 0.64238-0.66177 (best) | best-quality weekly/monthly zone; no long-distance travel before the pattern; price-action confluence (round number) | mother and inside highs are almost equal: entry above both; entry level already reached at 2026-12-31 14:00 Dubai |
-| USDJPY | 1h | Follow the Footprints | 32 | BUY LIMIT 161.9 | 161.81 | 162.09 | 5.74 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up; best-quality FTF: leg-out broke 2+ pivots; best-quality FTF: EMA20(D) support (zone near it) | 1h zone 161.85-161.9: reversal, base 1, age 83 bars, achievement 3; D trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
+| NZDUSD | 1h | Follow the Footprints | 42 | SELL LIMIT 0.53804 | 0.53906 | 0.536 | 5.9 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | 1h zone 0.53804-0.53876: reversal, base 2, age 49 bars, achievement 2; D trend down; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up |
+| NZDUSD | 2h (deck) | Follow the Footprints | 42 | SELL LIMIT 0.53703 | 0.53832 | 0.53444 | 3.32 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | 2h zone 0.53703-0.53789: reversal, base 2, age 15 bars, achievement 2; D trend down; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up |
+| NZDUSD | 4h (deck) | Follow the Footprints | 42 | SELL LIMIT 0.53729 | 0.53844 | 0.53498 | 3.94 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | 2 nearby level-on-level zones merged: entry at the deepest proximal line, stop beyond the lowest zone (upper zone entry would be 0.53729); 4h zone 0.53729-0.53789: continuation, base 1, age 7 bars, achievement 2; D trend down |
+| XAUUSD | 1h (deck) | Follow the Footprints | 42 | SELL LIMIT 3623.9 | 3643.9 | 3584 | 4.13 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down; best-quality FTF: price arrives early after the zone formed; best-quality FTF: explosive leg-out with follow-through | 1h zone 3623.9-3637.7: reversal, base 4, age 49 bars, achievement 1; D trend down; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up |
+| USDJPY | 1h | Follow the Footprints | 32 | BUY LIMIT 161.9 | 161.8 | 162.1 | 8.11 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up; best-quality FTF: leg-out broke 2+ pivots; best-quality FTF: EMA20(D) support (zone near it) | 1h zone 161.85-161.9: reversal, base 1, age 84 bars, achievement 3; D trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
+| USDJPY | 4h (deck) | Follow the Footprints | 32 | BUY LIMIT 162.47 | 162.08 | 163.23 | 3.14 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up; best-quality FTF: price arrives early after the zone formed; best-quality FTF: no opposing LTF zone ahead | 4h zone 162.18-162.47: reversal, base 5, age 1 bars, achievement 1; D trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
 
 ## Rejected by the deck's rules
 
-42 candidate setups failed at least one hard rule. Most common reasons:
+46 candidate setups failed at least one hard rule. Most common reasons:
 
+- 10 x not formed at the extreme of a pivot
+- 9 x not formed inside a best/average weekly or monthly DZ
 - 8 x D trend is down: FTF trade not possible
 - 8 x anticipated D trend at the zone is down: FTF trade not possible
 - 8 x no best/average weekly/monthly DZ to react from and weekly/monthly trend is not up
-- 5 x not formed inside a best/average weekly or monthly DZ
+- 7 x formed in a sideways structure
 - 4 x price is not reacting from a best/average weekly or monthly DZ
-- 4 x not formed at the extreme of a pivot
 - 4 x price is coming from the opposing weekly/monthly zone W SZ 59290-62158 (best)
-- 3 x price is coming from the opposing weekly/monthly zone W SZ 0.88026-0.88505 (best)
 
 Near misses (exactly one rule failed):
 
 | Market | TF | Strategy | Side | Failed rule |
 |---|---|---|---|---|
 | BTCUSD | D | Trendline Breakout | long | price is not reacting from a best/average weekly or monthly DZ |
-| USDJPY | 1h | Trendline Breakout | long | price is not reacting from a best/average weekly or monthly DZ |
+| USDJPY | 4h | Trendline Breakout | long | price is not reacting from a best/average weekly or monthly DZ |
 | ETHUSD | 1h | Follow the Footprints | long | no best/average weekly/monthly DZ to react from and weekly/monthly trend is not up |
 | ETHUSD | 2h | Follow the Footprints | long | no best/average weekly/monthly DZ to react from and weekly/monthly trend is not up |
-| XAUUSD | 4h | Inside Candle | long | price is not reacting from a best/average weekly or monthly DZ |
+| USDJPY | 2h | Trendline Breakout | long | price is not reacting from a best/average weekly or monthly DZ |
 | BTCUSD | 1h | Follow the Footprints | long | no best/average weekly/monthly DZ to react from and weekly/monthly trend is not up |
 | UK100 | 1h | Trendline Breakout | short | price is not reacting from a best/average weekly or monthly SZ |
+| USDJPY | 1h | Trendline Breakout | long | price is not reacting from a best/average weekly or monthly DZ |
 | XAUUSD | 2h | Follow the Footprints | short | only 2.6R to 2h DZ 3519.4-3541.4 (deck needs 3:1 here) |
 
 _Technical screen only, not investment advice._
