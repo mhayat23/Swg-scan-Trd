@@ -1,4 +1,4 @@
-# All setups - 1 Jan 2027, 18:43 Dubai time
+# All setups - 1 Jan 2027, 19:41 Dubai time
 
 ## Flags
 
@@ -17,10 +17,10 @@
 | SP500 | 7266.9 | cyan | W SZ 7580.1-7770.4 (best) prio A | up / sideways / sideways | 7291 |
 | UK100 | 10954 | green | W DZ 10473-10792 (best) prio AAA | up / sideways / up | 10819 |
 | JP225 | 61010 | red | W SZ 59290-62158 (best) prio AA; W SZ 62450-64831 (best) prio A | down / down / up | 60137 |
-| BTCUSD | 49472 | cyan | M DZ 38505-42558 (best) prio A; W SZ 59942-65610 (average) prio AA; W DZ 35002-37460 (average) prio A | sideways / sideways / up | 48859 |
-| ETHUSD | 1619.8 | none | - | sideways / sideways / up | 1548.4 |
-| BNBUSD | 465.1 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / up | 463.53 |
-| ZECUSD | 1027.9 | red | W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 807.17 |
+| BTCUSD | 48900 | cyan | M DZ 38505-42558 (best) prio A; W SZ 59942-65610 (average) prio AA; W DZ 35002-37460 (average) prio A | sideways / sideways / up | 48859 |
+| ETHUSD | 1605.5 | none | - | sideways / sideways / up | 1548.4 |
+| BNBUSD | 461.9 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / up | 463.53 |
+| ZECUSD | 1015 | red | W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 807.17 |
 
 ## Tier A+
 
@@ -72,9 +72,9 @@ Near misses (exactly one rule failed):
 | NZDUSD | 12h | Follow the Footprints | short | only 0.3R to 12h DZ 0.53073-0.53203 (deck needs 3:1 here) |
 | USDCHF | 12h | Follow the Footprints | long | price is coming from the opposing weekly/monthly zone W SZ 0.88026-0.88505 (best) |
 | USDCHF | D | Follow the Footprints | long | price is coming from the opposing weekly/monthly zone W SZ 0.88026-0.88505 (best) |
-| BTCUSD | 3h | Follow the Footprints | long | no best/average weekly/monthly DZ to react from and weekly/monthly trend is not up |
 | NZDUSD | 6h | Follow the Footprints | short | only 2.1R to 6h DZ 0.53073-0.53251 (deck needs 3:1 here) |
 | NZDUSD | 8h | Follow the Footprints | short | only 0.3R to 8h DZ 0.53073-0.53274 (deck needs 3:1 here) |
 | BTCUSD | 12h | Inside Candle | short | price is not reacting from a best/average weekly or monthly SZ |
+| ETHUSD | 3h | Follow the Footprints | long | no best/average weekly/monthly DZ to react from and weekly/monthly trend is not up |
 
 _Technical screen only, not investment advice._
