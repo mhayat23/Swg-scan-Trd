@@ -1,4 +1,4 @@
-# All setups - 1 Jan 2027, 16:43 Dubai time
+# All setups - 1 Jan 2027, 17:51 Dubai time
 
 ## Flags
 
@@ -8,7 +8,7 @@
 | GBPUSD | 1.2667 | green | W DZ 1.2561-1.2635 (best) prio AA | down / down / sideways | 1.2813 |
 | USDJPY | 162.55 | none | - | down / up / up | 161.7 |
 | USDCHF | 0.87434 | red | W SZ 0.88026-0.88505 (best) prio AA | up / up / up | 0.86257 |
-| AUDUSD | 0.64775 | green | M DZ 0.64238-0.66177 (best) prio - | sideways / sideways / down | 0.65152 |
+| AUDUSD | 0.64775 | green | M DZ 0.64238-0.66177 (best) prio - | sideways / down / down | 0.65152 |
 | USDCAD | 1.4464 | red | M SZ 1.4375-1.4793 (best) prio - | up / up / up | 1.4373 |
 | NZDUSD | 0.53189 | cyan | W SZ 0.54684-0.5506 (average) prio AA | down / down / down | 0.53787 |
 | XAUUSD | 3588.9 | cyan | W DZ 3250.5-3371.2 (best) prio AA; M DZ 2949.7-3342.3 (best) prio A | down / down / down | 3660.6 |
@@ -17,10 +17,10 @@
 | SP500 | 7266.9 | cyan | W SZ 7580.1-7770.4 (best) prio A | up / sideways / sideways | 7291 |
 | UK100 | 10954 | green | W DZ 10473-10792 (best) prio AAA | up / sideways / up | 10819 |
 | JP225 | 61010 | red | W SZ 59290-62158 (best) prio AA; W SZ 62450-64831 (best) prio A | down / down / up | 60137 |
-| BTCUSD | 49409 | cyan | M DZ 38505-42558 (best) prio A; W SZ 59942-65610 (average) prio AA; W DZ 35002-37460 (average) prio A | sideways / sideways / up | 48859 |
-| ETHUSD | 1612 | none | - | sideways / sideways / up | 1548.4 |
-| BNBUSD | 463.2 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / up | 463.53 |
-| ZECUSD | 1027 | red | W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 807.17 |
+| BTCUSD | 49325 | cyan | M DZ 38505-42558 (best) prio A; W SZ 59942-65610 (average) prio AA; W DZ 35002-37460 (average) prio A | sideways / sideways / up | 48859 |
+| ETHUSD | 1613 | none | - | sideways / sideways / up | 1548.4 |
+| BNBUSD | 463.6 | cyan | W SZ 555.1-599.42 (best) prio AA | sideways / down / up | 463.53 |
+| ZECUSD | 1023.3 | red | W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 807.17 |
 
 ## Tier A+
 
@@ -41,8 +41,8 @@
 
 | Market | TF | Strategy | Score | Action | Stop | Target (2R) | Room (R) | Weekly/monthly zone | Why it scores | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| NZDUSD | 3h | Follow the Footprints | 47 | SELL LIMIT 0.53686 | 0.53826 | 0.53404 | 3.43 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | 3h zone 0.53686-0.53789: reversal, base 2, age 16 bars, achievement 3; D trend down; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up |
-| USDJPY | 3h | Follow the Footprints | 47 | BUY LIMIT 161.9 | 161.64 | 162.42 | 3.78 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | 3h zone 161.72-161.9: reversal, base 4, age 34 bars, achievement 3; D trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
+| NZDUSD | 3h | Follow the Footprints | 47 | SELL LIMIT 0.53686 | 0.53824 | 0.53409 | 3.5 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | 3h zone 0.53686-0.53789: reversal, base 2, age 17 bars, achievement 3; D trend down; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up |
+| USDJPY | 3h | Follow the Footprints | 47 | BUY LIMIT 161.9 | 161.64 | 162.41 | 3.86 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | 3h zone 161.72-161.9: reversal, base 4, age 35 bars, achievement 3; D trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
 
 ## Rejected by the deck's rules
 
