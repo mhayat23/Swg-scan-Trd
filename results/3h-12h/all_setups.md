@@ -1,11 +1,11 @@
-# All setups - 2 Jan 2027, 02:28 Dubai time
+# All setups - 2 Jan 2027, 03:26 Dubai time
 
 ## Flags
 
 | Market | Price | Flag | Weekly/monthly zones | Trend M / W / D | EMA20 (D) |
 |---|---|---|---|---|---|
-| EURUSD | 1.0552 | green | M DZ 1.0216-1.0546 (best) prio - | down / sideways / sideways | 1.0693 |
-| GBPUSD | 1.2667 | green | W DZ 1.2561-1.2635 (best) prio AA | down / down / sideways | 1.2799 |
+| EURUSD | 1.0544 | green | M DZ 1.0216-1.0546 (best) prio - | down / sideways / sideways | 1.0693 |
+| GBPUSD | 1.2677 | green | W DZ 1.2561-1.2635 (best) prio AA | down / down / sideways | 1.2799 |
 | USDJPY | 162.55 | none | - | down / up / up | 161.78 |
 | USDCHF | 0.87434 | red | W SZ 0.88026-0.88505 (best) prio AA | up / up / up | 0.86369 |
 | AUDUSD | 0.64775 | green | M DZ 0.64238-0.66177 (best) prio - | sideways / sideways / sideways | 0.65116 |
@@ -17,10 +17,10 @@
 | SP500 | 7266.9 | cyan | W SZ 7580.1-7770.4 (best) prio A | up / sideways / sideways | 7291 |
 | UK100 | 10954 | green | W DZ 10473-10792 (best) prio AAA | up / sideways / up | 10819 |
 | JP225 | 61010 | red | W SZ 59290-62158 (best) prio AA; W SZ 62450-64831 (best) prio A | down / down / up | 60137 |
-| BTCUSD | 47793 | cyan | M DZ 38505-42558 (best) prio A; W SZ 59942-65610 (average) prio AA; W DZ 35002-37460 (average) prio A | sideways / sideways / up | 48859 |
-| ETHUSD | 1570.2 | none | - | sideways / sideways / up | 1548.4 |
-| BNBUSD | 454.5 | none | - | sideways / down / up | 463.53 |
-| ZECUSD | 1007 | red | W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 807.17 |
+| BTCUSD | 47522 | green | M DZ 38505-42558 (best) prio A | sideways / sideways / up | 48859 |
+| ETHUSD | 1560.7 | none | - | sideways / sideways / up | 1548.4 |
+| BNBUSD | 451.2 | none | - | sideways / down / up | 463.53 |
+| ZECUSD | 997.8 | red | W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 807.17 |
 
 ## Tier A+
 

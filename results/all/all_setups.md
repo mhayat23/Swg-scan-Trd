@@ -1,11 +1,11 @@
-# All setups - 2 Jan 2027, 02:28 Dubai time
+# All setups - 2 Jan 2027, 03:26 Dubai time
 
 ## Flags
 
 | Market | Price | Flag | Weekly/monthly zones | Trend M / W / D | EMA20 (D) |
 |---|---|---|---|---|---|
-| EURUSD | 1.0552 | green | M DZ 1.0216-1.0546 (best) prio - | down / sideways / sideways | 1.0693 |
-| GBPUSD | 1.2667 | green | W DZ 1.2561-1.2635 (best) prio AA | down / down / sideways | 1.2799 |
+| EURUSD | 1.0544 | green | M DZ 1.0216-1.0546 (best) prio - | down / sideways / sideways | 1.0693 |
+| GBPUSD | 1.2677 | green | W DZ 1.2561-1.2635 (best) prio AA | down / down / sideways | 1.2799 |
 | USDJPY | 162.55 | none | - | down / up / up | 161.78 |
 | USDCHF | 0.87434 | red | W SZ 0.88026-0.88505 (best) prio AA | up / up / up | 0.86369 |
 | AUDUSD | 0.64775 | green | M DZ 0.64238-0.66177 (best) prio - | sideways / sideways / sideways | 0.65116 |
@@ -17,10 +17,10 @@
 | SP500 | 7266.9 | cyan | W SZ 7580.1-7770.4 (best) prio A | up / sideways / sideways | 7291 |
 | UK100 | 10954 | green | W DZ 10473-10792 (best) prio AAA | up / sideways / up | 10819 |
 | JP225 | 61010 | red | W SZ 59290-62158 (best) prio AA; W SZ 62450-64831 (best) prio A | down / down / up | 60137 |
-| BTCUSD | 47793 | cyan | M DZ 38505-42558 (best) prio A; W SZ 59942-65610 (average) prio AA; W DZ 35002-37460 (average) prio A | sideways / sideways / up | 48859 |
-| ETHUSD | 1570.2 | none | - | sideways / sideways / up | 1548.4 |
-| BNBUSD | 454.5 | none | - | sideways / down / up | 463.53 |
-| ZECUSD | 1007 | red | W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 807.17 |
+| BTCUSD | 47522 | green | M DZ 38505-42558 (best) prio A | sideways / sideways / up | 48859 |
+| ETHUSD | 1560.7 | none | - | sideways / sideways / up | 1548.4 |
+| BNBUSD | 451.2 | none | - | sideways / down / up | 463.53 |
+| ZECUSD | 997.8 | red | W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 807.17 |
 
 ## Tier A+
 
@@ -34,7 +34,7 @@
 
 | Market | TF | Strategy | Score | Action | Stop | Target (2R) | Room (R) | Weekly/monthly zone | Why it scores | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| ZECUSD | 2h (deck) | Trendline Breakout | 67 | SELL STOP 1007 | 1042.5 | 935.95 | 5.32 | W SZ 1130.8-1398.1 (best) | best-quality weekly/monthly zone; trendline tested 4+ times; trendline drawn through recent pivots; no long-distance travel before the breakout | - |
+| ZECUSD | 2h (deck) | Trendline Breakout | 67 | SELL STOP 1007 **TRIGGERED** | 1042.5 | 935.95 | 5.32 | W SZ 1130.8-1398.1 (best) | best-quality weekly/monthly zone; trendline tested 4+ times; trendline drawn through recent pivots; no long-distance travel before the breakout | entry level already reached at 2027-01-02 02:00 Dubai |
 | NZDUSD | D (deck) | Follow the Footprints | 53 | SELL LIMIT 0.5349 | 0.54104 | 0.52263 | - | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still down; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | D zone 0.5349-0.5399: reversal, base 4, age 1 bars, achievement 2; W trend down; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up |
 | USDJPY | 6h | Follow the Footprints | 53 | BUY LIMIT 161.87 | 161.61 | 162.37 | 7.14 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | 6h zone 161.72-161.87: continuation, base 1, age 19 bars, achievement 2; D trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
 | USDJPY | 12h | Follow the Footprints | 53 | BUY LIMIT 161.95 | 161.55 | 162.77 | 4.21 | - | weekly/monthly trend and ITF trend both in the trade direction; anticipated ITF trend at the zone is still up; best-quality FTF: price arrives early after the zone formed; best-quality FTF: leg-out broke 2+ pivots | 12h zone 161.72-161.95: continuation, base 2, age 9 bars, achievement 3; D trend up; resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down |
@@ -55,16 +55,16 @@
 
 ## Rejected by the deck's rules
 
-71 candidate setups failed at least one hard rule. Most common reasons:
+68 candidate setups failed at least one hard rule. Most common reasons:
 
 - 14 x no best/average weekly/monthly DZ to react from and weekly/monthly trend is not up
-- 10 x price is not reacting from a best/average weekly or monthly SZ
 - 8 x price is coming from the opposing weekly/monthly zone W SZ 0.88026-0.88505 (best)
 - 8 x price is coming from the opposing weekly/monthly zone W SZ 59290-62158 (best)
 - 8 x anticipated D trend is sideways: only a reversal zone at the extreme of a pivot qualifies
 - 7 x D trend is down: FTF trade not possible
 - 7 x anticipated D trend at the zone is down: FTF trade not possible
 - 7 x anticipated D trend at the zone is up: FTF trade not possible
+- 7 x price is not reacting from a best/average weekly or monthly SZ
 
 Near misses (exactly one rule failed):
 
