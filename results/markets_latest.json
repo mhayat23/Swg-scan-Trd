@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01 01:58",
-  "digest": "a46db2dc66b7361d7c1003704b4d00566dbccb1a0c255a7c92c6873bbaa059a5",
+  "updated": "2027-01-01 02:47",
+  "digest": "57a1c2b4959a277c59ac33d629cbccbd4087b4d1359bfd0ea4dba245f287ff5c",
   "results": [
     {
       "market": "EURUSD",
@@ -24,13 +24,13 @@
           "strategy": "engulf",
           "side": "short",
           "entry": 1.0545185804367065,
-          "stop": 1.062356257190287,
+          "stop": 1.062356257190057,
           "target": 1.0545742511749268,
           "order": "stop",
           "status": "rejected",
           "room_rr": 0.0,
           "block": "M DZ 1.0216-1.0546 (best)",
-          "deeper_entry": 1.0597622551851669,
+          "deeper_entry": 1.0597622551850137,
           "score": 9,
           "tier": "rejected",
           "deck_tf": false,
@@ -80,8 +80,8 @@
           "strategy": "ftf",
           "side": "short",
           "entry": 1.2773349285125732,
-          "stop": 1.2822581605060706,
-          "target": 1.2674884645255786,
+          "stop": 1.2822581603531316,
+          "target": 1.2674884648314566,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.0,
@@ -127,7 +127,7 @@
           "strategy": "engulf",
           "side": "short",
           "entry": 1.2667046785354614,
-          "stop": 1.2741036624958917,
+          "stop": 1.274103662496003,
           "target": null,
           "order": "stop",
           "status": "rejected",
@@ -174,7 +174,7 @@
         "W": "up",
         "D": "up"
       },
-      "ema20_daily": 161.702776,
+      "ema20_daily": 161.702775,
       "atr_daily": 0.702149,
       "setups": [
         {
@@ -227,8 +227,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 161.95399475097656,
-          "stop": 161.52996558815863,
-          "target": 162.80205307661242,
+          "stop": 161.5299655881482,
+          "target": 162.80205307663329,
           "order": "limit",
           "status": "ok",
           "room_rr": 4.05,
@@ -271,8 +271,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 161.9340057373047,
-          "stop": 161.43613562203086,
-          "target": 162.92974596785234,
+          "stop": 161.43613566149978,
+          "target": 162.9297458889145,
           "order": "limit",
           "status": "ok",
           "room_rr": 3.49,
@@ -407,11 +407,11 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 162.46800231933594,
-          "stop": 162.08643371197346,
-          "target": 163.2311395340609,
+          "stop": 162.08804534554903,
+          "target": 163.22791626690974,
           "order": "limit",
           "status": "ok",
-          "room_rr": 3.16,
+          "room_rr": 3.17,
           "block": "D SZ 163.67-163.95 (best)",
           "deeper_entry": null,
           "score": 37,
@@ -439,11 +439,11 @@
           ],
           "rejects": [],
           "notes": [
-            "4h zone 162.18-162.47: reversal, base 5, age 3 bars, achievement 1; D trend up",
+            "4h zone 162.18-162.47: reversal, base 5, age 4 bars, achievement 1; D trend up",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down"
           ],
           "state": "pending",
-          "pattern_time": "2026-12-31 18:00:00"
+          "pattern_time": "2026-12-31 22:00:00"
         },
         {
           "market": "USDJPY",
@@ -492,47 +492,6 @@
         },
         {
           "market": "USDJPY",
-          "tf": "4h",
-          "strategy": "rectangle_breakout",
-          "side": "long",
-          "entry": 162.94000244140625,
-          "stop": 162.73407577226135,
-          "target": 163.35185577969605,
-          "order": "stop",
-          "status": "rejected",
-          "room_rr": 3.56,
-          "block": "D SZ 163.67-163.95 (best)",
-          "deeper_entry": null,
-          "score": 39,
-          "tier": "rejected",
-          "deck_tf": true,
-          "htf_zone": "",
-          "priority": "",
-          "why": [
-            "price stayed inside the rectangle for 25+ candles",
-            "each line tested 3+ times",
-            "no long-distance travel before the breakout",
-            "no strong opposing zone on its own time frame within 2R",
-            "price-action confluence (S/R level)",
-            "room of 3R or more"
-          ],
-          "missing": [
-            "best-quality weekly/monthly zone",
-            "zone priority A/AA/AAA",
-            "price halts before the breakout candle",
-            "EMA20(D): extended or taking support"
-          ],
-          "rejects": [
-            "price is not reacting from a best/average weekly or monthly DZ"
-          ],
-          "notes": [
-            "volume not checked (no volume data)"
-          ],
-          "state": "pending",
-          "pattern_time": "2026-12-31 18:00:00"
-        },
-        {
-          "market": "USDJPY",
           "tf": "3h",
           "strategy": "engulf",
           "side": "short",
@@ -570,12 +529,48 @@
         },
         {
           "market": "USDJPY",
+          "tf": "4h",
+          "strategy": "engulf",
+          "side": "short",
+          "entry": 162.75,
+          "stop": 163.06171257286948,
+          "target": 162.7480010986328,
+          "order": "stop",
+          "status": "rejected",
+          "room_rr": 0.01,
+          "block": "D DZ 162.04-162.75 (best)",
+          "deeper_entry": 162.95714208145725,
+          "score": 9,
+          "tier": "rejected",
+          "deck_tf": true,
+          "htf_zone": "",
+          "priority": "",
+          "why": [
+            "price-action confluence (S/R level)"
+          ],
+          "missing": [
+            "best-quality weekly/monthly zone",
+            "zone priority A/AA/AAA",
+            "engulf is near the distal line of the zone",
+            "EMA20(D): extended or taking support",
+            "no strong opposing zone on its own time frame within 2R"
+          ],
+          "rejects": [
+            "formed in a sideways structure",
+            "not formed inside a best/average weekly or monthly SZ"
+          ],
+          "notes": [],
+          "state": "pending",
+          "pattern_time": "2026-12-31 22:00:00"
+        },
+        {
+          "market": "USDJPY",
           "tf": "D",
           "strategy": "engulf",
           "side": "long",
           "entry": 162.94000244140625,
-          "stop": 161.82635785055635,
-          "target": 165.16729162310605,
+          "stop": 161.82635788015804,
+          "target": 165.16729156390267,
           "order": "stop",
           "status": "rejected",
           "room_rr": null,
@@ -630,8 +625,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 0.8662700057029724,
-          "stop": 0.8643196517720482,
-          "target": 0.8701707135648209,
+          "stop": 0.8643196517720472,
+          "target": 0.8701707135648229,
           "order": "limit",
           "status": "rejected",
           "room_rr": 7.17,
@@ -676,8 +671,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 0.8662700057029724,
-          "stop": 0.8629035813811431,
-          "target": 0.873002854346631,
+          "stop": 0.862903581363752,
+          "target": 0.8730028543814132,
           "order": "limit",
           "status": "rejected",
           "room_rr": 4.16,
@@ -768,8 +763,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 0.8662099838256836,
-          "stop": 0.862683615585536,
-          "target": 0.8732627203059788,
+          "stop": 0.8626836135895957,
+          "target": 0.8732627242978594,
           "order": "limit",
           "status": "rejected",
           "room_rr": 3.98,
@@ -815,8 +810,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 0.8679199814796448,
-          "stop": 0.8650628384089127,
-          "target": 0.8736342676211089,
+          "stop": 0.865062838408913,
+          "target": 0.8736342676211084,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.63,
@@ -862,8 +857,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 0.8680099844932556,
-          "stop": 0.8641168257149124,
-          "target": 0.875796302049942,
+          "stop": 0.8641168325405816,
+          "target": 0.8757962883986037,
           "order": "limit",
           "status": "rejected",
           "room_rr": 3.15,
@@ -955,8 +950,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 0.865119993686676,
-          "stop": 0.8598553029181375,
-          "target": 0.8756493752237531,
+          "stop": 0.8598553029196,
+          "target": 0.8756493752208281,
           "order": "limit",
           "status": "rejected",
           "room_rr": 1.1,
@@ -1003,8 +998,8 @@
           "strategy": "engulf",
           "side": "short",
           "entry": 0.8739500045776367,
-          "stop": 0.8750752736259505,
-          "target": 0.8716994664810092,
+          "stop": 0.8750752736259512,
+          "target": 0.8716994664810078,
           "order": "stop",
           "status": "rejected",
           "room_rr": 5.28,
@@ -1045,7 +1040,7 @@
       ],
       "trend": {
         "M": "sideways",
-        "W": "sideways",
+        "W": "down",
         "D": "down"
       },
       "ema20_daily": 0.651523,
@@ -1057,19 +1052,20 @@
           "strategy": "ftf",
           "side": "short",
           "entry": 0.6481301784515381,
-          "stop": 0.6506629289922704,
-          "target": 0.6430646773700734,
+          "stop": 0.6506629289922709,
+          "target": 0.6430646773700726,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.0,
           "block": "M DZ 0.64238-0.66177 (best)",
           "deeper_entry": null,
-          "score": 37,
+          "score": 42,
           "tier": "rejected",
           "deck_tf": false,
           "htf_zone": "",
           "priority": "",
           "why": [
+            "weekly/monthly trend and ITF trend both in the trade direction",
             "anticipated ITF trend at the zone is still down",
             "best-quality FTF: price arrives early after the zone formed",
             "best-quality FTF: leg-out broke 2+ pivots",
@@ -1081,14 +1077,12 @@
           "missing": [
             "best-quality weekly/monthly zone",
             "zone priority A/AA/AAA",
-            "weekly/monthly trend and ITF trend both in the trade direction",
             "best-quality FTF: explosive leg-out with follow-through",
             "best-quality FTF: no opposing LTF zone ahead",
             "best-quality FTF: weekly/monthly zone nearby",
             "room of 3R or more"
           ],
           "rejects": [
-            "no best/average weekly/monthly SZ to react from and weekly/monthly trend is not down",
             "price is coming from the opposing weekly/monthly zone M DZ 0.64238-0.66177 (best)",
             "only 0.0R to M DZ 0.64238-0.66177 (best) (deck needs 2:1 here)"
           ],
@@ -1105,19 +1099,20 @@
           "strategy": "ftf",
           "side": "short",
           "entry": 0.6511264443397522,
-          "stop": 0.6525232541826798,
-          "target": 0.6483328246538971,
+          "stop": 0.6524932407728025,
+          "target": 0.6483928514736517,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.0,
           "block": "M DZ 0.64238-0.66177 (best)",
           "deeper_entry": null,
-          "score": 32,
+          "score": 37,
           "tier": "rejected",
           "deck_tf": true,
           "htf_zone": "",
           "priority": "",
           "why": [
+            "weekly/monthly trend and ITF trend both in the trade direction",
             "anticipated ITF trend at the zone is still down",
             "best-quality FTF: price arrives early after the zone formed",
             "best-quality FTF: explosive leg-out with follow-through",
@@ -1128,7 +1123,6 @@
           "missing": [
             "best-quality weekly/monthly zone",
             "zone priority A/AA/AAA",
-            "weekly/monthly trend and ITF trend both in the trade direction",
             "best-quality FTF: leg-out broke 2+ pivots",
             "best-quality FTF: no opposing LTF zone ahead",
             "best-quality FTF: weekly/monthly zone nearby",
@@ -1136,16 +1130,15 @@
             "room of 3R or more"
           ],
           "rejects": [
-            "no best/average weekly/monthly SZ to react from and weekly/monthly trend is not down",
             "price is coming from the opposing weekly/monthly zone M DZ 0.64238-0.66177 (best)",
             "only 0.0R to M DZ 0.64238-0.66177 (best) (deck needs 2:1 here)"
           ],
           "notes": [
-            "2h zone 0.65113-0.6521: reversal, base 2, age 27 bars, achievement 1; D trend down",
+            "2h zone 0.65113-0.6521: reversal, base 2, age 28 bars, achievement 1; D trend down",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up"
           ],
           "state": "pending",
-          "pattern_time": "2026-12-31 22:00:00"
+          "pattern_time": "2027-01-01 00:00:00"
         },
         {
           "market": "AUDUSD",
@@ -1160,12 +1153,13 @@
           "room_rr": 0.0,
           "block": "M DZ 0.64238-0.66177 (best)",
           "deeper_entry": null,
-          "score": 32,
+          "score": 37,
           "tier": "rejected",
           "deck_tf": false,
           "htf_zone": "",
           "priority": "",
           "why": [
+            "weekly/monthly trend and ITF trend both in the trade direction",
             "anticipated ITF trend at the zone is still down",
             "best-quality FTF: price arrives early after the zone formed",
             "best-quality FTF: explosive leg-out with follow-through",
@@ -1176,7 +1170,6 @@
           "missing": [
             "best-quality weekly/monthly zone",
             "zone priority A/AA/AAA",
-            "weekly/monthly trend and ITF trend both in the trade direction",
             "best-quality FTF: leg-out broke 2+ pivots",
             "best-quality FTF: no opposing LTF zone ahead",
             "best-quality FTF: 2-4 base candles",
@@ -1184,7 +1177,6 @@
             "room of 3R or more"
           ],
           "rejects": [
-            "no best/average weekly/monthly SZ to react from and weekly/monthly trend is not down",
             "price is coming from the opposing weekly/monthly zone M DZ 0.64238-0.66177 (best)",
             "only 0.0R to M DZ 0.64238-0.66177 (best) (deck needs 2:1 here)"
           ],
@@ -1197,11 +1189,58 @@
         },
         {
           "market": "AUDUSD",
+          "tf": "1h",
+          "strategy": "ftf",
+          "side": "short",
+          "entry": 0.6511264443397522,
+          "stop": 0.6524022480863421,
+          "target": 0.6485748368465725,
+          "order": "limit",
+          "status": "rejected",
+          "room_rr": 0.0,
+          "block": "M DZ 0.64238-0.66177 (best)",
+          "deeper_entry": null,
+          "score": 32,
+          "tier": "rejected",
+          "deck_tf": false,
+          "htf_zone": "",
+          "priority": "",
+          "why": [
+            "weekly/monthly trend and ITF trend both in the trade direction",
+            "anticipated ITF trend at the zone is still down",
+            "best-quality FTF: price arrives early after the zone formed",
+            "best-quality FTF: leg-out broke 2+ pivots",
+            "best-quality FTF: EMA20(D) support (zone near it)",
+            "price-action confluence (S/R level)"
+          ],
+          "missing": [
+            "best-quality weekly/monthly zone",
+            "zone priority A/AA/AAA",
+            "best-quality FTF: explosive leg-out with follow-through",
+            "best-quality FTF: no opposing LTF zone ahead",
+            "best-quality FTF: 2-4 base candles",
+            "best-quality FTF: weekly/monthly zone nearby",
+            "best-quality FTF: continuation-pattern zone",
+            "room of 3R or more"
+          ],
+          "rejects": [
+            "price is coming from the opposing weekly/monthly zone M DZ 0.64238-0.66177 (best)",
+            "only 0.0R to M DZ 0.64238-0.66177 (best) (deck needs 2:1 here)"
+          ],
+          "notes": [
+            "1h zone 0.65113-0.65215: reversal, base 5, age 56 bars, achievement 2; D trend down",
+            "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up"
+          ],
+          "state": "pending",
+          "pattern_time": "2027-01-01 01:00:00"
+        },
+        {
+          "market": "AUDUSD",
           "tf": "6h",
           "strategy": "rectangle_breakout",
           "side": "short",
           "entry": 0.6472911238670349,
-          "stop": 0.6503136531813137,
+          "stop": 0.6503136531813141,
           "target": null,
           "order": "stop",
           "status": "rejected",
@@ -1240,102 +1279,11 @@
         },
         {
           "market": "AUDUSD",
-          "tf": "1h",
-          "strategy": "ftf",
-          "side": "short",
-          "entry": 0.6511264443397522,
-          "stop": 0.6524022480860807,
-          "target": 0.6485748368470952,
-          "order": "limit",
-          "status": "rejected",
-          "room_rr": 0.0,
-          "block": "M DZ 0.64238-0.66177 (best)",
-          "deeper_entry": null,
-          "score": 26,
-          "tier": "rejected",
-          "deck_tf": false,
-          "htf_zone": "",
-          "priority": "",
-          "why": [
-            "anticipated ITF trend at the zone is still down",
-            "best-quality FTF: price arrives early after the zone formed",
-            "best-quality FTF: leg-out broke 2+ pivots",
-            "best-quality FTF: EMA20(D) support (zone near it)",
-            "price-action confluence (S/R level)"
-          ],
-          "missing": [
-            "best-quality weekly/monthly zone",
-            "zone priority A/AA/AAA",
-            "weekly/monthly trend and ITF trend both in the trade direction",
-            "best-quality FTF: explosive leg-out with follow-through",
-            "best-quality FTF: no opposing LTF zone ahead",
-            "best-quality FTF: 2-4 base candles",
-            "best-quality FTF: weekly/monthly zone nearby",
-            "best-quality FTF: continuation-pattern zone",
-            "room of 3R or more"
-          ],
-          "rejects": [
-            "no best/average weekly/monthly SZ to react from and weekly/monthly trend is not down",
-            "price is coming from the opposing weekly/monthly zone M DZ 0.64238-0.66177 (best)",
-            "only 0.0R to M DZ 0.64238-0.66177 (best) (deck needs 2:1 here)"
-          ],
-          "notes": [
-            "1h zone 0.65113-0.65215: reversal, base 5, age 56 bars, achievement 2; D trend down",
-            "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up"
-          ],
-          "state": "pending",
-          "pattern_time": "2027-01-01 00:00:00"
-        },
-        {
-          "market": "AUDUSD",
-          "tf": "4h",
-          "strategy": "rectangle_breakout",
-          "side": "short",
-          "entry": 0.6472911238670349,
-          "stop": 0.6485987941219912,
-          "target": null,
-          "order": "stop",
-          "status": "rejected",
-          "room_rr": 0.0,
-          "block": "M DZ 0.64238-0.66177 (best)",
-          "deeper_entry": null,
-          "score": 25,
-          "tier": "rejected",
-          "deck_tf": true,
-          "htf_zone": "",
-          "priority": "",
-          "why": [
-            "price stayed inside the rectangle for 25+ candles",
-            "each line tested 3+ times",
-            "no long-distance travel before the breakout",
-            "price-action confluence (S/R level)"
-          ],
-          "missing": [
-            "best-quality weekly/monthly zone",
-            "zone priority A/AA/AAA",
-            "price halts before the breakout candle",
-            "EMA20(D): extended or taking support",
-            "no strong opposing zone on its own time frame within 2R",
-            "room of 3R or more"
-          ],
-          "rejects": [
-            "price is not reacting from a best/average weekly or monthly SZ",
-            "price is inside the opposing higher-time-frame zone M DZ 0.64238-0.66177 (best)",
-            "only 0.0R to M DZ 0.64238-0.66177 (best) and no workable deeper entry"
-          ],
-          "notes": [
-            "volume not checked (no volume data)"
-          ],
-          "state": "pending",
-          "pattern_time": "2026-12-31 18:00:00"
-        },
-        {
-          "market": "AUDUSD",
           "tf": "D",
           "strategy": "inside_candle",
           "side": "short",
           "entry": 0.6470816731452942,
-          "stop": 0.6510249283448609,
+          "stop": 0.6510249308008486,
           "target": null,
           "order": "stop",
           "status": "rejected",
@@ -1379,7 +1327,7 @@
           "strategy": "engulf",
           "side": "short",
           "entry": 0.6472911238670349,
-          "stop": 0.6507012234837694,
+          "stop": 0.6507012234947698,
           "target": null,
           "order": "stop",
           "status": "rejected",
@@ -1421,7 +1369,7 @@
           "strategy": "engulf",
           "side": "short",
           "entry": 0.6472911238670349,
-          "stop": 0.6504825727446072,
+          "stop": 0.6504825727446075,
           "target": null,
           "order": "stop",
           "status": "rejected",
@@ -1471,7 +1419,7 @@
         "W": "up",
         "D": "up"
       },
-      "ema20_daily": 1.437256,
+      "ema20_daily": 1.437257,
       "atr_daily": 0.005582,
       "setups": [
         {
@@ -1480,8 +1428,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 1.436519980430603,
-          "stop": 1.4282673545740785,
-          "target": 1.453025232143652,
+          "stop": 1.4282673525677096,
+          "target": 1.4530252361563898,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.0,
@@ -1574,8 +1522,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 1.4442100524902344,
-          "stop": 1.439069644562249,
-          "target": 1.454490868346205,
+          "stop": 1.439136094094315,
+          "target": 1.4543579692820732,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.0,
@@ -1609,11 +1557,11 @@
             "only 0.0R to M SZ 1.39-1.4687 (best) (deck needs 2:1 here)"
           ],
           "notes": [
-            "4h zone 1.4402-1.4442: reversal, base 3, age 0 bars, achievement 3; D trend up",
+            "4h zone 1.4402-1.4442: reversal, base 3, age 1 bars, achievement 3; D trend up",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down"
           ],
           "state": "pending",
-          "pattern_time": "2026-12-31 18:00:00"
+          "pattern_time": "2026-12-31 22:00:00"
         },
         {
           "market": "USDCAD",
@@ -1668,8 +1616,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 1.436269998550415,
-          "stop": 1.43139622514317,
-          "target": 1.4460175453649051,
+          "stop": 1.43139622514288,
+          "target": 1.446017545365485,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.0,
@@ -1758,7 +1706,7 @@
           "strategy": "engulf",
           "side": "long",
           "entry": 1.4464000463485718,
-          "stop": 1.4389221512144026,
+          "stop": 1.4389221512141852,
           "target": null,
           "order": "stop",
           "status": "rejected",
@@ -1820,8 +1768,8 @@
           "strategy": "ftf",
           "side": "short",
           "entry": 0.5368551015853882,
-          "stop": 0.5383388104944324,
-          "target": 0.5338876837672997,
+          "stop": 0.5383388103286593,
+          "target": 0.533887684098846,
           "order": "limit",
           "status": "ok",
           "room_rr": 3.25,
@@ -1865,11 +1813,11 @@
           "strategy": "ftf",
           "side": "short",
           "entry": 0.5370280742645264,
-          "stop": 0.5382819172059105,
-          "target": 0.5345203883817582,
+          "stop": 0.5382562785982165,
+          "target": 0.5345716655971462,
           "order": "limit",
           "status": "ok",
-          "room_rr": 3.42,
+          "room_rr": 3.49,
           "block": "2h DZ 0.53155-0.53274",
           "deeper_entry": null,
           "score": 42,
@@ -1897,12 +1845,12 @@
           ],
           "rejects": [],
           "notes": [
-            "2h zone 0.53703-0.53789: reversal, base 2, age 20 bars, achievement 2; D trend down",
+            "2h zone 0.53703-0.53789: reversal, base 2, age 21 bars, achievement 2; D trend down",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up",
-            "nearest opposing LTF zone gives 3.4R (3:1 required)"
+            "nearest opposing LTF zone gives 3.5R (3:1 required)"
           ],
           "state": "pending",
-          "pattern_time": "2026-12-31 22:00:00"
+          "pattern_time": "2027-01-01 00:00:00"
         },
         {
           "market": "NZDUSD",
@@ -1910,11 +1858,11 @@
           "strategy": "ftf",
           "side": "short",
           "entry": 0.5372877717018127,
-          "stop": 0.5384561875835663,
-          "target": 0.5349509399383057,
+          "stop": 0.5384233574915704,
+          "target": 0.5350166001222973,
           "order": "limit",
           "status": "ok",
-          "room_rr": 3.9,
+          "room_rr": 4.01,
           "block": "4h DZ 0.53073-0.53274",
           "deeper_entry": null,
           "score": 42,
@@ -1943,12 +1891,12 @@
           "rejects": [],
           "notes": [
             "2 nearby level-on-level zones merged: entry at the deepest proximal line, stop beyond the lowest zone (upper zone entry would be 0.53729)",
-            "4h zone 0.53729-0.53789: continuation, base 1, age 9 bars, achievement 2; D trend down",
+            "4h zone 0.53729-0.53789: continuation, base 1, age 10 bars, achievement 2; D trend down",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up",
-            "nearest opposing LTF zone gives 3.9R (3:1 required)"
+            "nearest opposing LTF zone gives 4.0R (3:1 required)"
           ],
           "state": "pending",
-          "pattern_time": "2026-12-31 18:00:00"
+          "pattern_time": "2026-12-31 22:00:00"
         },
         {
           "market": "NZDUSD",
@@ -2003,8 +1951,8 @@
           "strategy": "ftf",
           "side": "short",
           "entry": 0.5337603688240051,
-          "stop": 0.5387765569422834,
-          "target": 0.5237279925874485,
+          "stop": 0.5387765569423467,
+          "target": 0.5237279925873219,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.35,
@@ -2059,8 +2007,8 @@
         "W": "down",
         "D": "down"
       },
-      "ema20_daily": 3660.611982,
-      "atr_daily": 86.372836,
+      "ema20_daily": 3660.616036,
+      "atr_daily": 86.372515,
       "setups": [
         {
           "market": "XAUUSD",
@@ -2068,8 +2016,8 @@
           "strategy": "ftf",
           "side": "short",
           "entry": 3623.89990234375,
-          "stop": 3643.6021538741857,
-          "target": 3584.4953992828787,
+          "stop": 3643.6047178064437,
+          "target": 3584.4902714183627,
           "order": "limit",
           "status": "ok",
           "room_rr": 3.31,
@@ -2112,12 +2060,12 @@
           "tf": "2h",
           "strategy": "ftf",
           "side": "short",
-          "entry": 3616.699951171875,
-          "stop": 3645.6375976936006,
-          "target": 3558.824658128424,
+          "entry": 3616.89990234375,
+          "stop": 3645.634271970497,
+          "target": 3559.4311630902557,
           "order": "limit",
           "status": "ok",
-          "room_rr": 2.0,
+          "room_rr": 2.03,
           "block": "D DZ 3524.7-3558.7 (average)",
           "deeper_entry": null,
           "score": 32,
@@ -2145,7 +2093,7 @@
           ],
           "rejects": [],
           "notes": [
-            "2h zone 3616.7-3637.7: reversal, base 5, age 29 bars, achievement 1; D trend down",
+            "2h zone 3616.9-3637.7: reversal, base 5, age 29 bars, achievement 1; D trend down",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up",
             "nearest opposing LTF zone gives 2.0R (3:1 required)"
           ],
@@ -2158,12 +2106,12 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 3541.39990234375,
-          "stop": 3513.4976996414393,
-          "target": 3597.2043077483713,
+          "stop": 3513.4951357091813,
+          "target": 3597.2094356128873,
           "order": "limit",
           "status": "rejected",
-          "room_rr": 2.1,
-          "block": "1h SZ 3600.1-3612",
+          "room_rr": 2.11,
+          "block": "1h SZ 3600.2-3612",
           "deeper_entry": null,
           "score": 53,
           "tier": "rejected",
@@ -2191,7 +2139,7 @@
           "rejects": [
             "D trend is down: FTF trade not possible",
             "anticipated D trend at the zone is down: FTF trade not possible",
-            "only 2.1R to 1h SZ 3600.1-3612 (deck needs 3:1 here)"
+            "only 2.1R to 1h SZ 3600.2-3612 (deck needs 3:1 here)"
           ],
           "notes": [
             "1h zone 3519.4-3541.4: reversal, base 2, age 19 bars, achievement 2; D trend down",
@@ -2206,12 +2154,12 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 3541.39990234375,
-          "stop": 3511.4622558220244,
-          "target": 3601.275195387201,
+          "stop": 3511.465581545128,
+          "target": 3601.2685439409943,
           "order": "limit",
           "status": "rejected",
           "room_rr": 1.96,
-          "block": "2h SZ 3600.1-3612",
+          "block": "2h SZ 3600.2-3612",
           "deeper_entry": null,
           "score": 37,
           "tier": "rejected",
@@ -2239,7 +2187,7 @@
           "rejects": [
             "D trend is down: FTF trade not possible",
             "anticipated D trend at the zone is down: FTF trade not possible",
-            "only 2.0R to 2h SZ 3600.1-3612 (deck needs 3:1 here)"
+            "only 2.0R to 2h SZ 3600.2-3612 (deck needs 3:1 here)"
           ],
           "notes": [
             "2h zone 3519.4-3541.4: reversal, base 1, age 9 bars, achievement 1; D trend down",
@@ -2254,8 +2202,8 @@
           "strategy": "ftf",
           "side": "short",
           "entry": 3666.60009765625,
-          "stop": 3729.4642138543704,
-          "target": 3540.871865260009,
+          "stop": 3729.464132810069,
+          "target": 3540.8720273486124,
           "order": "limit",
           "status": "rejected",
           "room_rr": 1.72,
@@ -2302,8 +2250,8 @@
           "strategy": "ftf",
           "side": "short",
           "entry": 3677.89990234375,
-          "stop": 3766.3491833272797,
-          "target": 3501.0013403766907,
+          "stop": 3766.349054884928,
+          "target": 3501.0015972613937,
           "order": "limit",
           "status": "rejected",
           "room_rr": 1.35,
@@ -2344,12 +2292,60 @@
         },
         {
           "market": "XAUUSD",
+          "tf": "6h",
+          "strategy": "ftf",
+          "side": "short",
+          "entry": 3666.60009765625,
+          "stop": 3721.558424684643,
+          "target": 3556.683443599464,
+          "order": "limit",
+          "status": "rejected",
+          "room_rr": 1.93,
+          "block": "6h DZ 3524.7-3560.3",
+          "deeper_entry": null,
+          "score": 26,
+          "tier": "rejected",
+          "deck_tf": false,
+          "htf_zone": "",
+          "priority": "",
+          "why": [
+            "weekly/monthly trend and ITF trend both in the trade direction",
+            "best-quality FTF: price arrives early after the zone formed",
+            "best-quality FTF: 2-4 base candles",
+            "best-quality FTF: EMA20(D) support (zone near it)",
+            "price-action confluence (S/R level)"
+          ],
+          "missing": [
+            "best-quality weekly/monthly zone",
+            "zone priority A/AA/AAA",
+            "anticipated ITF trend at the zone is still down",
+            "best-quality FTF: leg-out broke 2+ pivots",
+            "best-quality FTF: explosive leg-out with follow-through",
+            "best-quality FTF: no opposing LTF zone ahead",
+            "best-quality FTF: weekly/monthly zone nearby",
+            "best-quality FTF: continuation-pattern zone",
+            "room of 3R or more"
+          ],
+          "rejects": [
+            "anticipated D trend is sideways: only a reversal zone at the extreme of a pivot qualifies",
+            "only 1.9R to 6h DZ 3524.7-3560.3 (deck needs 3:1 here)"
+          ],
+          "notes": [
+            "3 nearby level-on-level zones merged: entry at the deepest proximal line, stop beyond the lowest zone (upper zone entry would be 3644.8)",
+            "6h zone 3644.8-3663.4: reversal, base 2, age 15 bars, achievement 1; D trend down",
+            "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up"
+          ],
+          "state": "pending",
+          "pattern_time": "2026-12-31 16:00:00"
+        },
+        {
+          "market": "XAUUSD",
           "tf": "8h",
           "strategy": "ftf",
           "side": "short",
           "entry": 3676.10009765625,
-          "stop": 3725.107939680413,
-          "target": 3578.084413607924,
+          "stop": 3725.107945191314,
+          "target": 3578.0844025861225,
           "order": "limit",
           "status": "rejected",
           "room_rr": 2.4,
@@ -2394,8 +2390,8 @@
           "strategy": "engulf",
           "side": "long",
           "entry": 3588.89990234375,
-          "stop": 3493.488051469384,
-          "target": 3779.7236040924818,
+          "stop": 3493.4881478011475,
+          "target": 3779.723411428955,
           "order": "stop",
           "status": "rejected",
           "room_rr": 6.1,
@@ -2425,54 +2421,6 @@
           "notes": [],
           "state": "pending",
           "pattern_time": "2026-12-30 22:00:00"
-        },
-        {
-          "market": "XAUUSD",
-          "tf": "6h",
-          "strategy": "ftf",
-          "side": "short",
-          "entry": 3666.60009765625,
-          "stop": 3721.5584281092106,
-          "target": 3556.683436750329,
-          "order": "limit",
-          "status": "rejected",
-          "room_rr": 1.93,
-          "block": "6h DZ 3524.7-3560.3",
-          "deeper_entry": null,
-          "score": 21,
-          "tier": "rejected",
-          "deck_tf": false,
-          "htf_zone": "",
-          "priority": "",
-          "why": [
-            "weekly/monthly trend and ITF trend both in the trade direction",
-            "best-quality FTF: price arrives early after the zone formed",
-            "best-quality FTF: EMA20(D) support (zone near it)",
-            "price-action confluence (S/R level)"
-          ],
-          "missing": [
-            "best-quality weekly/monthly zone",
-            "zone priority A/AA/AAA",
-            "anticipated ITF trend at the zone is still down",
-            "best-quality FTF: leg-out broke 2+ pivots",
-            "best-quality FTF: explosive leg-out with follow-through",
-            "best-quality FTF: no opposing LTF zone ahead",
-            "best-quality FTF: 2-4 base candles",
-            "best-quality FTF: weekly/monthly zone nearby",
-            "best-quality FTF: continuation-pattern zone",
-            "room of 3R or more"
-          ],
-          "rejects": [
-            "anticipated D trend is sideways: only a reversal zone at the extreme of a pivot qualifies",
-            "only 1.9R to 6h DZ 3524.7-3560.3 (deck needs 3:1 here)"
-          ],
-          "notes": [
-            "3 nearby level-on-level zones merged: entry at the deepest proximal line, stop beyond the lowest zone (upper zone entry would be 3644.8)",
-            "6h zone 3644.8-3652.5: reversal, base 1, age 15 bars, achievement 1; D trend down",
-            "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up"
-          ],
-          "state": "pending",
-          "pattern_time": "2026-12-31 16:00:00"
         }
       ]
     },
@@ -2489,8 +2437,8 @@
         "W": "down",
         "D": "down"
       },
-      "ema20_daily": 43.08123,
-      "atr_daily": 2.071195,
+      "ema20_daily": 43.081165,
+      "atr_daily": 2.071301,
       "setups": [
         {
           "market": "XAGUSD",
@@ -2498,8 +2446,8 @@
           "strategy": "trendline_breakout",
           "side": "long",
           "entry": 42.540000915527344,
-          "stop": 39.66864247009563,
-          "target": 48.28271780639078,
+          "stop": 39.66861062168221,
+          "target": 48.282781503217606,
           "order": "stop",
           "status": "ok",
           "room_rr": 6.45,
@@ -2536,8 +2484,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 40.67499923706055,
-          "stop": 40.00055010277151,
-          "target": 42.023897505638615,
+          "stop": 40.00055010991174,
+          "target": 42.023897491358156,
           "order": "limit",
           "status": "rejected",
           "room_rr": 2.92,
@@ -2584,8 +2532,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 40.67499923706055,
-          "stop": 40.08788072501796,
-          "target": 41.84923626114572,
+          "stop": 40.08793558442037,
+          "target": 41.8491265423409,
           "order": "limit",
           "status": "rejected",
           "room_rr": 2.86,
@@ -2631,12 +2579,12 @@
           "tf": "1h",
           "strategy": "ftf",
           "side": "long",
-          "entry": 42.34000015258789,
-          "stop": 41.932626687013084,
-          "target": 43.154747083737504,
+          "entry": 42.33000183105469,
+          "stop": 41.93263146058982,
+          "target": 43.12474257198443,
           "order": "limit",
           "status": "rejected",
-          "room_rr": 1.96,
+          "room_rr": 2.04,
           "block": "D SZ 43.139-43.655 (best)",
           "deeper_entry": null,
           "score": 47,
@@ -2664,11 +2612,10 @@
           ],
           "rejects": [
             "D trend is down: FTF trade not possible",
-            "anticipated D trend at the zone is down: FTF trade not possible",
-            "only 2.0R to D SZ 43.139-43.655 (best) (deck needs 2:1 here)"
+            "anticipated D trend at the zone is down: FTF trade not possible"
           ],
           "notes": [
-            "1h zone 42.085-42.34: reversal, base 1, age 8 bars, achievement 3; D trend down",
+            "1h zone 42.085-42.33: reversal, base 1, age 8 bars, achievement 3; D trend down",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down"
           ],
           "state": "pending",
@@ -2690,20 +2637,20 @@
         "W": "sideways",
         "D": "down"
       },
-      "ema20_daily": 81.015671,
-      "atr_daily": 2.959431,
+      "ema20_daily": 81.015764,
+      "atr_daily": 2.959625,
       "setups": [
         {
           "market": "WTI",
           "tf": "1h",
           "strategy": "ftf",
           "side": "long",
-          "entry": 79.77999877929688,
-          "stop": 79.43875150401377,
-          "target": 80.4624933298631,
+          "entry": 79.76000213623047,
+          "stop": 79.43875148204815,
+          "target": 80.40250344459511,
           "order": "limit",
           "status": "rejected",
-          "room_rr": 3.52,
+          "room_rr": 3.8,
           "block": "1h SZ 80.98-81.37",
           "deeper_entry": null,
           "score": 63,
@@ -2735,7 +2682,7 @@
             "anticipated D trend at the zone is down: FTF trade not possible"
           ],
           "notes": [
-            "1h zone 79.66-79.78: continuation, base 1, age 13 bars, achievement 3; D trend down",
+            "1h zone 79.66-79.76: continuation, base 1, age 13 bars, achievement 3; D trend down",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down"
           ],
           "state": "pending",
@@ -2747,8 +2694,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 77.43000030517578,
-          "stop": 73.48830526249289,
-          "target": 85.31339039054157,
+          "stop": 73.4883048682388,
+          "target": 85.31339117904975,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.79,
@@ -2797,8 +2744,8 @@
           "strategy": "ftf",
           "side": "short",
           "entry": 82.36000061035156,
-          "stop": 83.3212506322167,
-          "target": 80.43750056662128,
+          "stop": 83.32125065418232,
+          "target": 80.43750052269004,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.0,
@@ -2862,8 +2809,8 @@
           "strategy": "inside_candle",
           "side": "short",
           "entry": 7229.43017578125,
-          "stop": 7285.963438206759,
-          "target": 7116.363650930232,
+          "stop": 7285.963438249378,
+          "target": 7116.3636508449945,
           "order": "stop",
           "status": "rejected",
           "room_rr": 4.52,
@@ -2910,8 +2857,8 @@
         "W": "sideways",
         "D": "up"
       },
-      "ema20_daily": 10803.801189,
-      "atr_daily": 102.250784,
+      "ema20_daily": 10818.705819,
+      "atr_daily": 97.918558,
       "setups": [
         {
           "market": "UK100",
@@ -2919,8 +2866,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 10800.5595703125,
-          "stop": 10752.07452214198,
-          "target": 10897.52966665354,
+          "stop": 10752.074522141982,
+          "target": 10897.529666653536,
           "order": "limit",
           "status": "ok",
           "room_rr": 2.57,
@@ -2964,8 +2911,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 10800.5595703125,
-          "stop": 10636.354384211925,
-          "target": 11128.96994251365,
+          "stop": 10636.35438418846,
+          "target": 11128.96994256058,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.76,
@@ -3167,8 +3114,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 58363.0,
-          "stop": 56342.41051261537,
-          "target": 62404.17897476925,
+          "stop": 56342.41420575688,
+          "target": 62404.171588486235,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.46,
@@ -3215,8 +3162,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 59689.05859375,
-          "stop": 59336.66400386477,
-          "target": 60393.847773520465,
+          "stop": 59336.664003865546,
+          "target": 60393.84777351891,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.0,
@@ -3264,8 +3211,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 58209.171875,
-          "stop": 56574.992380859345,
-          "target": 61477.53086328131,
+          "stop": 56574.99238198815,
+          "target": 61477.5308610237,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.66,
@@ -3313,8 +3260,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 58064.75,
-          "stop": 56602.255756276354,
-          "target": 60989.73848744729,
+          "stop": 56602.25575530132,
+          "target": 60989.738489397365,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.84,
@@ -3460,8 +3407,8 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 58064.75,
-          "stop": 57810.75817155157,
-          "target": 58572.73365689686,
+          "stop": 57810.75817155146,
+          "target": 58572.73365689708,
           "order": "limit",
           "status": "rejected",
           "room_rr": 4.82,
@@ -3507,7 +3454,7 @@
     {
       "market": "BTCUSD",
       "type": "crypto",
-      "price": 49205.0,
+      "price": 49120.63,
       "flag": "cyan",
       "flag_zones": [
         "M DZ 38505-42558 (best) prio A",
@@ -3707,11 +3654,11 @@
           "strategy": "ftf",
           "side": "short",
           "entry": 50678.87,
-          "stop": 51343.97359029752,
-          "target": 49348.66281940496,
+          "stop": 51339.08019099056,
+          "target": 49358.449618018894,
           "order": "limit",
           "status": "rejected",
-          "room_rr": 4.07,
+          "room_rr": 4.1,
           "block": "D DZ 46075-47972 (best)",
           "deeper_entry": null,
           "score": 42,
@@ -3743,11 +3690,11 @@
             "anticipated D trend at the zone is up: FTF trade not possible"
           ],
           "notes": [
-            "1h zone 50679-51176: continuation, base 3, age 9 bars, achievement 1; D trend up",
+            "1h zone 50679-51176: continuation, base 3, age 10 bars, achievement 1; D trend up",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up"
           ],
           "state": "pending",
-          "pattern_time": "2027-01-01 00:00:00"
+          "pattern_time": "2027-01-01 01:00:00"
         },
         {
           "market": "BTCUSD",
@@ -3755,11 +3702,11 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 47879.68,
-          "stop": 47473.17640970248,
-          "target": 48692.68718059504,
+          "stop": 47478.069809009445,
+          "target": 48682.90038198111,
           "order": "limit",
           "status": "rejected",
-          "room_rr": 6.89,
+          "room_rr": 6.97,
           "block": "1h SZ 50679-51176",
           "deeper_entry": null,
           "score": 32,
@@ -3789,18 +3736,18 @@
             "no best/average weekly/monthly DZ to react from and weekly/monthly trend is not up"
           ],
           "notes": [
-            "1h zone 47641-47880: reversal, base 1, age 43 bars, achievement 2; D trend up",
+            "1h zone 47641-47880: reversal, base 1, age 44 bars, achievement 2; D trend up",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down"
           ],
           "state": "pending",
-          "pattern_time": "2027-01-01 00:00:00"
+          "pattern_time": "2027-01-01 01:00:00"
         }
       ]
     },
     {
       "market": "ETHUSD",
       "type": "crypto",
-      "price": 1591.55,
+      "price": 1583.24,
       "flag": "none",
       "flag_zones": [],
       "trend": {
@@ -3847,15 +3794,58 @@
         {
           "market": "ETHUSD",
           "tf": "2h",
+          "strategy": "trendline_breakout",
+          "side": "short",
+          "entry": 1583.24,
+          "stop": 1608.019385778299,
+          "target": null,
+          "order": "stop",
+          "status": "rejected",
+          "room_rr": 0.0,
+          "block": "M DZ 1385.7-1821 (best)",
+          "deeper_entry": null,
+          "score": 42,
+          "tier": "rejected",
+          "deck_tf": true,
+          "htf_zone": "",
+          "priority": "",
+          "why": [
+            "trendline tested 4+ times",
+            "trendline drawn through recent pivots",
+            "price halts before the breakout candle",
+            "breakout volume above each of the previous 5 candles",
+            "no long-distance travel before the breakout",
+            "EMA20(D): extended or taking support",
+            "price-action confluence (S/R level)"
+          ],
+          "missing": [
+            "best-quality weekly/monthly zone",
+            "zone priority A/AA/AAA",
+            "no strong opposing zone on its own time frame within 2R",
+            "room of 3R or more"
+          ],
+          "rejects": [
+            "price is not reacting from a best/average weekly or monthly SZ",
+            "price is inside the opposing higher-time-frame zone W DZ 1369.9-1591.4 (best)",
+            "price is inside the opposing higher-time-frame zone M DZ 1385.7-1821 (best)",
+            "only 0.0R to M DZ 1385.7-1821 (best) and no workable deeper entry"
+          ],
+          "notes": [],
+          "state": "pending",
+          "pattern_time": "2027-01-01 00:00:00"
+        },
+        {
+          "market": "ETHUSD",
+          "tf": "2h",
           "strategy": "ftf",
           "side": "long",
           "entry": 1539.18,
-          "stop": 1523.5674460619298,
-          "target": 1570.4051078761406,
+          "stop": 1523.6074856289347,
+          "target": 1570.3250287421308,
           "order": "limit",
           "status": "rejected",
-          "room_rr": 4.62,
-          "block": "D SZ 1611.3-1724.1 (best)",
+          "room_rr": 3.18,
+          "block": "2h SZ 1588.8-1608.4",
           "deeper_entry": null,
           "score": 42,
           "tier": "rejected",
@@ -3885,11 +3875,54 @@
           ],
           "notes": [
             "2 nearby level-on-level zones merged: entry at the deepest proximal line, stop beyond the lowest zone (upper zone entry would be 1566.9)",
-            "2h zone 1548.7-1566.9: reversal, base 2, age 12 bars, achievement 3; D trend up",
+            "2h zone 1548.7-1566.9: reversal, base 2, age 13 bars, achievement 3; D trend up",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down"
           ],
           "state": "pending",
-          "pattern_time": "2026-12-31 22:00:00"
+          "pattern_time": "2027-01-01 00:00:00"
+        },
+        {
+          "market": "ETHUSD",
+          "tf": "1h",
+          "strategy": "trendline_breakout",
+          "side": "short",
+          "entry": 1583.24,
+          "stop": 1597.4568163043784,
+          "target": null,
+          "order": "stop",
+          "status": "rejected",
+          "room_rr": 0.0,
+          "block": "M DZ 1385.7-1821 (best)",
+          "deeper_entry": null,
+          "score": 38,
+          "tier": "rejected",
+          "deck_tf": false,
+          "htf_zone": "",
+          "priority": "",
+          "why": [
+            "trendline tested 4+ times",
+            "trendline drawn through recent pivots",
+            "breakout volume above each of the previous 5 candles",
+            "no long-distance travel before the breakout",
+            "EMA20(D): extended or taking support",
+            "price-action confluence (S/R level)"
+          ],
+          "missing": [
+            "best-quality weekly/monthly zone",
+            "zone priority A/AA/AAA",
+            "price halts before the breakout candle",
+            "no strong opposing zone on its own time frame within 2R",
+            "room of 3R or more"
+          ],
+          "rejects": [
+            "price is not reacting from a best/average weekly or monthly SZ",
+            "price is inside the opposing higher-time-frame zone W DZ 1369.9-1591.4 (best)",
+            "price is inside the opposing higher-time-frame zone M DZ 1385.7-1821 (best)",
+            "only 0.0R to M DZ 1385.7-1821 (best) and no workable deeper entry"
+          ],
+          "notes": [],
+          "state": "pending",
+          "pattern_time": "2027-01-01 01:00:00"
         },
         {
           "market": "ETHUSD",
@@ -3897,11 +3930,11 @@
           "strategy": "ftf",
           "side": "long",
           "entry": 1543.47,
-          "stop": 1526.884212486021,
-          "target": 1576.6415750279582,
+          "stop": 1526.9809115941623,
+          "target": 1576.4481768116755,
           "order": "limit",
           "status": "rejected",
-          "room_rr": 4.09,
+          "room_rr": 4.11,
           "block": "D SZ 1611.3-1724.1 (best)",
           "deeper_entry": null,
           "score": 37,
@@ -3931,11 +3964,11 @@
             "no best/average weekly/monthly DZ to react from and weekly/monthly trend is not up"
           ],
           "notes": [
-            "1h zone 1532.6-1543.5: continuation, base 5, age 43 bars, achievement 2; D trend up",
+            "1h zone 1532.6-1543.5: continuation, base 5, age 44 bars, achievement 2; D trend up",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way down"
           ],
           "state": "pending",
-          "pattern_time": "2027-01-01 00:00:00"
+          "pattern_time": "2027-01-01 01:00:00"
         },
         {
           "market": "ETHUSD",
@@ -3989,8 +4022,8 @@
           "strategy": "ftf",
           "side": "short",
           "entry": 1632.44,
-          "stop": 1655.7457875139792,
-          "target": 1585.8284249720418,
+          "stop": 1655.6490884058378,
+          "target": 1586.0218231883246,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.0,
@@ -4021,17 +4054,17 @@
           ],
           "rejects": [
             "no best/average weekly/monthly SZ to react from and weekly/monthly trend is not down",
-            "price is coming from the opposing weekly/monthly zone M DZ 1385.7-1821 (best)",
+            "price is coming from the opposing weekly/monthly zone W DZ 1369.9-1591.4 (best)",
             "D trend is up: FTF trade not possible",
             "anticipated D trend at the zone is up: FTF trade not possible",
             "only 0.0R to M DZ 1385.7-1821 (best) (deck needs 2:1 here)"
           ],
           "notes": [
-            "1h zone 1632.4-1650: continuation, base 3, age 9 bars, achievement 1; D trend up",
+            "1h zone 1632.4-1650: continuation, base 3, age 10 bars, achievement 1; D trend up",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up"
           ],
           "state": "pending",
-          "pattern_time": "2027-01-01 00:00:00"
+          "pattern_time": "2027-01-01 01:00:00"
         },
         {
           "market": "ETHUSD",
@@ -4077,13 +4110,55 @@
           ],
           "state": "pending",
           "pattern_time": "2026-12-31 18:00:00"
+        },
+        {
+          "market": "ETHUSD",
+          "tf": "2h",
+          "strategy": "engulf",
+          "side": "short",
+          "entry": 1583.24,
+          "stop": 1614.679385778299,
+          "target": null,
+          "order": "stop",
+          "status": "rejected",
+          "room_rr": 0.0,
+          "block": "M DZ 1385.7-1821 (best)",
+          "deeper_entry": null,
+          "score": 17,
+          "tier": "rejected",
+          "deck_tf": true,
+          "htf_zone": "",
+          "priority": "",
+          "why": [
+            "EMA20(D): extended or taking support",
+            "price-action confluence (S/R level)"
+          ],
+          "missing": [
+            "best-quality weekly/monthly zone",
+            "zone priority A/AA/AAA",
+            "engulf is near the distal line of the zone",
+            "no strong opposing zone on its own time frame within 2R",
+            "room of 3R or more"
+          ],
+          "rejects": [
+            "first candle has too much wick (not a leg candle)",
+            "formed in a sideways structure",
+            "not formed at the extreme of a pivot",
+            "not formed inside a best/average weekly or monthly SZ",
+            "price is inside the opposing higher-time-frame zone W DZ 1369.9-1591.4 (best)",
+            "price is inside the opposing higher-time-frame zone M DZ 1385.7-1821 (best)",
+            "only 0.0R to M DZ 1385.7-1821 (best) and no workable deeper entry"
+          ],
+          "notes": [],
+          "state": "pending",
+          "pattern_time": "2027-01-01 00:00:00"
         }
       ]
     },
     {
       "market": "BNBUSD",
       "type": "crypto",
-      "price": 463.5,
+      "price": 462.3,
       "flag": "cyan",
       "flag_zones": [
         "W SZ 555.1-599.42 (best) prio AA"
@@ -4187,8 +4262,8 @@
           "strategy": "ftf",
           "side": "short",
           "entry": 471.0,
-          "stop": 475.9220459470184,
-          "target": 461.15590810596325,
+          "stop": 475.89047123651704,
+          "target": 461.2190575269659,
           "order": "limit",
           "status": "rejected",
           "room_rr": 0.0,
@@ -4224,9 +4299,51 @@
             "only 0.0R to M DZ 400-593.8 (best) (deck needs 2:1 here)"
           ],
           "notes": [
-            "1h zone 471-474.6: continuation, base 1, age 9 bars, achievement 1; D trend up",
+            "1h zone 471-474.6: continuation, base 1, age 10 bars, achievement 1; D trend up",
             "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up"
           ],
+          "state": "pending",
+          "pattern_time": "2027-01-01 01:00:00"
+        },
+        {
+          "market": "BNBUSD",
+          "tf": "2h",
+          "strategy": "engulf",
+          "side": "short",
+          "entry": 462.3,
+          "stop": 466.6754774969844,
+          "target": null,
+          "order": "stop",
+          "status": "rejected",
+          "room_rr": 0.0,
+          "block": "M DZ 400-593.8 (best)",
+          "deeper_entry": null,
+          "score": 17,
+          "tier": "rejected",
+          "deck_tf": true,
+          "htf_zone": "",
+          "priority": "",
+          "why": [
+            "EMA20(D): extended or taking support",
+            "price-action confluence (S/R level)"
+          ],
+          "missing": [
+            "best-quality weekly/monthly zone",
+            "zone priority A/AA/AAA",
+            "engulf is near the distal line of the zone",
+            "no strong opposing zone on its own time frame within 2R",
+            "room of 3R or more"
+          ],
+          "rejects": [
+            "first candle has too much wick (not a leg candle)",
+            "engulfing candle has too much wick (not a leg candle)",
+            "formed in a sideways structure",
+            "not formed at the extreme of a pivot",
+            "not formed inside a best/average weekly or monthly SZ",
+            "price is inside the opposing higher-time-frame zone M DZ 400-593.8 (best)",
+            "only 0.0R to M DZ 400-593.8 (best) and no workable deeper entry"
+          ],
+          "notes": [],
           "state": "pending",
           "pattern_time": "2027-01-01 00:00:00"
         },
@@ -4283,7 +4400,7 @@
     {
       "market": "ZECUSD",
       "type": "crypto",
-      "price": 1006.2,
+      "price": 984.1,
       "flag": "red",
       "flag_zones": [
         "W SZ 1130.8-1398.1 (best) prio -"
@@ -4296,6 +4413,82 @@
       "ema20_daily": 807.165228,
       "atr_daily": 86.959004,
       "setups": [
+        {
+          "market": "ZECUSD",
+          "tf": "2h",
+          "strategy": "trendline_breakout",
+          "side": "short",
+          "entry": 984.1,
+          "stop": 1032.1135707618787,
+          "target": 888.0728584762427,
+          "order": "stop",
+          "status": "ok",
+          "room_rr": 3.46,
+          "block": "D DZ 766.6-817.9 (best)",
+          "deeper_entry": null,
+          "score": 67,
+          "tier": "A",
+          "deck_tf": true,
+          "htf_zone": "W SZ 1130.8-1398.1 (best)",
+          "priority": "",
+          "why": [
+            "best-quality weekly/monthly zone",
+            "trendline tested 4+ times",
+            "trendline drawn through recent pivots",
+            "no long-distance travel before the breakout",
+            "EMA20(D): extended or taking support",
+            "no strong opposing zone on its own time frame within 2R",
+            "price-action confluence (S/R level, round number)",
+            "room of 3R or more"
+          ],
+          "missing": [
+            "zone priority - (0 price-action concepts)",
+            "price halts before the breakout candle",
+            "breakout volume above each of the previous 5 candles"
+          ],
+          "rejects": [],
+          "notes": [],
+          "state": "pending",
+          "pattern_time": "2027-01-01 00:00:00"
+        },
+        {
+          "market": "ZECUSD",
+          "tf": "1h",
+          "strategy": "trendline_breakout",
+          "side": "short",
+          "entry": 984.1,
+          "stop": 1014.6898026664626,
+          "target": 922.9203946670749,
+          "order": "stop",
+          "status": "ok",
+          "room_rr": 5.43,
+          "block": "D DZ 766.6-817.9 (best)",
+          "deeper_entry": null,
+          "score": 56,
+          "tier": "A",
+          "deck_tf": false,
+          "htf_zone": "W SZ 1130.8-1398.1 (best)",
+          "priority": "",
+          "why": [
+            "best-quality weekly/monthly zone",
+            "trendline tested 4+ times",
+            "no long-distance travel before the breakout",
+            "EMA20(D): extended or taking support",
+            "price-action confluence (S/R level, round number)",
+            "room of 3R or more"
+          ],
+          "missing": [
+            "zone priority - (0 price-action concepts)",
+            "trendline drawn through recent pivots",
+            "price halts before the breakout candle",
+            "breakout volume above each of the previous 5 candles",
+            "no strong opposing zone on its own time frame within 2R"
+          ],
+          "rejects": [],
+          "notes": [],
+          "state": "pending",
+          "pattern_time": "2027-01-01 01:00:00"
+        },
         {
           "market": "ZECUSD",
           "tf": "8h",
@@ -4438,41 +4631,50 @@
         },
         {
           "market": "ZECUSD",
-          "tf": "2h",
-          "strategy": "engulf",
+          "tf": "1h",
+          "strategy": "ftf",
           "side": "short",
-          "entry": 1012.0,
-          "stop": 1072.5669223589464,
-          "target": 890.8661552821072,
-          "order": "stop",
+          "entry": 1006.2,
+          "stop": 1072.5864035552834,
+          "target": 873.4271928894334,
+          "order": "limit",
           "status": "rejected",
-          "room_rr": 3.2,
-          "block": "D DZ 766.6-817.9 (best)",
+          "room_rr": 0.04,
+          "block": "1h DZ 983.8-1003.8",
           "deeper_entry": null,
-          "score": 25,
+          "score": 32,
           "tier": "rejected",
-          "deck_tf": true,
-          "htf_zone": "",
+          "deck_tf": false,
+          "htf_zone": "W SZ 1130.8-1398.1 (best)",
           "priority": "",
           "why": [
-            "EMA20(D): extended or taking support",
-            "no strong opposing zone on its own time frame within 2R",
-            "room of 3R or more"
+            "best-quality weekly/monthly zone",
+            "best-quality FTF: price arrives early after the zone formed",
+            "best-quality FTF: weekly/monthly zone nearby",
+            "price-action confluence (S/R level)"
           ],
           "missing": [
-            "best-quality weekly/monthly zone",
-            "zone priority A/AA/AAA",
-            "engulf is near the distal line of the zone",
-            "price-action confluence (none)"
+            "zone priority - (0 price-action concepts)",
+            "weekly/monthly trend and ITF trend both in the trade direction",
+            "anticipated ITF trend at the zone is still down",
+            "best-quality FTF: leg-out broke 2+ pivots",
+            "best-quality FTF: explosive leg-out with follow-through",
+            "best-quality FTF: no opposing LTF zone ahead",
+            "best-quality FTF: 2-4 base candles",
+            "best-quality FTF: EMA20(D) support (zone near it)",
+            "best-quality FTF: continuation-pattern zone",
+            "room of 3R or more"
           ],
           "rejects": [
-            "first candle has too much wick (not a leg candle)",
-            "not formed at the extreme of a pivot",
-            "not formed inside a best/average weekly or monthly SZ"
+            "anticipated D trend at the zone is up: FTF trade not possible",
+            "only 0.0R to 1h DZ 983.8-1003.8 (deck needs 3:1 here)"
           ],
-          "notes": [],
+          "notes": [
+            "1h zone 1006.2-1063: reversal, base 5, age 0 bars, achievement 1; D trend sideways",
+            "resting limit order at the zone's proximal line; confirm no opposing LTF zone forms on the way up"
+          ],
           "state": "pending",
-          "pattern_time": "2026-12-31 22:00:00"
+          "pattern_time": "2027-01-01 01:00:00"
         },
         {
           "market": "ZECUSD",
