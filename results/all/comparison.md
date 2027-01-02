@@ -1,4 +1,4 @@
-# Time-frame comparison - 2 Jan 2027, 09:35 Dubai time
+# Time-frame comparison - 2 Jan 2027, 10:39 Dubai time
 
 Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long · ▼ short · number = score 0-100 · ⚡ entry already reached · · = nothing valid right now · ◆ = the deck's own entry time frame for that market (forex and crypto 2h, 4h, D; commodities and indices 1h, 2h, D). Counts are setups, not results: the score is not a win rate and nothing here is backtested.
 
@@ -17,7 +17,7 @@ Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69)
 | **SP500** | · ◆ | · ◆ | · | · ◆ | · | · | · | · |
 | **UK100** | · ◆ | · ◆ | 🟢 A+ **79** ▲ FTF | · ◆ | · | · | · | · |
 | **JP225** | · ◆ | · ◆ | · | · ◆ | · | · | · | · |
-| **BTCUSD** | · | · ◆ | · ◆ | · ◆ | · | 🔵 A **53** ▲ FTF | · | · |
+| **BTCUSD** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
 | **ETHUSD** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
 | **BNBUSD** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
 | **ZECUSD** | · | · ◆ | · ◆ | · ◆ | · | · | · | · |
@@ -35,7 +35,7 @@ Best setup per market, counted by time frame.
 | 4h | 1 | 0 | 2 | 3 | 49 |
 | D | 1 | 2 | 0 | 3 | 62 |
 | 3h | 0 | 0 | 2 | 2 | 47 |
-| 6h | 0 | 2 | 0 | 2 | 53 |
+| 6h | 0 | 1 | 0 | 1 | 53 |
 | 8h | 0 | 0 | 0 | 0 | 0 |
 | 12h | 0 | 1 | 0 | 1 | 53 |
 
