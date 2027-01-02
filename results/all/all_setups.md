@@ -1,4 +1,4 @@
-# All setups - 2 Jan 2027, 11:46 Dubai time
+# All setups - 2 Jan 2027, 12:36 Dubai time
 
 ## Flags
 
@@ -17,10 +17,10 @@
 | SP500 | 7266.9 | cyan | W SZ 7580.1-7770.4 (best) prio A | up / up / sideways | 7291 |
 | UK100 | 10954 | green | W DZ 10473-10792 (best) prio AAA | up / up / up | 10819 |
 | JP225 | 61010 | red | W SZ 59290-62158 (best) prio AA; W SZ 62450-64831 (best) prio A | down / sideways / up | 60137 |
-| BTCUSD | 46872 | green | M DZ 38505-42558 (best) prio A | sideways / sideways / up | 48712 |
-| ETHUSD | 1525 | none | - | sideways / sideways / up | 1548.4 |
-| BNBUSD | 446.4 | none | - | sideways / down / up | 462.22 |
-| ZECUSD | 902.9 | cyan | W DZ 451.75-548.21 (best) prio AA; M DZ 250.12-568.99 (best) prio AA; W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 825.04 |
+| BTCUSD | 46736 | green | M DZ 38505-42558 (best) prio A | sideways / sideways / up | 48712 |
+| ETHUSD | 1521 | none | - | sideways / sideways / up | 1548.4 |
+| BNBUSD | 445.5 | none | - | sideways / down / up | 462.22 |
+| ZECUSD | 885.4 | cyan | W DZ 451.75-548.21 (best) prio AA; M DZ 250.12-568.99 (best) prio AA; W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 825.04 |
 
 ## Tier A+
 
@@ -53,16 +53,16 @@
 
 ## Rejected by the deck's rules
 
-83 candidate setups failed at least one hard rule. Most common reasons:
+75 candidate setups failed at least one hard rule. Most common reasons:
 
-- 18 x anticipated D trend at the zone is up: FTF trade not possible
-- 17 x D trend is up: FTF trade not possible
-- 11 x price is not reacting from a best/average weekly or monthly SZ
+- 19 x anticipated D trend at the zone is up: FTF trade not possible
+- 18 x D trend is up: FTF trade not possible
 - 11 x no best/average weekly/monthly SZ to react from and weekly/monthly trend is not down
 - 8 x price is coming from the opposing weekly/monthly zone W SZ 0.88026-0.88505 (best)
 - 8 x no best/average weekly/monthly DZ to react from and weekly/monthly trend is not up
 - 8 x price is coming from the opposing weekly/monthly zone W SZ 59290-62158 (best)
 - 7 x D trend is down: FTF trade not possible
+- 7 x anticipated D trend at the zone is down: FTF trade not possible
 
 Near misses (exactly one rule failed):
 
@@ -71,7 +71,6 @@ Near misses (exactly one rule failed):
 | UK100 | 8h | Follow the Footprints | long | only 0.8R to D SZ 10925-11026 (best) (deck needs 2:1 here) |
 | USDCHF | 8h | Follow the Footprints | long | price is coming from the opposing weekly/monthly zone W SZ 0.88026-0.88505 (best) |
 | USDCHF | 1h | Follow the Footprints | long | price is coming from the opposing weekly/monthly zone W SZ 0.88026-0.88505 (best) |
-| ZECUSD | 8h | Follow the Footprints | long | price is coming from the opposing weekly/monthly zone W SZ 1130.8-1398.1 (best) |
 | USDCHF | 2h | Follow the Footprints | long | price is coming from the opposing weekly/monthly zone W SZ 0.88026-0.88505 (best) |
 | USDCHF | 3h | Follow the Footprints | long | price is coming from the opposing weekly/monthly zone W SZ 0.88026-0.88505 (best) |
 | USDCHF | 4h | Follow the Footprints | long | price is coming from the opposing weekly/monthly zone W SZ 0.88026-0.88505 (best) |
@@ -80,8 +79,9 @@ Near misses (exactly one rule failed):
 | ZECUSD | 12h | Follow the Footprints | long | price is coming from the opposing weekly/monthly zone W SZ 1130.8-1398.1 (best) |
 | NZDUSD | 12h | Follow the Footprints | short | only 0.4R to 12h DZ 0.53073-0.53203 (deck needs 3:1 here) |
 | USDCHF | 12h | Follow the Footprints | long | price is coming from the opposing weekly/monthly zone W SZ 0.88026-0.88505 (best) |
-| BTCUSD | 8h | Trendline Breakout | short | price is not reacting from a best/average weekly or monthly SZ |
-| BTCUSD | 8h | Rectangle Breakout | short | price is not reacting from a best/average weekly or monthly SZ |
 | NZDUSD | 6h | Follow the Footprints | short | only 2.2R to 6h DZ 0.53073-0.53251 (deck needs 3:1 here) |
+| NZDUSD | 8h | Follow the Footprints | short | only 0.3R to 8h DZ 0.53073-0.53274 (deck needs 3:1 here) |
+| ZECUSD | 1h | Follow the Footprints | short | anticipated D trend at the zone is up: FTF trade not possible |
+| BTCUSD | 12h | Trendline Breakout | short | price is not reacting from a best/average weekly or monthly SZ |
 
 _Technical screen only, not investment advice._
