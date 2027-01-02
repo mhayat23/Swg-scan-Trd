@@ -1,4 +1,4 @@
-# Zone swing scanner: 3h, 6h, 8h, 12h and Daily - 2 Jan 2027, 04:38 Dubai time
+# Zone swing scanner: 3h, 6h, 8h, 12h and Daily - 2 Jan 2027, 05:49 Dubai time
 
 Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69) · ⚪ B · ▲ long · ▼ short · number = score 0-100 · ⚡ entry already reached · · = nothing valid right now · ◆ = the deck's own entry time frame for that market (forex and crypto 2h, 4h, D; commodities and indices 1h, 2h, D). Counts are setups, not results: the score is not a win rate and nothing here is backtested.
 
@@ -20,7 +20,7 @@ Best valid setup for each market and time frame. 🟢 A+ (70+) · 🔵 A (50-69)
 | **BTCUSD** | · | 🔵 A **53** ▲ FTF | · | · | · ◆ |
 | **ETHUSD** | · | · | · | · | · ◆ |
 | **BNBUSD** | · | · | · | · | · ◆ |
-| **ZECUSD** | 🔵 A **61** ▼ Trendline | · | · | · | · ◆ |
+| **ZECUSD** | 🔵 A **61** ▼ Trendline ⚡ | · | · | · | · ◆ |
 
 ## Time-frame scoreboard
 
@@ -40,7 +40,6 @@ Best setup per market, counted by time frame.
 |---|---|---|---|---|---|
 | XAGUSD | D | Trendline | long | A+ 81 | Buy stop 42.54, stop 39.669, target 48.283, room 6.45R |
 | BTCUSD | 6h | FTF | long | A 53 | Buy limit 45238, stop 43991, target 47731, room 3.14R |
-| ZECUSD | 3h | Trendline | short | A 61 | Sell stop 994.8, stop 1033.7, target 917.06, room 4.55R |
 | NZDUSD | D | FTF | short | A 53 | Sell limit 0.5349, stop 0.54104, target 0.52263, room -R |
 
 _Technical screen only, not investment advice._
