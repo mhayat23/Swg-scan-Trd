@@ -1,4 +1,4 @@
-# All setups - 2 Jan 2027, 06:40 Dubai time
+# All setups - 2 Jan 2027, 07:55 Dubai time
 
 ## Flags
 
@@ -17,10 +17,10 @@
 | SP500 | 7266.9 | cyan | W SZ 7580.1-7770.4 (best) prio A | up / up / sideways | 7291 |
 | UK100 | 10954 | green | W DZ 10473-10792 (best) prio AAA | up / up / up | 10819 |
 | JP225 | 61010 | red | W SZ 59290-62158 (best) prio AA; W SZ 62450-64831 (best) prio A | down / sideways / up | 60137 |
-| BTCUSD | 47140 | green | M DZ 38505-42558 (best) prio A | sideways / sideways / up | 48712 |
-| ETHUSD | 1546 | none | - | sideways / sideways / up | 1548.4 |
-| BNBUSD | 448.3 | none | - | sideways / down / up | 462.22 |
-| ZECUSD | 985.4 | red | W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 825.04 |
+| BTCUSD | 47168 | green | M DZ 38505-42558 (best) prio A | sideways / sideways / up | 48712 |
+| ETHUSD | 1542.9 | none | - | sideways / sideways / up | 1548.4 |
+| BNBUSD | 448.5 | none | - | sideways / down / up | 462.22 |
+| ZECUSD | 947.7 | cyan | W DZ 451.75-548.21 (best) prio AA; M DZ 250.12-568.99 (best) prio AA; W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 825.04 |
 
 ## Tier A+
 
@@ -49,7 +49,7 @@
 
 ## Rejected by the deck's rules
 
-43 candidate setups failed at least one hard rule. Most common reasons:
+44 candidate setups failed at least one hard rule. Most common reasons:
 
 - 10 x anticipated D trend at the zone is up: FTF trade not possible
 - 9 x D trend is up: FTF trade not possible
@@ -69,6 +69,7 @@ Near misses (exactly one rule failed):
 | USDCHF | 4h | Follow the Footprints | long | price is coming from the opposing weekly/monthly zone W SZ 0.88026-0.88505 (best) |
 | USDCHF | D | Follow the Footprints | long | price is coming from the opposing weekly/monthly zone W SZ 0.88026-0.88505 (best) |
 | BTCUSD | 4h | Trendline Breakout | short | price is not reacting from a best/average weekly or monthly SZ |
+| ETHUSD | 1h | Inside Candle | long | price is not reacting from a best/average weekly or monthly DZ |
 | UK100 | 1h | Trendline Breakout | short | price is not reacting from a best/average weekly or monthly SZ |
 | XAUUSD | D | Follow the Footprints | short | only 1.3R to D DZ 3524.7-3558.7 (deck needs 3:1 here) |
 | SP500 | 4h | Inside Candle | short | price is not reacting from a best/average weekly or monthly SZ |
