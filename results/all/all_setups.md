@@ -1,4 +1,4 @@
-# All setups - 2 Jan 2027, 18:28 Dubai time
+# All setups - 2 Jan 2027, 19:26 Dubai time
 
 ## Flags
 
@@ -17,10 +17,10 @@
 | SP500 | 7266.9 | cyan | W SZ 7580.1-7770.4 (best) prio A | up / up / sideways | 7291 |
 | UK100 | 10954 | green | W DZ 10473-10792 (best) prio AAA | up / up / up | 10819 |
 | JP225 | 61010 | red | W SZ 59290-62158 (best) prio AA; W SZ 62450-64831 (best) prio A | down / sideways / up | 60137 |
-| BTCUSD | 46847 | green | M DZ 38505-42558 (best) prio A | sideways / sideways / up | 48712 |
-| ETHUSD | 1521.6 | none | - | sideways / sideways / up | 1548.4 |
-| BNBUSD | 446.9 | none | - | sideways / down / up | 462.22 |
-| ZECUSD | 912.3 | cyan | W DZ 451.75-548.21 (best) prio AA; M DZ 250.12-568.99 (best) prio AA; W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 825.04 |
+| BTCUSD | 46633 | green | M DZ 38505-42558 (best) prio A | sideways / sideways / up | 48712 |
+| ETHUSD | 1504.1 | none | - | sideways / sideways / up | 1548.4 |
+| BNBUSD | 445.1 | none | - | sideways / down / up | 462.22 |
+| ZECUSD | 909.2 | cyan | W DZ 451.75-548.21 (best) prio AA; M DZ 250.12-568.99 (best) prio AA; W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 825.04 |
 
 ## Tier A+
 
@@ -53,7 +53,7 @@
 
 ## Rejected by the deck's rules
 
-74 candidate setups failed at least one hard rule. Most common reasons:
+73 candidate setups failed at least one hard rule. Most common reasons:
 
 - 19 x anticipated D trend at the zone is up: FTF trade not possible
 - 18 x D trend is up: FTF trade not possible
