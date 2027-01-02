@@ -1,4 +1,4 @@
-# All setups - 2 Jan 2027, 12:36 Dubai time
+# All setups - 2 Jan 2027, 13:29 Dubai time
 
 ## Flags
 
@@ -17,10 +17,10 @@
 | SP500 | 7266.9 | cyan | W SZ 7580.1-7770.4 (best) prio A | up / up / sideways | 7291 |
 | UK100 | 10954 | green | W DZ 10473-10792 (best) prio AAA | up / up / up | 10819 |
 | JP225 | 61010 | red | W SZ 59290-62158 (best) prio AA; W SZ 62450-64831 (best) prio A | down / sideways / up | 60137 |
-| BTCUSD | 46736 | green | M DZ 38505-42558 (best) prio A | sideways / sideways / up | 48712 |
-| ETHUSD | 1521 | none | - | sideways / sideways / up | 1548.4 |
-| BNBUSD | 445.5 | none | - | sideways / down / up | 462.22 |
-| ZECUSD | 885.4 | cyan | W DZ 451.75-548.21 (best) prio AA; M DZ 250.12-568.99 (best) prio AA; W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 825.04 |
+| BTCUSD | 46882 | green | M DZ 38505-42558 (best) prio A | sideways / sideways / up | 48712 |
+| ETHUSD | 1522.1 | none | - | sideways / sideways / up | 1548.4 |
+| BNBUSD | 446.5 | none | - | sideways / down / up | 462.22 |
+| ZECUSD | 894.4 | cyan | W DZ 451.75-548.21 (best) prio AA; M DZ 250.12-568.99 (best) prio AA; W SZ 1130.8-1398.1 (best) prio - | up / down / sideways | 825.04 |
 
 ## Tier A+
 
@@ -46,14 +46,14 @@
 
 ## Rejected by the deck's rules
 
-47 candidate setups failed at least one hard rule. Most common reasons:
+48 candidate setups failed at least one hard rule. Most common reasons:
 
-- 8 x D trend is up: FTF trade not possible
-- 8 x anticipated D trend at the zone is up: FTF trade not possible
+- 9 x D trend is up: FTF trade not possible
+- 9 x anticipated D trend at the zone is up: FTF trade not possible
+- 6 x no best/average weekly/monthly SZ to react from and weekly/monthly trend is not down
 - 6 x anticipated D trend is sideways: only a reversal zone at the extreme of a pivot qualifies
 - 5 x price is coming from the opposing weekly/monthly zone W SZ 0.88026-0.88505 (best)
 - 5 x formed in a sideways structure
-- 5 x no best/average weekly/monthly SZ to react from and weekly/monthly trend is not down
 - 5 x no best/average weekly/monthly DZ to react from and weekly/monthly trend is not up
 - 5 x price is coming from the opposing weekly/monthly zone W SZ 59290-62158 (best)
 
